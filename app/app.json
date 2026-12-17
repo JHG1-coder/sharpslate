@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "SharpSlate",
+    "slug": "sharpslate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sharpslate.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#07090D",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.sharpslate.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "scheme": "sharpslate",
+    "backgroundColor": "#07090D",
+    "splash": {
+      "backgroundColor": "#07090D"
+    }
+  }
+}

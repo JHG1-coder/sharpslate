@@ -1,0 +1,596 @@
+{
+ "summary": {
+  "Best Bets": {
+   "record": "16-28-3",
+   "win_rate": 0.364,
+   "units": -7.43,
+   "roi": -0.2106,
+   "avg_clv": 0.0196,
+   "beat_close_pct": 1.0
+  },
+  "All Picks": {
+   "record": "47-95-7",
+   "win_rate": 0.331,
+   "units": 6.18,
+   "roi": 0.0761,
+   "avg_clv": 0.0182,
+   "beat_close_pct": 0.993
+  },
+  "Low Risk / High Reward": {
+   "record": "26-53-4",
+   "win_rate": 0.329,
+   "units": 13.69,
+   "roi": 0.4277,
+   "avg_clv": 0.016,
+   "beat_close_pct": 0.988
+  },
+  "Parlays": {
+   "record": "0-11-0",
+   "win_rate": 0.0,
+   "units": -2.75,
+   "roi": -1.0,
+   "avg_clv": null,
+   "beat_close_pct": null
+  },
+  "Top Play": {
+   "record": "5-3-0",
+   "win_rate": 0.625,
+   "units": 2.67,
+   "roi": 0.2378,
+   "avg_clv": 0.032,
+   "beat_close_pct": 1.0
+  }
+ },
+ "daily": [
+  {
+   "date": "2026-11-16",
+   "units": 0.72,
+   "cumulative": 0.72
+  },
+  {
+   "date": "2026-11-17",
+   "units": -1.0,
+   "cumulative": -0.28
+  },
+  {
+   "date": "2026-11-18",
+   "units": 2.26,
+   "cumulative": 1.98
+  },
+  {
+   "date": "2026-11-19",
+   "units": -2.0,
+   "cumulative": -0.02
+  },
+  {
+   "date": "2026-11-20",
+   "units": -1.75,
+   "cumulative": -1.77
+  },
+  {
+   "date": "2026-11-21",
+   "units": 0.16,
+   "cumulative": -1.6
+  },
+  {
+   "date": "2026-11-22",
+   "units": -0.75,
+   "cumulative": -2.35
+  },
+  {
+   "date": "2026-11-23",
+   "units": 1.82,
+   "cumulative": -0.53
+  },
+  {
+   "date": "2026-11-24",
+   "units": -0.68,
+   "cumulative": -1.21
+  },
+  {
+   "date": "2026-11-25",
+   "units": -1.02,
+   "cumulative": -2.23
+  },
+  {
+   "date": "2026-11-26",
+   "units": -1.25,
+   "cumulative": -3.48
+  },
+  {
+   "date": "2026-11-27",
+   "units": 0.72,
+   "cumulative": -2.76
+  },
+  {
+   "date": "2026-11-28",
+   "units": 3.01,
+   "cumulative": 0.25
+  },
+  {
+   "date": "2026-11-29",
+   "units": -0.65,
+   "cumulative": -0.4
+  },
+  {
+   "date": "2026-11-30",
+   "units": 3.47,
+   "cumulative": 3.07
+  },
+  {
+   "date": "2026-12-01",
+   "units": -5.25,
+   "cumulative": -2.18
+  },
+  {
+   "date": "2026-12-02",
+   "units": -0.5,
+   "cumulative": -2.68
+  },
+  {
+   "date": "2026-12-03",
+   "units": -2.0,
+   "cumulative": -4.68
+  },
+  {
+   "date": "2026-12-04",
+   "units": 1.74,
+   "cumulative": -2.94
+  },
+  {
+   "date": "2026-12-05",
+   "units": 0.94,
+   "cumulative": -2.0
+  },
+  {
+   "date": "2026-12-06",
+   "units": 1.03,
+   "cumulative": -0.97
+  },
+  {
+   "date": "2026-12-07",
+   "units": 2.5,
+   "cumulative": 1.53
+  },
+  {
+   "date": "2026-12-08",
+   "units": 0.03,
+   "cumulative": 1.55
+  },
+  {
+   "date": "2026-12-09",
+   "units": -6.25,
+   "cumulative": -4.7
+  },
+  {
+   "date": "2026-12-10",
+   "units": 2.84,
+   "cumulative": -1.85
+  },
+  {
+   "date": "2026-12-11",
+   "units": 0.41,
+   "cumulative": -1.44
+  },
+  {
+   "date": "2026-12-12",
+   "units": -2.0,
+   "cumulative": -3.44
+  },
+  {
+   "date": "2026-12-13",
+   "units": 2.07,
+   "cumulative": -1.38
+  },
+  {
+   "date": "2026-12-14",
+   "units": 0.13,
+   "cumulative": -1.24
+  },
+  {
+   "date": "2026-12-15",
+   "units": 7.43,
+   "cumulative": 6.19
+  },
+  {
+   "date": "2026-12-16",
+   "units": 0.0,
+   "cumulative": 6.19
+  }
+ ],
+ "calibration": [
+  {
+   "bucket": "10-20%",
+   "predicted": 0.15,
+   "actual": 0.192,
+   "n": 26
+  },
+  {
+   "bucket": "20-30%",
+   "predicted": 0.25,
+   "actual": 0.378,
+   "n": 45
+  },
+  {
+   "bucket": "30-40%",
+   "predicted": 0.35,
+   "actual": 0.276,
+   "n": 29
+  },
+  {
+   "bucket": "40-50%",
+   "predicted": 0.45,
+   "actual": 0.423,
+   "n": 26
+  },
+  {
+   "bucket": "50-60%",
+   "predicted": 0.55,
+   "actual": 0.364,
+   "n": 11
+  }
+ ],
+ "recent": [
+  {
+   "date": "2026-12-15",
+   "category": "Parlays",
+   "label": "Value Parlay",
+   "game": "3 legs",
+   "price_str": "+677",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Low Risk / High Reward",
+   "label": "Draw",
+   "game": "Tottenham Hotspur @ Manchester City",
+   "price_str": "+331",
+   "result": "W",
+   "profit": 1.655
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Low Risk / High Reward",
+   "label": "Newcastle United ML",
+   "game": "Chelsea @ Newcastle United",
+   "price_str": "+360",
+   "result": "W",
+   "profit": 1.8
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Low Risk / High Reward",
+   "label": "Draw",
+   "game": "Brighton and Hove Albion @ Arsenal",
+   "price_str": "+350",
+   "result": "W",
+   "profit": 1.75
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Best Bets",
+   "label": "Under 2.5",
+   "game": "Chelsea @ Newcastle United",
+   "price_str": "+111",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Best Bets",
+   "label": "Over 222.5",
+   "game": "Boston Celtics @ Miami Heat",
+   "price_str": "+103",
+   "result": "W",
+   "profit": 0.773
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Best Bets",
+   "label": "Under 6.5",
+   "game": "Carolina Hurricanes @ Boston Bruins",
+   "price_str": "+110",
+   "result": "W",
+   "profit": 1.1
+  },
+  {
+   "date": "2026-12-15",
+   "category": "Top Play",
+   "label": "Under 6.5",
+   "game": "Carolina Hurricanes @ Boston Bruins",
+   "price_str": "+110",
+   "result": "W",
+   "profit": 1.1
+  },
+  {
+   "date": "2026-12-14",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-127",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-14",
+   "category": "Low Risk / High Reward",
+   "label": "Memphis Grizzlies ML",
+   "game": "Memphis Grizzlies @ Denver Nuggets",
+   "price_str": "+273",
+   "result": "W",
+   "profit": 1.365
+  },
+  {
+   "date": "2026-12-14",
+   "category": "Low Risk / High Reward",
+   "label": "Dallas Stars ML",
+   "game": "Carolina Hurricanes @ Dallas Stars",
+   "price_str": "+554",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-14",
+   "category": "Best Bets",
+   "label": "Cleveland Cavaliers ML",
+   "game": "Miami Heat @ Cleveland Cavaliers",
+   "price_str": "+107",
+   "result": "W",
+   "profit": 0.268
+  },
+  {
+   "date": "2026-12-14",
+   "category": "Best Bets",
+   "label": "Denver Nuggets -7.5",
+   "game": "Memphis Grizzlies @ Denver Nuggets",
+   "price_str": "+108",
+   "result": "L",
+   "profit": -0.75
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Parlays",
+   "label": "Value Parlay",
+   "game": "3 legs",
+   "price_str": "+736",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Low Risk / High Reward",
+   "label": "New Orleans Saints ML",
+   "game": "New Orleans Saints @ Detroit Lions",
+   "price_str": "+312",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Low Risk / High Reward",
+   "label": "Draw",
+   "game": "Brighton and Hove Albion @ Newcastle United",
+   "price_str": "+301",
+   "result": "W",
+   "profit": 0.752
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Best Bets",
+   "label": "Chelsea ML",
+   "game": "Chelsea @ Aston Villa",
+   "price_str": "+195",
+   "result": "W",
+   "profit": 0.488
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Best Bets",
+   "label": "Tottenham Hotspur ML",
+   "game": "Tottenham Hotspur @ Manchester City",
+   "price_str": "+130",
+   "result": "P",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Best Bets",
+   "label": "Carolina Hurricanes +1.5",
+   "game": "Toronto Maple Leafs @ Carolina Hurricanes",
+   "price_str": "-104",
+   "result": "L",
+   "profit": -1.25
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Best Bets",
+   "label": "Under 5.5",
+   "game": "Colorado Avalanche @ Vegas Golden Knights",
+   "price_str": "+103",
+   "result": "W",
+   "profit": 1.288
+  },
+  {
+   "date": "2026-12-13",
+   "category": "Top Play",
+   "label": "Under 5.5",
+   "game": "Colorado Avalanche @ Vegas Golden Knights",
+   "price_str": "+103",
+   "result": "W",
+   "profit": 1.288
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Low Risk / High Reward",
+   "label": "Florida Panthers ML",
+   "game": "Florida Panthers @ Toronto Maple Leafs",
+   "price_str": "+304",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Low Risk / High Reward",
+   "label": "Draw",
+   "game": "Manchester City @ Liverpool",
+   "price_str": "+358",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Low Risk / High Reward",
+   "label": "Dallas Mavericks ML",
+   "game": "Memphis Grizzlies @ Dallas Mavericks",
+   "price_str": "+443",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-12",
+   "category": "Best Bets",
+   "label": "Under 156.5",
+   "game": "Kentucky Wildcats @ Georgia Tech Yellow Jackets",
+   "price_str": "+118",
+   "result": "L",
+   "profit": -0.75
+  },
+  {
+   "date": "2026-12-11",
+   "category": "Low Risk / High Reward",
+   "label": "Tennessee Volunteers ML",
+   "game": "Tennessee Volunteers @ Auburn Tigers",
+   "price_str": "+232",
+   "result": "W",
+   "profit": 1.16
+  },
+  {
+   "date": "2026-12-11",
+   "category": "Low Risk / High Reward",
+   "label": "Cleveland Cavaliers ML",
+   "game": "Milwaukee Bucks @ Cleveland Cavaliers",
+   "price_str": "+348",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-11",
+   "category": "Best Bets",
+   "label": "Georgia Tech Yellow Jackets ML",
+   "game": "UConn Huskies @ Georgia Tech Yellow Jackets",
+   "price_str": "+170",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-10",
+   "category": "Low Risk / High Reward",
+   "label": "Houston Cougars ML",
+   "game": "Houston Cougars @ UConn Huskies",
+   "price_str": "+578",
+   "result": "W",
+   "profit": 1.445
+  },
+  {
+   "date": "2026-12-10",
+   "category": "Low Risk / High Reward",
+   "label": "Dallas Stars ML",
+   "game": "New York Rangers @ Dallas Stars",
+   "price_str": "+280",
+   "result": "W",
+   "profit": 1.4
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Parlays",
+   "label": "Value Parlay",
+   "game": "3 legs",
+   "price_str": "+805",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Low Risk / High Reward",
+   "label": "Draw",
+   "game": "Manchester City @ Tottenham Hotspur",
+   "price_str": "+409",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Low Risk / High Reward",
+   "label": "New York Rangers -1.5",
+   "game": "New York Rangers @ Vegas Golden Knights",
+   "price_str": "+290",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Low Risk / High Reward",
+   "label": "Phoenix Suns ML",
+   "game": "Phoenix Suns @ Los Angeles Lakers",
+   "price_str": "+197",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Low Risk / High Reward",
+   "label": "Aston Villa ML",
+   "game": "Aston Villa @ Liverpool",
+   "price_str": "+436",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Low Risk / High Reward",
+   "label": "Arsenal ML",
+   "game": "Newcastle United @ Arsenal",
+   "price_str": "+222",
+   "result": "P",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Best Bets",
+   "label": "Under 5.5",
+   "game": "Boston Bruins @ Colorado Avalanche",
+   "price_str": "+109",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Best Bets",
+   "label": "Under 225",
+   "game": "Memphis Grizzlies @ Milwaukee Bucks",
+   "price_str": "+145",
+   "result": "L",
+   "profit": -0.75
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Best Bets",
+   "label": "Over 143.5",
+   "game": "Kentucky Wildcats @ Arkansas Razorbacks",
+   "price_str": "+115",
+   "result": "L",
+   "profit": -1.25
+  },
+  {
+   "date": "2026-12-09",
+   "category": "Best Bets",
+   "label": "Phoenix Suns ML",
+   "game": "Phoenix Suns @ Los Angeles Lakers",
+   "price_str": "+197",
+   "result": "L",
+   "profit": -0.75
+  }
+ ],
+ "generated_at": "2026-12-16T23:40:40Z"
+}

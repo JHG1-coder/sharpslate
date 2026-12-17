@@ -1,0 +1,12 @@
+{
+  "cli": { "appVersionSource": "remote" },
+  "build": {
+    "development": { "developmentClient": true, "distribution": "internal" },
+    "preview": { "distribution": "internal" },
+    "production": {
+      "autoIncrement": true,
+      "env": { "EXPO_PUBLIC_DATA_URL": "https://YOUR-GITHUB-USERNAME.github.io/sharpslate" }
+    }
+  },
+  "submit": { "production": {} }
+}
