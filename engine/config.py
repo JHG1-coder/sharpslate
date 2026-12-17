@@ -43,9 +43,11 @@ BEST_BET_MIN_EV = 0.015       # +1.5% expected value to be a Best Bet
 LONGSHOT_MIN_ODDS = 150       # American odds floor for "Low Risk / High Reward"
 LONGSHOT_MIN_EV = 0.03
 TOP_PLAY_MIN_CONF = 68        # confidence score needed for the Top Play of the day
-PARLAY_LEG_MIN_EV = -0.01     # parlay legs may be roughly fair, never clearly bad
+PARLAY_LEG_MIN_EV = -0.03     # US-only books: favorites usually sit at -2% to -3%; the app warns when a parlay is -EV
 SKIP_MAX_EV = -0.035          # every side worse than this -> "Skip" list
 KELLY_FRACTION = 0.25         # quarter-Kelly staking
 MAX_UNITS = 2.0
 
 OUTPUT_DIR = os.environ.get("OUTPUT_DIR", os.path.join(os.path.dirname(__file__), "..", "public"))
+
+TIMEZONE = os.environ.get("CARD_TIMEZONE", "America/New_York")  # the card's date follows this zone

@@ -17,6 +17,12 @@ def _template(card):
     n = len(card["best_bets"])
     if n:
         lines.append(f"{n} Best Bet{'s' if n != 1 else ''} found across {len({b['league'] for b in card['best_bets']})} leagues.")
+    if card["longshots"]:
+        l = card["longshots"][0]
+        lines.append(f"Low Risk / High Reward: {l['label']} at {l['price_str']} on {l['book']} ({l['ev'] * 100:.1f}% edge, small stake).")
+    if card["parlays"]:
+        p = card["parlays"][0]
+        lines.append(f"{p['name']}: {p['price_str']}, hits about {p['hit_prob'] * 100:.0f}% of the time.")
     if card["skips"]:
         lines.append(f"{len(card['skips'])} game{'s' if len(card['skips']) != 1 else ''} on the Skip list.")
     if card["movers"]:

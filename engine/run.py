@@ -136,7 +136,8 @@ def run_live():
         events_by_sport[sport] = evs
         inj[sport] = sources.fetch_injuries(espn)
         news[sport] = sources.fetch_headlines(espn)
-    day = dt.datetime.now().date()
+    from zoneinfo import ZoneInfo
+    day = dt.datetime.now(ZoneInfo(config.TIMEZONE)).date()
     card = make_card(day, events_by_sport, inj, news, opens, closing, demo=False)
 
     # a card re-run later in the day keeps already-published picks (no quietly deleting losers)
