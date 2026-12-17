@@ -1,6 +1,54 @@
 {
  "top_play": null,
- "best_bets": [],
+ "best_bets": [
+  {
+   "id": "e746cc4d682ab4de0e5f5f8d43e995c2:h2h:Utah Jazz",
+   "event_id": "e746cc4d682ab4de0e5f5f8d43e995c2",
+   "sport_key": "basketball_nba",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Utah Jazz @ Chicago Bulls",
+   "home": "Chicago Bulls",
+   "away": "Utah Jazz",
+   "start": "2026-12-17T01:10:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Utah Jazz",
+   "label": "Utah Jazz ML",
+   "point": null,
+   "price": 105,
+   "price_str": "+105",
+   "book": "BetMGM",
+   "book_key": "betmgm",
+   "prices": {
+    "FanDuel": -108,
+    "BetOnline.ag": -111,
+    "LowVig.ag": -109,
+    "DraftKings": -109,
+    "BetMGM": 105,
+    "Bovada": -105,
+    "BetRivers": -114,
+    "MyBookie.ag": -108
+   },
+   "fair_prob": 0.4966,
+   "fair_price": "+101",
+   "ev": 0.0181,
+   "books": 8,
+   "disagreement": 0.0118,
+   "movement": -0.0036,
+   "confidence": 63,
+   "units": 0.5,
+   "why": [
+    "Best price +105 at BetMGM beats the fair line of +101",
+    "Sharp books agree"
+   ],
+   "injuries": [
+    "Chicago Bulls without Caleb Wilson",
+    "Utah Jazz missing Darryn Peterson, Josh Green"
+   ],
+   "storylines": []
+  }
+ ],
  "longshots": [
   {
    "id": "3c423eb32849c807946625f1a425c92f:spreads:Dallas Stars",
@@ -48,7 +96,89 @@
    ]
   }
  ],
- "parlays": [],
+ "parlays": [
+  {
+   "name": "Safest 2-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "790af233087803c297861901ffa271d7:h2h:San Francisco 49ers",
+     "label": "San Francisco 49ers ML",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "league": "NFL",
+     "emoji": "\ud83c\udfc8",
+     "start": "2026-12-18T01:15:00Z",
+     "fair_prob": 0.8425,
+     "market": "Moneyline",
+     "price_str": "-650"
+    },
+    {
+     "id": "3c423eb32849c807946625f1a425c92f:spreads:Edmonton Oilers",
+     "label": "Edmonton Oilers +1.5",
+     "game": "Dallas Stars @ Edmonton Oilers",
+     "league": "NHL",
+     "emoji": "\ud83c\udfd2",
+     "start": "2026-12-18T01:10:00Z",
+     "fair_prob": 0.7037,
+     "market": "Spread",
+     "price_str": "-250"
+    }
+   ],
+   "book": "BetMGM",
+   "price": -163,
+   "price_str": "-163",
+   "hit_prob": 0.5929,
+   "ev": -0.0423,
+   "units": 0.0,
+   "payout_per_10": 16.15
+  },
+  {
+   "name": "Safest 3-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "790af233087803c297861901ffa271d7:h2h:San Francisco 49ers",
+     "label": "San Francisco 49ers ML",
+     "game": "San Francisco 49ers @ Los Angeles Chargers",
+     "league": "NFL",
+     "emoji": "\ud83c\udfc8",
+     "start": "2026-12-18T01:15:00Z",
+     "fair_prob": 0.8425,
+     "market": "Moneyline",
+     "price_str": "-650"
+    },
+    {
+     "id": "3c423eb32849c807946625f1a425c92f:spreads:Edmonton Oilers",
+     "label": "Edmonton Oilers +1.5",
+     "game": "Dallas Stars @ Edmonton Oilers",
+     "league": "NHL",
+     "emoji": "\ud83c\udfd2",
+     "start": "2026-12-18T01:10:00Z",
+     "fair_prob": 0.7037,
+     "market": "Spread",
+     "price_str": "-250"
+    },
+    {
+     "id": "a49a0cb4d2d6fcae0b51bc1552a1bd5b:h2h:Anaheim Ducks",
+     "label": "Anaheim Ducks ML",
+     "game": "Vancouver Canucks @ Anaheim Ducks",
+     "league": "NHL",
+     "emoji": "\ud83c\udfd2",
+     "start": "2026-12-17T02:10:00Z",
+     "fair_prob": 0.6927,
+     "market": "Moneyline",
+     "price_str": "-275"
+    }
+   ],
+   "book": "BetMGM",
+   "price": 120,
+   "price_str": "+120",
+   "hit_prob": 0.4107,
+   "ev": -0.0954,
+   "units": 0.0,
+   "payout_per_10": 22.03
+  }
+ ],
  "skips": [
   {
    "game": "San Francisco 49ers @ Los Angeles Chargers",
@@ -80,8 +210,8 @@
   }
  ],
  "movers": [],
- "date": "2026-12-17",
- "generated_at": "2026-12-17T00:11:07Z",
+ "date": "2026-12-16",
+ "generated_at": "2026-12-17T00:20:19Z",
  "demo": false,
  "leagues": [
   "NBA",
@@ -159,55 +289,55 @@
      "label": "Brooklyn Nets ML",
      "price_str": "+162",
      "book": "LowVig.ag",
-     "fair_prob": 0.3721,
-     "fair_price": "+169",
-     "ev": -0.0252,
+     "fair_prob": 0.3724,
+     "fair_price": "+168",
+     "ev": -0.0242,
      "confidence": 43
     },
     {
      "label": "Dallas Mavericks ML",
-     "price_str": "-184",
+     "price_str": "-180",
      "book": "FanDuel",
-     "fair_prob": 0.6279,
-     "fair_price": "-169",
-     "ev": -0.0308,
-     "confidence": 55
+     "fair_prob": 0.6276,
+     "fair_price": "-168",
+     "ev": -0.0238,
+     "confidence": 57
     },
     {
      "label": "Brooklyn Nets +4.5",
      "price_str": "-101",
      "book": "LowVig.ag",
-     "fair_prob": 0.4918,
+     "fair_prob": 0.4922,
      "fair_price": "+103",
-     "ev": -0.0212,
+     "ev": -0.0205,
      "confidence": 48
     },
     {
      "label": "Dallas Mavericks -4.5",
      "price_str": "-110",
      "book": "BetUS",
-     "fair_prob": 0.5082,
+     "fair_prob": 0.5078,
      "fair_price": "-103",
-     "ev": -0.0298,
-     "confidence": 49
+     "ev": -0.0306,
+     "confidence": 48
     },
     {
      "label": "Over 223.5",
-     "price_str": "-110",
+     "price_str": "-107",
      "book": "LowVig.ag",
-     "fair_prob": 0.5068,
-     "fair_price": "-103",
-     "ev": -0.0325,
-     "confidence": 43
+     "fair_prob": 0.5038,
+     "fair_price": "-102",
+     "ev": -0.0254,
+     "confidence": 44
     },
     {
      "label": "Under 223.5",
-     "price_str": "-104",
-     "book": "LowVig.ag",
-     "fair_prob": 0.4932,
-     "fair_price": "+103",
-     "ev": -0.0326,
-     "confidence": 46
+     "price_str": "-105",
+     "book": "DraftKings",
+     "fair_prob": 0.4962,
+     "fair_price": "+102",
+     "ev": -0.0312,
+     "confidence": 47
     }
    ]
   },
@@ -285,55 +415,55 @@
     {
      "label": "San Antonio Spurs ML",
      "price_str": "-140",
-     "book": "Bovada",
-     "fair_prob": 0.5653,
+     "book": "BetMGM",
+     "fair_prob": 0.5652,
      "fair_price": "-130",
-     "ev": -0.0309,
-     "confidence": 51
+     "ev": -0.0311,
+     "confidence": 50
     },
     {
      "label": "Toronto Raptors ML",
-     "price_str": "+126",
+     "price_str": "+127",
      "book": "LowVig.ag",
-     "fair_prob": 0.4347,
+     "fair_prob": 0.4348,
      "fair_price": "+130",
-     "ev": -0.0176,
-     "confidence": 47
+     "ev": -0.013,
+     "confidence": 48
     },
     {
      "label": "San Antonio Spurs -2.5",
-     "price_str": "-109",
+     "price_str": "-108",
      "book": "BetRivers",
-     "fair_prob": 0.5076,
+     "fair_prob": 0.5066,
      "fair_price": "-103",
-     "ev": -0.0267,
-     "confidence": 48
+     "ev": -0.0243,
+     "confidence": 49
     },
     {
      "label": "Toronto Raptors +2.5",
      "price_str": "-101",
      "book": "LowVig.ag",
-     "fair_prob": 0.4924,
+     "fair_prob": 0.4934,
      "fair_price": "+103",
-     "ev": -0.0201,
-     "confidence": 46
+     "ev": -0.0182,
+     "confidence": 47
     },
     {
      "label": "Over 217.5",
      "price_str": "-108",
      "book": "BetRivers",
-     "fair_prob": 0.4974,
+     "fair_prob": 0.4968,
      "fair_price": "+101",
-     "ev": -0.042,
-     "confidence": 37
+     "ev": -0.0433,
+     "confidence": 35
     },
     {
      "label": "Under 217.5",
      "price_str": "-110",
      "book": "FanDuel",
-     "fair_prob": 0.5026,
+     "fair_prob": 0.5032,
      "fair_price": "-101",
-     "ev": -0.0405,
+     "ev": -0.0393,
      "confidence": 38
     }
    ]
@@ -353,10 +483,10 @@
       "detail": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday."
      },
      {
-      "player": "Porter Martone",
+      "player": "Nikita Grebenkin",
       "position": "RW",
-      "status": "Day-To-Day",
-      "detail": "Martone (illness) will be a game-time decision for Wednesday's matchup with the Rangers, Jackie Spiegel of The Philadelphia Inquirer reports."
+      "status": "Injured Reserve",
+      "detail": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months."
      }
     ],
     "New York Rangers": [
@@ -379,10 +509,28 @@
       "detail": "Perreault (lower body) was put on injured reserve Thursday, per Mollie Walker of the New York Post."
      },
      {
+      "player": "Oliver Bjorkstrand",
+      "position": "RW",
+      "status": "Injured Reserve",
+      "detail": "Bjorkstrand (upper body) is expected to be sidelined for 2-3 months, Peter Baugh of The Athletic reports Saturday."
+     },
+     {
       "player": "Alberts Smits",
       "position": "D",
       "status": "Injured Reserve",
       "detail": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+     },
+     {
+      "player": "Joe Veleno",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Veleno (lower body) skated on his own before Friday's practice session, Colin Stephenson of Newsday reports."
+     },
+     {
+      "player": "Igor Shesterkin",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Shesterkin will require surgery and a lengthy rehab process to address his season-ending right knee injury, Vince Z. Mercogliano of The Athletic reports Sunday."
      },
      {
       "player": "Aidan Thompson",
@@ -405,39 +553,39 @@
    "markets": [
     {
      "label": "New York Rangers ML",
-     "price_str": "+138",
-     "book": "BetRivers",
-     "fair_prob": 0.4109,
-     "fair_price": "+143",
-     "ev": -0.0221,
-     "confidence": 43
+     "price_str": "+140",
+     "book": "Bovada",
+     "fair_prob": 0.4094,
+     "fair_price": "+144",
+     "ev": -0.0175,
+     "confidence": 46
     },
     {
      "label": "Philadelphia Flyers ML",
      "price_str": "-155",
      "book": "DraftKings",
-     "fair_prob": 0.5891,
-     "fair_price": "-143",
-     "ev": -0.0308,
-     "confidence": 51
+     "fair_prob": 0.5906,
+     "fair_price": "-144",
+     "ev": -0.0283,
+     "confidence": 54
     },
     {
      "label": "New York Rangers +1.5",
      "price_str": "-180",
      "book": "LowVig.ag",
-     "fair_prob": 0.6261,
-     "fair_price": "-167",
-     "ev": -0.026,
+     "fair_prob": 0.6244,
+     "fair_price": "-166",
+     "ev": -0.0287,
      "confidence": 50
     },
     {
      "label": "Philadelphia Flyers -1.5",
-     "price_str": "+165",
-     "book": "Bovada",
-     "fair_prob": 0.3739,
-     "fair_price": "+167",
-     "ev": -0.0092,
-     "confidence": 51
+     "price_str": "+160",
+     "book": "DraftKings",
+     "fair_prob": 0.3756,
+     "fair_price": "+166",
+     "ev": -0.0234,
+     "confidence": 47
     },
     {
      "label": "Over 6",
@@ -446,7 +594,7 @@
      "fair_prob": 0.4992,
      "fair_price": "+100",
      "ev": -0.0253,
-     "confidence": 46
+     "confidence": 47
     },
     {
      "label": "Under 6",
@@ -455,7 +603,7 @@
      "fair_prob": 0.5008,
      "fair_price": "-100",
      "ev": -0.0223,
-     "confidence": 43
+     "confidence": 44
     }
    ]
   },
@@ -495,19 +643,19 @@
      "label": "Chicago Bulls ML",
      "price_str": "-107",
      "book": "LowVig.ag",
-     "fair_prob": 0.4998,
-     "fair_price": "+100",
-     "ev": -0.0332,
-     "confidence": 43
+     "fair_prob": 0.5034,
+     "fair_price": "-101",
+     "ev": -0.0262,
+     "confidence": 44
     },
     {
      "label": "Utah Jazz ML",
-     "price_str": "-105",
+     "price_str": "+105",
      "book": "BetMGM",
-     "fair_prob": 0.5002,
-     "fair_price": "-100",
-     "ev": -0.0233,
-     "confidence": 51
+     "fair_prob": 0.4966,
+     "fair_price": "+101",
+     "ev": 0.0181,
+     "confidence": 63
     },
     {
      "label": "Chicago Bulls -1",
@@ -531,18 +679,18 @@
      "label": "Over 236.5",
      "price_str": "-110",
      "book": "FanDuel",
-     "fair_prob": 0.5033,
+     "fair_prob": 0.5022,
      "fair_price": "-101",
-     "ev": -0.0392,
-     "confidence": 38
+     "ev": -0.0413,
+     "confidence": 37
     },
     {
      "label": "Under 236.5",
-     "price_str": "-105",
-     "book": "BetMGM",
-     "fair_prob": 0.4967,
+     "price_str": "-106",
+     "book": "DraftKings",
+     "fair_prob": 0.4978,
      "fair_price": "+101",
-     "ev": -0.0302,
+     "ev": -0.0325,
      "confidence": 41
     }
    ]
@@ -559,7 +707,7 @@
       "player": "Quinten Post",
       "position": "C",
       "status": "Out",
-      "detail": "Post (ankle) has been ruled out for Wednesday's game against the Heat."
+      "detail": "Post (left ankle sprain) is questionable for Wednesday's game against the Heat."
      },
      {
       "player": "Karim Lopez",
@@ -605,37 +753,37 @@
      "label": "Memphis Grizzlies ML",
      "price_str": "+107",
      "book": "LowVig.ag",
-     "fair_prob": 0.4695,
+     "fair_prob": 0.47,
      "fair_price": "+113",
-     "ev": -0.028,
+     "ev": -0.0272,
      "confidence": 43
     },
     {
      "label": "Miami Heat ML",
      "price_str": "-120",
      "book": "DraftKings",
-     "fair_prob": 0.5305,
+     "fair_prob": 0.53,
      "fair_price": "-113",
-     "ev": -0.0275,
+     "ev": -0.0283,
      "confidence": 49
     },
     {
      "label": "Memphis Grizzlies +1.5",
      "price_str": "-101",
      "book": "LowVig.ag",
-     "fair_prob": 0.4934,
-     "fair_price": "+103",
-     "ev": -0.0181,
-     "confidence": 47
+     "fair_prob": 0.4943,
+     "fair_price": "+102",
+     "ev": -0.0164,
+     "confidence": 48
     },
     {
      "label": "Miami Heat -1.5",
      "price_str": "-110",
-     "book": "BetRivers",
-     "fair_prob": 0.5066,
-     "fair_price": "-103",
-     "ev": -0.0329,
-     "confidence": 46
+     "book": "BetMGM",
+     "fair_prob": 0.5057,
+     "fair_price": "-102",
+     "ev": -0.0345,
+     "confidence": 45
     },
     {
      "label": "Over 228",
@@ -730,21 +878,21 @@
     },
     {
      "label": "New Orleans Pelicans +6.5",
-     "price_str": "-106",
+     "price_str": "-108",
      "book": "LowVig.ag",
-     "fair_prob": 0.502,
+     "fair_prob": 0.5033,
      "fair_price": "-101",
-     "ev": -0.0244,
-     "confidence": 46
+     "ev": -0.0306,
+     "confidence": 48
     },
     {
      "label": "New York Knicks -6.5",
      "price_str": "-102",
      "book": "BetMGM",
-     "fair_prob": 0.498,
+     "fair_prob": 0.4967,
      "fair_price": "+101",
-     "ev": -0.0137,
-     "confidence": 54
+     "ev": -0.0164,
+     "confidence": 48
     },
     {
      "label": "Over 225.5",
@@ -820,54 +968,54 @@
      "label": "Oklahoma City Thunder ML",
      "price_str": "-737",
      "book": "LowVig.ag",
-     "fair_prob": 0.8544,
-     "fair_price": "-587",
-     "ev": -0.0297,
-     "confidence": 55
+     "fair_prob": 0.8525,
+     "fair_price": "-578",
+     "ev": -0.0318,
+     "confidence": 54
     },
     {
      "label": "Sacramento Kings ML",
-     "price_str": "+700",
+     "price_str": "+650",
      "book": "BetMGM",
-     "fair_prob": 0.1456,
-     "fair_price": "+587",
-     "ev": 0.1649,
-     "confidence": 63
+     "fair_prob": 0.1475,
+     "fair_price": "+578",
+     "ev": 0.106,
+     "confidence": 64
     },
     {
-     "label": "Oklahoma City Thunder -15.5",
-     "price_str": "-105",
-     "book": "FanDuel",
-     "fair_prob": 0.4939,
-     "fair_price": "+102",
-     "ev": -0.0357,
-     "confidence": 37
-    },
-    {
-     "label": "Sacramento Kings +15.5",
+     "label": "Oklahoma City Thunder -15",
      "price_str": "-110",
-     "book": "Bovada",
-     "fair_prob": 0.5061,
-     "fair_price": "-102",
-     "ev": -0.0339,
+     "book": "BetUS",
+     "fair_prob": 0.5067,
+     "fair_price": "-103",
+     "ev": -0.0327,
+     "confidence": 45
+    },
+    {
+     "label": "Sacramento Kings +15",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4933,
+     "fair_price": "+103",
+     "ev": -0.0183,
      "confidence": 38
     },
     {
      "label": "Over 224.5",
      "price_str": "-110",
-     "book": "Bovada",
-     "fair_prob": 0.5038,
-     "fair_price": "-102",
-     "ev": -0.0383,
+     "book": "BetMGM",
+     "fair_prob": 0.503,
+     "fair_price": "-101",
+     "ev": -0.0396,
      "confidence": 37
     },
     {
      "label": "Under 224.5",
-     "price_str": "-107",
-     "book": "DraftKings",
-     "fair_prob": 0.4962,
-     "fair_price": "+102",
-     "ev": -0.04,
+     "price_str": "-108",
+     "book": "FanDuel",
+     "fair_prob": 0.497,
+     "fair_price": "+101",
+     "ev": -0.0429,
      "confidence": 36
     }
    ]
@@ -1031,6 +1179,12 @@
       "position": "LW",
       "status": "Injured Reserve",
       "detail": "ir-nr"
+     },
+     {
+      "player": "Thatcher Demko",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Co-president of hockey operations Henrik Sedin said Monday that he hopes Demko (hip) will be ready to return before Christmas, Kevin Woodley of NHL.com reports."
      }
     ]
    },
@@ -1077,20 +1231,20 @@
     {
      "label": "Over 7",
      "price_str": "+105",
-     "book": "BetOnline.ag",
-     "fair_prob": 0.4713,
+     "book": "BetMGM",
+     "fair_prob": 0.4722,
      "fair_price": "+112",
-     "ev": -0.0339,
-     "confidence": 40
+     "ev": -0.032,
+     "confidence": 45
     },
     {
      "label": "Under 7",
      "price_str": "-120",
      "book": "BetUS",
-     "fair_prob": 0.5287,
+     "fair_prob": 0.5278,
      "fair_price": "-112",
-     "ev": -0.0307,
-     "confidence": 47
+     "ev": -0.0324,
+     "confidence": 42
     }
    ]
   },
@@ -1145,6 +1299,12 @@
       "position": "C",
       "status": "Injured Reserve",
       "detail": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+     },
+     {
+      "player": "Alexander Romanov",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "ir"
      }
     ]
    },
@@ -1155,20 +1315,20 @@
    "markets": [
     {
      "label": "Colorado Avalanche ML",
-     "price_str": "-260",
-     "book": "MyBookie.ag",
-     "fair_prob": 0.6996,
-     "fair_price": "-233",
-     "ev": -0.0313,
-     "confidence": 57
+     "price_str": "-265",
+     "book": "DraftKings",
+     "fair_prob": 0.7003,
+     "fair_price": "-234",
+     "ev": -0.0355,
+     "confidence": 56
     },
     {
      "label": "New York Islanders ML",
      "price_str": "+228",
      "book": "LowVig.ag",
-     "fair_prob": 0.3004,
-     "fair_price": "+233",
-     "ev": -0.0148,
+     "fair_prob": 0.2997,
+     "fair_price": "+234",
+     "ev": -0.0169,
      "confidence": 43
     },
     {
@@ -1311,19 +1471,19 @@
      "label": "Over 224.5",
      "price_str": "-105",
      "book": "BetMGM",
-     "fair_prob": 0.4976,
+     "fair_prob": 0.4964,
      "fair_price": "+101",
-     "ev": -0.0285,
-     "confidence": 38
+     "ev": -0.0308,
+     "confidence": 37
     },
     {
      "label": "Under 224.5",
      "price_str": "-108",
      "book": "BetRivers",
-     "fair_prob": 0.5024,
+     "fair_prob": 0.5036,
      "fair_price": "-101",
-     "ev": -0.0324,
-     "confidence": 37
+     "ev": -0.0301,
+     "confidence": 39
     }
    ]
   },
@@ -1663,6 +1823,12 @@
       "position": "C",
       "status": "Injured Reserve",
       "detail": "Catton underwent successful surgery to repair a fractured patella on Wednesday and is expected to miss at least five months."
+     },
+     {
+      "player": "Jared McCann",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "McCann (lower body) will be out for approximately 10 weeks, the team announced Sunday."
      }
     ]
    },
@@ -1674,37 +1840,37 @@
      "label": "Columbus Blue Jackets ML",
      "price_str": "-162",
      "book": "BetRivers",
-     "fair_prob": 0.6073,
-     "fair_price": "-155",
-     "ev": -0.0179,
-     "confidence": 57
+     "fair_prob": 0.609,
+     "fair_price": "-156",
+     "ev": -0.0151,
+     "confidence": 58
     },
     {
      "label": "Seattle Kraken ML",
      "price_str": "+153",
      "book": "Bovada",
-     "fair_prob": 0.3927,
-     "fair_price": "+155",
-     "ev": -0.0064,
-     "confidence": 49
+     "fair_prob": 0.391,
+     "fair_price": "+156",
+     "ev": -0.0107,
+     "confidence": 47
     },
     {
      "label": "Columbus Blue Jackets -1.5",
      "price_str": "+150",
      "book": "BetRivers",
-     "fair_prob": 0.394,
-     "fair_price": "+154",
-     "ev": -0.0149,
-     "confidence": 43
+     "fair_prob": 0.3958,
+     "fair_price": "+153",
+     "ev": -0.0105,
+     "confidence": 45
     },
     {
      "label": "Seattle Kraken +1.5",
-     "price_str": "-170",
-     "book": "DraftKings",
-     "fair_prob": 0.606,
-     "fair_price": "-154",
-     "ev": -0.0376,
-     "confidence": 42
+     "price_str": "-160",
+     "book": "BetMGM",
+     "fair_prob": 0.6042,
+     "fair_price": "-153",
+     "ev": -0.0182,
+     "confidence": 49
     },
     {
      "label": "Over 6",
@@ -1866,6 +2032,12 @@
       "position": "LW",
       "status": "Injured Reserve",
       "detail": "Soderblom (upper body) practiced in a non-contact sweater Friday, Seth Rorabaugh of Tribune-Review Sports reports."
+     },
+     {
+      "player": "Ryan Graves",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Graves (lower body) is out indefinitely and was placed on injured reserve Sunday."
      }
     ]
    },
@@ -1878,36 +2050,36 @@
      "label": "Los Angeles Kings ML",
      "price_str": "+107",
      "book": "Bovada",
-     "fair_prob": 0.4711,
+     "fair_prob": 0.4708,
      "fair_price": "+112",
-     "ev": -0.0249,
-     "confidence": 46
+     "ev": -0.0255,
+     "confidence": 50
     },
     {
      "label": "Pittsburgh Penguins ML",
      "price_str": "-120",
      "book": "BetOnline.ag",
-     "fair_prob": 0.5289,
+     "fair_prob": 0.5292,
      "fair_price": "-112",
-     "ev": -0.0303,
-     "confidence": 50
+     "ev": -0.0297,
+     "confidence": 46
     },
     {
      "label": "Los Angeles Kings +1.5",
      "price_str": "-235",
      "book": "Bovada",
-     "fair_prob": 0.6794,
+     "fair_prob": 0.679,
      "fair_price": "-212",
-     "ev": -0.0315,
+     "ev": -0.032,
      "confidence": 48
     },
     {
      "label": "Pittsburgh Penguins -1.5",
      "price_str": "+205",
      "book": "BetRivers",
-     "fair_prob": 0.3206,
+     "fair_prob": 0.321,
      "fair_price": "+212",
-     "ev": -0.0221,
+     "ev": -0.0211,
      "confidence": 38
     },
     {
@@ -1965,10 +2137,22 @@
       "detail": "Tanev (lower body) is week-to-week, according to Mark Masters of TSN on Monday."
      },
      {
+      "player": "Miles Wood",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Wood (undisclosed) was transferred to long-term injured reserve Wednesday, David Alter of The Hockey News reports."
+     },
+     {
       "player": "Marshall Rifai",
       "position": "D",
       "status": "Injured Reserve",
       "detail": "ir"
+     },
+     {
+      "player": "Max Domi",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Domi (back) was transferred from the non-roster list to long-term injured reserve Wednesday, per PuckPedia."
      },
      {
       "player": "Cade Webber",
@@ -2423,5 +2607,5 @@
   "helpline": "1-800-GAMBLER",
   "text": "Picks are research, not guarantees. Even the best edges lose often. Bet only what you can afford to lose, only where sports betting is legal for you."
  },
- "brief": "No Top Play today. Nothing cleared our confidence bar, and passing is a winning decision too. 3 games on the Skip list."
+ "brief": "No Top Play today. Nothing cleared our confidence bar, and passing is a winning decision too. 1 Best Bet found across 1 leagues. Low Risk / High Reward: Dallas Stars -1.5 at +250 on Bovada (3.7% edge, small stake). Safest 2-Leg Parlay: -163, hits about 59% of the time. 3 games on the Skip list."
 }
