@@ -5,7 +5,7 @@
     "preview": { "distribution": "internal" },
     "production": {
       "autoIncrement": true,
-      "env": { "EXPO_PUBLIC_DATA_URL": "https://YOUR-GITHUB-USERNAME.github.io/sharpslate" }
+      "env": { "EXPO_PUBLIC_DATA_URL": "https://jhg1-coder.github.io/sharpslate" }
     }
   },
   "submit": { "production": {} }
