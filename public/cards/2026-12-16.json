@@ -45,7 +45,10 @@
    "storylines": [
     "Dallas visits Edmonton in Western Conference play",
     "Capitals surge to a fifth straight win, beating the Stars 3-1 behind Protas and Ovechkin"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.4115
   }
  ],
  "parlays": [
@@ -82,7 +85,9 @@
    "hit_prob": 0.5929,
    "ev": -0.0423,
    "units": 0.0,
-   "payout_per_10": 16.15
+   "payout_per_10": 16.15,
+   "result": "W",
+   "profit": 0.153
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -128,7 +133,9 @@
    "hit_prob": 0.4107,
    "ev": -0.0954,
    "units": 0.0,
-   "payout_per_10": 22.03
+   "payout_per_10": 22.03,
+   "result": "W",
+   "profit": 0.3
   }
  ],
  "skips": [

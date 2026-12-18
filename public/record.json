@@ -1,18 +1,94 @@
 {
- "summary": {},
+ "summary": {
+  "Low Risk / High Reward": {
+   "record": "0-2-0",
+   "win_rate": 0.0,
+   "units": -0.5,
+   "roi": -1.0,
+   "avg_clv": 0.2104,
+   "beat_close_pct": 1.0
+  },
+  "All Picks": {
+   "record": "3-2-0",
+   "win_rate": 0.6,
+   "units": 0.15,
+   "roi": 0.124,
+   "avg_clv": 0.2104,
+   "beat_close_pct": 1.0
+  },
+  "Parlays": {
+   "record": "3-0-0",
+   "win_rate": 1.0,
+   "units": 0.66,
+   "roi": 0.8733,
+   "avg_clv": null,
+   "beat_close_pct": null
+  }
+ },
  "daily": [
   {
    "date": "2026-12-16",
-   "units": 0.0,
-   "cumulative": 0.0
+   "units": 0.2,
+   "cumulative": 0.2
   },
   {
    "date": "2026-12-17",
+   "units": -0.05,
+   "cumulative": 0.15
+  },
+  {
+   "date": "2026-12-18",
    "units": 0.0,
-   "cumulative": 0.0
+   "cumulative": 0.15
   }
  ],
  "calibration": [],
- "recent": [],
- "generated_at": "2026-12-17T21:20:49Z"
+ "recent": [
+  {
+   "date": "2026-12-17",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-124",
+   "result": "W",
+   "profit": 0.202
+  },
+  {
+   "date": "2026-12-17",
+   "category": "Low Risk / High Reward",
+   "label": "Los Angeles Chargers ML",
+   "game": "San Francisco 49ers @ Los Angeles Chargers",
+   "price_str": "+460",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-16",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "+120",
+   "result": "W",
+   "profit": 0.3
+  },
+  {
+   "date": "2026-12-16",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-163",
+   "result": "W",
+   "profit": 0.153
+  },
+  {
+   "date": "2026-12-16",
+   "category": "Low Risk / High Reward",
+   "label": "Dallas Stars -1.5",
+   "game": "Dallas Stars @ Edmonton Oilers",
+   "price_str": "+250",
+   "result": "L",
+   "profit": -0.25
+  }
+ ],
+ "generated_at": "2026-12-18T21:17:10Z"
 }

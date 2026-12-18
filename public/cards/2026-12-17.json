@@ -105,7 +105,10 @@
    "storylines": [
     "Week 15 TNF 49ers at Chargers: Highlights, key plays",
     "How to bet 49ers-Chargers: Tips, analysis and our top prop plays"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0093
   }
  ],
  "parlays": [
@@ -142,7 +145,9 @@
    "hit_prob": 0.5267,
    "ev": -0.0497,
    "units": 0.0,
-   "payout_per_10": 18.04
+   "payout_per_10": 18.04,
+   "result": "W",
+   "profit": 0.202
   },
   {
    "name": "Safest 3-Leg Parlay",
