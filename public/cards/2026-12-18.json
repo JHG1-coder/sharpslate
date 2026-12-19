@@ -98,7 +98,10 @@
     "Chicago Bulls missing Caleb Wilson",
     "Questionable: Noa Essengue (F)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "W",
+   "profit": 1.25,
+   "clv": 0.0114
   },
   {
    "id": "f8d1f260b9ff6b176b16106428da0105:h2h:Utah Jazz",
@@ -147,7 +150,10 @@
     "Utah Jazz missing Darryn Peterson, Josh Green",
     "Questionable: Baylor Scheierman (G)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0082
   }
  ],
  "parlays": [

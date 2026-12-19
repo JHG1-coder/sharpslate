@@ -50,7 +50,10 @@
    "storylines": [
     "Wysh List: Will the Minnesota Wild keep Quinn Hughes?",
     "Wild take on the Ducks following overtime victory"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.018
   }
  ],
  "longshots": [
@@ -193,7 +196,9 @@
    "hit_prob": 0.4218,
    "ev": -0.1182,
    "units": 0.0,
-   "payout_per_10": 20.9
+   "payout_per_10": 20.9,
+   "result": "L",
+   "profit": -0.25
   }
  ],
  "skips": [
