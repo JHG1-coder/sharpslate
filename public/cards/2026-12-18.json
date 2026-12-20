@@ -49,7 +49,10 @@
     "Philadelphia Eagles missing Kelee Ringo, Riq Woolen, Darius Cooper",
     "Questionable: Mac McWilliams (CB), Jonathan Jones (CB), Drew Kendall (C)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0111
   },
   {
    "id": "29e4766ce10a58ce47c86c23243d6916:h2h:Chicago Bulls",
@@ -190,7 +193,9 @@
    "hit_prob": 0.5699,
    "ev": -0.0463,
    "units": 0.0,
-   "payout_per_10": 16.73
+   "payout_per_10": 16.73,
+   "result": "W",
+   "profit": 0.169
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -236,7 +241,9 @@
    "hit_prob": 0.4786,
    "ev": -0.0925,
    "units": 0.0,
-   "payout_per_10": 18.96
+   "payout_per_10": 18.96,
+   "result": "L",
+   "profit": -0.25
   }
  ],
  "skips": [
