@@ -48,7 +48,10 @@
     "Arizona Cardinals missing Jeremiyah Love",
     "Questionable: Wydett Williams Jr. (S), Teagan Quitoriano (TE), Carson Beck (QB)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0086
   },
   {
    "id": "8656fcbe77822d6ef8d0f33ed0424fda:totals:Over",
@@ -89,7 +92,10 @@
    "storylines": [
     "Barkey scores twice, Flyers beat Red Wings 5-2 for 4th straight win",
     "Detroit Red Wings vs. Philadelphia Flyers: Game Highlights"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.5,
+   "clv": -0.0125
   }
  ],
  "longshots": [
@@ -181,7 +187,9 @@
    "hit_prob": 0.6184,
    "ev": -0.0346,
    "units": 0.0,
-   "payout_per_10": 15.61
+   "payout_per_10": 15.61,
+   "result": "W",
+   "profit": 0.14
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -227,7 +235,9 @@
    "hit_prob": 0.5369,
    "ev": -0.0736,
    "units": 0.0,
-   "payout_per_10": 17.26
+   "payout_per_10": 17.26,
+   "result": "W",
+   "profit": 0.181
   }
  ],
  "skips": [

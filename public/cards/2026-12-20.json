@@ -47,7 +47,10 @@
    "injuries": [
     "Sacramento Kings missing Keegan Murray, Ben Simmons"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0048
   }
  ],
  "parlays": [
@@ -84,7 +87,9 @@
    "hit_prob": 0.5917,
    "ev": -0.0475,
    "units": 0.0,
-   "payout_per_10": 16.1
+   "payout_per_10": 16.1,
+   "result": "W",
+   "profit": 0.152
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -130,7 +135,9 @@
    "hit_prob": 0.4507,
    "ev": -0.0836,
    "units": 0.0,
-   "payout_per_10": 20.33
+   "payout_per_10": 20.33,
+   "result": "W",
+   "profit": 0.258
   }
  ],
  "skips": [

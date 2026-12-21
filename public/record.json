@@ -1,36 +1,36 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "1-5-0",
-   "win_rate": 0.167,
-   "units": -0.25,
-   "roi": -0.1429,
-   "avg_clv": 0.0767,
+   "record": "1-6-0",
+   "win_rate": 0.143,
+   "units": -0.5,
+   "roi": -0.25,
+   "avg_clv": 0.0665,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "5-8-0",
-   "win_rate": 0.385,
-   "units": -0.18,
-   "roi": -0.0503,
-   "avg_clv": 0.0683,
-   "beat_close_pct": 1.0
+   "record": "9-11-0",
+   "win_rate": 0.45,
+   "units": -0.44,
+   "roi": -0.0809,
+   "avg_clv": 0.0479,
+   "beat_close_pct": 0.9
   },
   "Parlays": {
-   "record": "4-2-0",
-   "win_rate": 0.667,
-   "units": 0.32,
-   "roi": 0.216,
+   "record": "8-2-0",
+   "win_rate": 0.8,
+   "units": 1.06,
+   "roi": 0.422,
    "avg_clv": null,
    "beat_close_pct": null
   },
   "Best Bets": {
-   "record": "0-1-0",
+   "record": "0-3-0",
    "win_rate": 0.0,
-   "units": -0.25,
+   "units": -1.0,
    "roi": -1.0,
-   "avg_clv": 0.018,
-   "beat_close_pct": 1.0
+   "avg_clv": 0.0047,
+   "beat_close_pct": 0.667
   }
  },
  "daily": [
@@ -51,30 +51,104 @@
   },
   {
    "date": "2026-12-19",
-   "units": -0.25,
-   "cumulative": -0.18
+   "units": -0.68,
+   "cumulative": -0.61
   },
   {
    "date": "2026-12-20",
+   "units": 0.16,
+   "cumulative": -0.45
+  },
+  {
+   "date": "2026-12-21",
    "units": 0.0,
-   "cumulative": -0.18
+   "cumulative": -0.45
   }
  ],
  "calibration": [
   {
    "bucket": "10-20%",
    "predicted": 0.15,
-   "actual": 0.2,
-   "n": 5
+   "actual": 0.167,
+   "n": 6
+  },
+  {
+   "bucket": "50-60%",
+   "predicted": 0.55,
+   "actual": 0.833,
+   "n": 6
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-20",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "+103",
+   "result": "W",
+   "profit": 0.258
+  },
+  {
+   "date": "2026-12-20",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-164",
+   "result": "W",
+   "profit": 0.152
+  },
+  {
+   "date": "2026-12-20",
+   "category": "Low Risk / High Reward",
+   "label": "Sacramento Kings ML",
+   "game": "Sacramento Kings @ Miami Heat",
+   "price_str": "+575",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-19",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "-138",
+   "result": "W",
+   "profit": 0.181
+  },
+  {
+   "date": "2026-12-19",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-178",
+   "result": "W",
+   "profit": 0.14
+  },
   {
    "date": "2026-12-19",
    "category": "Low Risk / High Reward",
    "label": "Philadelphia Eagles ML",
    "game": "Seattle Seahawks @ Philadelphia Eagles",
    "price_str": "+560",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-19",
+   "category": "Best Bets",
+   "label": "Over 5.5",
+   "game": "Tampa Bay Lightning @ Detroit Red Wings",
+   "price_str": "-108",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-19",
+   "category": "Best Bets",
+   "label": "Arizona Cardinals ML",
+   "game": "New York Jets @ Arizona Cardinals",
+   "price_str": "+210",
    "result": "L",
    "profit": -0.25
   },
@@ -187,5 +261,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-20T21:28:44Z"
+ "generated_at": "2026-12-21T21:23:12Z"
 }
