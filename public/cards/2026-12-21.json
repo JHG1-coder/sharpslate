@@ -52,7 +52,10 @@
    "storylines": [
     "Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
     "Patriots-Chiefs betting preview: Tips, analysis and our top prop plays"
-   ]
+   ],
+   "result": "W",
+   "profit": 2.7,
+   "clv": 0.0151
   },
   {
    "id": "483be8704eeb3002663fd426b539bc84:h2h:Indiana Pacers",
@@ -104,7 +107,10 @@
    "storylines": [
     "Lakers might mount legal challenge amid RSN's possible closure",
     "Los Angeles plays Indiana, seeks 5th straight win"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0142
   },
   {
    "id": "9536629c7d2edf902f2dd7eac0729c35:h2h:Los Angeles Clippers",
@@ -154,7 +160,10 @@
    "storylines": [
     "Los Angeles faces Denver on 5-game home skid",
     "Pascal Siakam, Andrew Nembhard carry Pacers past Clippers 132-124"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0097
   }
  ],
  "parlays": [
@@ -191,7 +200,9 @@
    "hit_prob": 0.6398,
    "ev": -0.0484,
    "units": 0.0,
-   "payout_per_10": 14.87
+   "payout_per_10": 14.87,
+   "result": "W",
+   "profit": 0.122
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -237,7 +248,9 @@
    "hit_prob": 0.5302,
    "ev": -0.0876,
    "units": 0.0,
-   "payout_per_10": 17.21
+   "payout_per_10": 17.21,
+   "result": "L",
+   "profit": -0.25
   }
  ],
  "skips": [

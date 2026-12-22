@@ -23,294 +23,6 @@
   "fair_prob": 0.5004,
   "price": -107
  },
- "2b68e7dbac365b07cf0f50bb3b6ae033:h2h:Brooklyn Nets": {
-  "fair_prob": 0.3721,
-  "price": 162
- },
- "2b68e7dbac365b07cf0f50bb3b6ae033:h2h:Dallas Mavericks": {
-  "fair_prob": 0.6279,
-  "price": -184
- },
- "2b68e7dbac365b07cf0f50bb3b6ae033:spreads:Brooklyn Nets": {
-  "fair_prob": 0.4918,
-  "price": -101
- },
- "2b68e7dbac365b07cf0f50bb3b6ae033:spreads:Dallas Mavericks": {
-  "fair_prob": 0.5082,
-  "price": -110
- },
- "2b68e7dbac365b07cf0f50bb3b6ae033:totals:Over": {
-  "fair_prob": 0.5068,
-  "price": -110
- },
- "2b68e7dbac365b07cf0f50bb3b6ae033:totals:Under": {
-  "fair_prob": 0.4932,
-  "price": -104
- },
- "8f086ea69c49c3442192198a95bc79e8:h2h:San Antonio Spurs": {
-  "fair_prob": 0.5653,
-  "price": -140
- },
- "8f086ea69c49c3442192198a95bc79e8:h2h:Toronto Raptors": {
-  "fair_prob": 0.4347,
-  "price": 126
- },
- "8f086ea69c49c3442192198a95bc79e8:spreads:San Antonio Spurs": {
-  "fair_prob": 0.5076,
-  "price": -109
- },
- "8f086ea69c49c3442192198a95bc79e8:spreads:Toronto Raptors": {
-  "fair_prob": 0.4924,
-  "price": -101
- },
- "8f086ea69c49c3442192198a95bc79e8:totals:Over": {
-  "fair_prob": 0.4974,
-  "price": -108
- },
- "8f086ea69c49c3442192198a95bc79e8:totals:Under": {
-  "fair_prob": 0.5026,
-  "price": -110
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:h2h:Chicago Bulls": {
-  "fair_prob": 0.4998,
-  "price": -107
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:h2h:Utah Jazz": {
-  "fair_prob": 0.5002,
-  "price": -105
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:spreads:Chicago Bulls": {
-  "fair_prob": 0.4898,
-  "price": 100
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:spreads:Utah Jazz": {
-  "fair_prob": 0.5102,
-  "price": -110
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:totals:Over": {
-  "fair_prob": 0.5033,
-  "price": -110
- },
- "e746cc4d682ab4de0e5f5f8d43e995c2:totals:Under": {
-  "fair_prob": 0.4967,
-  "price": -105
- },
- "22473e82c56f0132a1d7b7f6a17369b2:h2h:Memphis Grizzlies": {
-  "fair_prob": 0.4695,
-  "price": 107
- },
- "22473e82c56f0132a1d7b7f6a17369b2:h2h:Miami Heat": {
-  "fair_prob": 0.5305,
-  "price": -120
- },
- "22473e82c56f0132a1d7b7f6a17369b2:spreads:Memphis Grizzlies": {
-  "fair_prob": 0.4934,
-  "price": -101
- },
- "22473e82c56f0132a1d7b7f6a17369b2:spreads:Miami Heat": {
-  "fair_prob": 0.5066,
-  "price": -110
- },
- "22473e82c56f0132a1d7b7f6a17369b2:totals:Over": {
-  "fair_prob": 0.5033,
-  "price": -110
- },
- "22473e82c56f0132a1d7b7f6a17369b2:totals:Under": {
-  "fair_prob": 0.4967,
-  "price": -104
- },
- "70168519507adc9713c8efb4db3d0947:h2h:New Orleans Pelicans": {
-  "fair_prob": 0.3144,
-  "price": 210
- },
- "70168519507adc9713c8efb4db3d0947:h2h:New York Knicks": {
-  "fair_prob": 0.6856,
-  "price": -240
- },
- "70168519507adc9713c8efb4db3d0947:spreads:New Orleans Pelicans": {
-  "fair_prob": 0.502,
-  "price": -106
- },
- "70168519507adc9713c8efb4db3d0947:spreads:New York Knicks": {
-  "fair_prob": 0.498,
-  "price": -102
- },
- "70168519507adc9713c8efb4db3d0947:totals:Over": {
-  "fair_prob": 0.4976,
-  "price": -107
- },
- "70168519507adc9713c8efb4db3d0947:totals:Under": {
-  "fair_prob": 0.5024,
-  "price": -110
- },
- "17d31bfbbb6873458ab165e698b20714:h2h:Oklahoma City Thunder": {
-  "fair_prob": 0.8544,
-  "price": -737
- },
- "17d31bfbbb6873458ab165e698b20714:h2h:Sacramento Kings": {
-  "fair_prob": 0.1456,
-  "price": 700
- },
- "17d31bfbbb6873458ab165e698b20714:spreads:Oklahoma City Thunder": {
-  "fair_prob": 0.4939,
-  "price": -105
- },
- "17d31bfbbb6873458ab165e698b20714:spreads:Sacramento Kings": {
-  "fair_prob": 0.5061,
-  "price": -110
- },
- "17d31bfbbb6873458ab165e698b20714:totals:Over": {
-  "fair_prob": 0.5038,
-  "price": -110
- },
- "17d31bfbbb6873458ab165e698b20714:totals:Under": {
-  "fair_prob": 0.4962,
-  "price": -107
- },
- "7e166451c3b8a399a026860b1dd00ab6:h2h:Houston Rockets": {
-  "fair_prob": 0.87,
-  "price": -901
- },
- "7e166451c3b8a399a026860b1dd00ab6:h2h:Milwaukee Bucks": {
-  "fair_prob": 0.13,
-  "price": 700
- },
- "7e166451c3b8a399a026860b1dd00ab6:spreads:Houston Rockets": {
-  "fair_prob": 0.496,
-  "price": -105
- },
- "7e166451c3b8a399a026860b1dd00ab6:spreads:Milwaukee Bucks": {
-  "fair_prob": 0.504,
-  "price": -110
- },
- "7e166451c3b8a399a026860b1dd00ab6:totals:Over": {
-  "fair_prob": 0.4963,
-  "price": -105
- },
- "7e166451c3b8a399a026860b1dd00ab6:totals:Under": {
-  "fair_prob": 0.5037,
-  "price": -107
- },
- "16f867fb5d297f5c60361395cdce6950:h2h:Los Angeles Lakers": {
-  "fair_prob": 0.4561,
-  "price": 114
- },
- "16f867fb5d297f5c60361395cdce6950:h2h:Minnesota Timberwolves": {
-  "fair_prob": 0.5439,
-  "price": -125
- },
- "16f867fb5d297f5c60361395cdce6950:spreads:Los Angeles Lakers": {
-  "fair_prob": 0.5032,
-  "price": -110
- },
- "16f867fb5d297f5c60361395cdce6950:spreads:Minnesota Timberwolves": {
-  "fair_prob": 0.4968,
-  "price": -105
- },
- "16f867fb5d297f5c60361395cdce6950:totals:Over": {
-  "fair_prob": 0.4976,
-  "price": -105
- },
- "16f867fb5d297f5c60361395cdce6950:totals:Under": {
-  "fair_prob": 0.5024,
-  "price": -108
- },
- "eca1b2343384636713f0f0e21860024e:h2h:New York Rangers": {
-  "fair_prob": 0.4109,
-  "price": 138
- },
- "eca1b2343384636713f0f0e21860024e:h2h:Philadelphia Flyers": {
-  "fair_prob": 0.5891,
-  "price": -155
- },
- "eca1b2343384636713f0f0e21860024e:spreads:New York Rangers": {
-  "fair_prob": 0.6261,
-  "price": -180
- },
- "eca1b2343384636713f0f0e21860024e:spreads:Philadelphia Flyers": {
-  "fair_prob": 0.3739,
-  "price": 165
- },
- "eca1b2343384636713f0f0e21860024e:totals:Over": {
-  "fair_prob": 0.4992,
-  "price": -105
- },
- "eca1b2343384636713f0f0e21860024e:totals:Under": {
-  "fair_prob": 0.5008,
-  "price": -105
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:h2h:Anaheim Ducks": {
-  "fair_prob": 0.6927,
-  "price": -240
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:h2h:Vancouver Canucks": {
-  "fair_prob": 0.3073,
-  "price": 230
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:spreads:Anaheim Ducks": {
-  "fair_prob": 0.5033,
-  "price": -108
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:spreads:Vancouver Canucks": {
-  "fair_prob": 0.4967,
-  "price": -105
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:totals:Over": {
-  "fair_prob": 0.4713,
-  "price": 105
- },
- "a49a0cb4d2d6fcae0b51bc1552a1bd5b:totals:Under": {
-  "fair_prob": 0.5287,
-  "price": -120
- },
- "7271b9962406c9e10dd72674d962e942:h2h:Colorado Avalanche": {
-  "fair_prob": 0.6996,
-  "price": -260
- },
- "7271b9962406c9e10dd72674d962e942:h2h:New York Islanders": {
-  "fair_prob": 0.3004,
-  "price": 228
- },
- "7271b9962406c9e10dd72674d962e942:spreads:Colorado Avalanche": {
-  "fair_prob": 0.4908,
-  "price": -103
- },
- "7271b9962406c9e10dd72674d962e942:spreads:New York Islanders": {
-  "fair_prob": 0.5092,
-  "price": -110
- },
- "7271b9962406c9e10dd72674d962e942:totals:Over": {
-  "fair_prob": 0.5264,
-  "price": -120
- },
- "7271b9962406c9e10dd72674d962e942:totals:Under": {
-  "fair_prob": 0.4736,
-  "price": 105
- },
- "8c681e403be2a64a5d683474c05c3487:h2h:San Jose Sharks": {
-  "fair_prob": 0.3194,
-  "price": 205
- },
- "8c681e403be2a64a5d683474c05c3487:h2h:Vegas Golden Knights": {
-  "fair_prob": 0.6806,
-  "price": -235
- },
- "8c681e403be2a64a5d683474c05c3487:spreads:San Jose Sharks": {
-  "fair_prob": 0.522,
-  "price": -118
- },
- "8c681e403be2a64a5d683474c05c3487:spreads:Vegas Golden Knights": {
-  "fair_prob": 0.478,
-  "price": 105
- },
- "8c681e403be2a64a5d683474c05c3487:totals:Over": {
-  "fair_prob": 0.5486,
-  "price": -125
- },
- "8c681e403be2a64a5d683474c05c3487:totals:Under": {
-  "fair_prob": 0.4514,
-  "price": 117
- },
  "3b3e455113b3bc8dc82fb33d50601d10:h2h:Calgary Flames": {
   "fair_prob": 0.3363,
   "price": 190
@@ -2726,5 +2438,85 @@
  "98ab16981c6f18cf5ff529680ce03413:totals:Under": {
   "fair_prob": 0.4716,
   "price": 105
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:h2h:Toronto Raptors": {
+  "fair_prob": 0.487,
+  "price": 100
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:h2h:Washington Wizards": {
+  "fair_prob": 0.513,
+  "price": -113
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:spreads:Toronto Raptors": {
+  "fair_prob": 0.5,
+  "price": -106
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:spreads:Washington Wizards": {
+  "fair_prob": 0.5,
+  "price": -106
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:totals:Over": {
+  "fair_prob": 0.5051,
+  "price": -110
+ },
+ "d21907eacb8c50d2d52ce084bc76c9e6:totals:Under": {
+  "fair_prob": 0.4949,
+  "price": -104
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:h2h:Detroit Pistons": {
+  "fair_prob": 0.4813,
+  "price": 100
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:h2h:Oklahoma City Thunder": {
+  "fair_prob": 0.5187,
+  "price": -116
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:spreads:Detroit Pistons": {
+  "fair_prob": 0.496,
+  "price": -104
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:spreads:Oklahoma City Thunder": {
+  "fair_prob": 0.504,
+  "price": -108
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:totals:Over": {
+  "fair_prob": 0.5028,
+  "price": -107
+ },
+ "e7cb4b3b5396a6dc9d3a7a3507fde0c9:totals:Under": {
+  "fair_prob": 0.4972,
+  "price": -105
+ },
+ "579feb8412bfc62b1689f8f81b86796d:h2h:Dallas Mavericks": {
+  "fair_prob": 0.5648,
+  "price": -134
+ },
+ "579feb8412bfc62b1689f8f81b86796d:h2h:Golden State Warriors": {
+  "fair_prob": 0.4352,
+  "price": 127
+ },
+ "579feb8412bfc62b1689f8f81b86796d:spreads:Dallas Mavericks": {
+  "fair_prob": 0.4994,
+  "price": -106
+ },
+ "579feb8412bfc62b1689f8f81b86796d:spreads:Golden State Warriors": {
+  "fair_prob": 0.5006,
+  "price": -105
+ },
+ "579feb8412bfc62b1689f8f81b86796d:totals:Over": {
+  "fair_prob": 0.5016,
+  "price": -107
+ },
+ "579feb8412bfc62b1689f8f81b86796d:totals:Under": {
+  "fair_prob": 0.4984,
+  "price": -105
+ },
+ "ef50e8971b9ce8ebd505fdb998876cb6:totals:Over": {
+  "fair_prob": 0.503,
+  "price": -109
+ },
+ "ef50e8971b9ce8ebd505fdb998876cb6:totals:Under": {
+  "fair_prob": 0.497,
+  "price": -105
  }
 }

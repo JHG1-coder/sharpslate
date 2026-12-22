@@ -1,26 +1,26 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "1-6-0",
-   "win_rate": 0.143,
-   "units": -0.5,
-   "roi": -0.25,
-   "avg_clv": 0.0665,
+   "record": "2-8-0",
+   "win_rate": 0.2,
+   "units": 1.45,
+   "roi": 0.4462,
+   "avg_clv": 0.0504,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "9-11-0",
-   "win_rate": 0.45,
-   "units": -0.44,
-   "roi": -0.0809,
-   "avg_clv": 0.0479,
-   "beat_close_pct": 0.9
+   "record": "11-14-0",
+   "win_rate": 0.44,
+   "units": 1.38,
+   "roi": 0.1899,
+   "avg_clv": 0.0399,
+   "beat_close_pct": 0.923
   },
   "Parlays": {
-   "record": "8-2-0",
-   "win_rate": 0.8,
-   "units": 1.06,
-   "roi": 0.422,
+   "record": "9-3-0",
+   "win_rate": 0.75,
+   "units": 0.93,
+   "roi": 0.309,
    "avg_clv": null,
    "beat_close_pct": null
   },
@@ -61,25 +61,75 @@
   },
   {
    "date": "2026-12-21",
+   "units": 1.82,
+   "cumulative": 1.38
+  },
+  {
+   "date": "2026-12-22",
    "units": 0.0,
-   "cumulative": -0.45
+   "cumulative": 1.38
   }
  ],
  "calibration": [
   {
    "bucket": "10-20%",
    "predicted": 0.15,
-   "actual": 0.167,
-   "n": 6
+   "actual": 0.286,
+   "n": 7
   },
   {
    "bucket": "50-60%",
    "predicted": 0.55,
-   "actual": 0.833,
-   "n": 6
+   "actual": 0.714,
+   "n": 7
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-21",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "-139",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-21",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-205",
+   "result": "W",
+   "profit": 0.122
+  },
+  {
+   "date": "2026-12-21",
+   "category": "Low Risk / High Reward",
+   "label": "Los Angeles Clippers ML",
+   "game": "Denver Nuggets @ Los Angeles Clippers",
+   "price_str": "+410",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-21",
+   "category": "Low Risk / High Reward",
+   "label": "Indiana Pacers ML",
+   "game": "Indiana Pacers @ Los Angeles Lakers",
+   "price_str": "+370",
+   "result": "L",
+   "profit": -0.5
+  },
+  {
+   "date": "2026-12-21",
+   "category": "Low Risk / High Reward",
+   "label": "New England Patriots ML",
+   "game": "New England Patriots @ Kansas City Chiefs",
+   "price_str": "+540",
+   "result": "W",
+   "profit": 2.7
+  },
   {
    "date": "2026-12-20",
    "category": "Parlays",
@@ -261,5 +311,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-21T21:23:12Z"
+ "generated_at": "2026-12-22T21:19:05Z"
 }
