@@ -1,0 +1,1331 @@
+{
+ "top_play": null,
+ "best_bets": [],
+ "longshots": [],
+ "parlays": [
+  {
+   "name": "Safest 2-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "3f226ec5402c6ec4d84a59be80c2fa67:h2h:Houston Texans",
+     "label": "Houston Texans ML",
+     "game": "Houston Texans @ Philadelphia Eagles",
+     "league": "NFL",
+     "emoji": "\ud83c\udfc8",
+     "start": "2026-12-25T01:15:00Z",
+     "fair_prob": 0.7211,
+     "market": "Moneyline",
+     "price_str": "-292"
+    },
+    {
+     "id": "2828c07018dfafbe96aba205809cc7ac:h2h:Chicago Bears",
+     "label": "Chicago Bears ML",
+     "game": "Green Bay Packers @ Chicago Bears",
+     "league": "NFL",
+     "emoji": "\ud83c\udfc8",
+     "start": "2026-12-25T18:00:00Z",
+     "fair_prob": 0.6219,
+     "market": "Moneyline",
+     "price_str": "-167"
+    }
+   ],
+   "book": "DraftKings",
+   "price": 115,
+   "price_str": "+115",
+   "hit_prob": 0.4485,
+   "ev": -0.0375,
+   "units": 0.0,
+   "payout_per_10": 21.46
+  },
+  {
+   "name": "Safest 3-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "3f226ec5402c6ec4d84a59be80c2fa67:h2h:Houston Texans",
+     "label": "Houston Texans ML",
+     "game": "Houston Texans @ Philadelphia Eagles",
+     "league": "NFL",
+     "emoji": "\ud83c\udfc8",
+     "start": "2026-12-25T01:15:00Z",
+     "fair_prob": 0.7211,
+     "market": "Moneyline",
+     "price_str": "-295"
+    },
+    {
+     "id": "d60e7fc0690e4dff121a086395e24de4:h2h:Boston Celtics",
+     "label": "Boston Celtics ML",
+     "game": "Miami Heat @ Boston Celtics",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-25T19:30:00Z",
+     "fair_prob": 0.6686,
+     "market": "Moneyline",
+     "price_str": "-219"
+    },
+    {
+     "id": "2b7218aa25cf98318a40e6f2469a5c5d:h2h:Minnesota Timberwolves",
+     "label": "Minnesota Timberwolves ML",
+     "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-26T01:00:00Z",
+     "fair_prob": 0.6596,
+     "market": "Moneyline",
+     "price_str": "-219"
+    }
+   ],
+   "book": "LowVig.ag",
+   "price": 184,
+   "price_str": "+184",
+   "hit_prob": 0.318,
+   "ev": -0.0965,
+   "units": 0.0,
+   "payout_per_10": 28.41
+  }
+ ],
+ "skips": [
+  {
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "start": "2026-12-25T01:15:00Z",
+   "reasons": [
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  },
+  {
+   "game": "Buffalo Bills @ Denver Broncos",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "start": "2026-12-25T21:30:00Z",
+   "reasons": [
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  },
+  {
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "start": "2026-12-26T01:15:00Z",
+   "reasons": [
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "id": "3f226ec5402c6ec4d84a59be80c2fa67:h2h:Houston Texans",
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "sport_key": "americanfootball_nfl",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "start": "2026-12-25T01:15:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Houston Texans",
+   "label": "Houston Texans ML",
+   "point": null,
+   "price": -285,
+   "price_str": "-285",
+   "book": "BetUS",
+   "book_key": "betus",
+   "prices": {
+    "DraftKings": -292,
+    "FanDuel": -320,
+    "BetMGM": -295,
+    "MyBookie.ag": -303,
+    "BetUS": -285,
+    "LowVig.ag": -295,
+    "BetOnline.ag": -295,
+    "BetRivers": -335,
+    "Bovada": -295
+   },
+   "fair_prob": 0.7211,
+   "fair_price": "-259",
+   "ev": -0.0258,
+   "books": 9,
+   "disagreement": 0.0064,
+   "movement": -0.0272,
+   "confidence": 41,
+   "units": 0.0,
+   "why": [
+    "Market has moved against this side (-2.7 pts of win probability since open)",
+    "Sharp books are lower on this side"
+   ],
+   "injuries": [
+    "Philadelphia Eagles without Riq Woolen, Byron Young, Joe Milton III",
+    "Houston Texans missing Ed Ingram, Tommy Togiai, Henry To'oTo'o",
+    "Questionable: Jalen Carter (DT), Kelee Ringo (CB), Jonathan Jones (CB)"
+   ],
+   "storylines": [
+    "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays"
+   ]
+  }
+ ],
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T21:19:06Z",
+ "demo": false,
+ "leagues": [
+  "NBA",
+  "NFL"
+ ],
+ "markets_scanned": 54,
+ "games": 9,
+ "slate": [
+  {
+   "event_id": "3f226ec5402c6ec4d84a59be80c2fa67",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "start": "2026-12-25T01:15:00Z",
+   "injuries": {
+    "Philadelphia Eagles": [
+     {
+      "player": "Riq Woolen",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Woolen (quadriceps) won't play in Thursday's game versus Houston."
+     },
+     {
+      "player": "Byron Young",
+      "position": "DT",
+      "status": "Injured Reserve",
+      "detail": "The Eagles placed Young (pectoral) on injured reserve Wednesday."
+     },
+     {
+      "player": "Joe Milton III",
+      "position": "QB",
+      "status": "Injured Reserve",
+      "detail": "The Eagles placed Milton (ankle) on injured reserve Wednesday."
+     },
+     {
+      "player": "Darius Cooper",
+      "position": "WR",
+      "status": "Out",
+      "detail": "Cooper (knee) has been ruled out for Thursday's game against the Texans."
+     },
+     {
+      "player": "Saquon Barkley",
+      "position": "RB",
+      "status": "Injured Reserve",
+      "detail": "The Eagles placed Barkley (neck) on injured reserve Wednesday."
+     },
+     {
+      "player": "Will Shipley",
+      "position": "RB",
+      "status": "Out",
+      "detail": "Shipley (abdomen) has been ruled out for Thursday's game against the Texans."
+     },
+     {
+      "player": "Jalen Carter",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "Carter (neck) is listed as questionable for Thursday's game against Houston."
+     },
+     {
+      "player": "Kelee Ringo",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Jonathan Jones",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": "questionable"
+     }
+    ],
+    "Houston Texans": [
+     {
+      "player": "Ed Ingram",
+      "position": "G",
+      "status": "Out",
+      "detail": "Ingram (ankle) is officially listed as out for Thursday's game at Philadelphia."
+     },
+     {
+      "player": "Tommy Togiai",
+      "position": "DT",
+      "status": "Out",
+      "detail": "Togiai (hip) has been ruled out ahead of Thursday night's game against the Eagles."
+     },
+     {
+      "player": "Henry To'oTo'o",
+      "position": "LB",
+      "status": "Out",
+      "detail": "To'oTo'o (hand/shoulder) has been ruled out ahead of Thursday night's game against the Eagles."
+     },
+     {
+      "player": "Marlin Klein",
+      "position": "TE",
+      "status": "Out",
+      "detail": "Klein (concussion) is officially listed as out for Thursday's game at Philadelphia."
+     },
+     {
+      "player": "Dylan Horton",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": "Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports."
+     },
+     {
+      "player": "Dominique Robinson",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": "Robinson (knee) was placed on injured reserve by the Texans on Monday."
+     },
+     {
+      "player": "Tank Dell",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": "The Texans list Dell (abdomen) as questionable for Thursday's game against the Eagles, but the wideout is expected to be available to play, Aaron Wilson of KPRC 2 Houston reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Best bets for Texans-Eagles on Christmas Eve: Tips, analysis and prop plays"
+   ],
+   "markets": [
+    {
+     "label": "Houston Texans ML",
+     "price_str": "-285",
+     "book": "BetUS",
+     "fair_prob": 0.7211,
+     "fair_price": "-259",
+     "ev": -0.0258,
+     "confidence": 41
+    },
+    {
+     "label": "Philadelphia Eagles ML",
+     "price_str": "+260",
+     "book": "FanDuel",
+     "fair_prob": 0.2789,
+     "fair_price": "+259",
+     "ev": 0.0039,
+     "confidence": 55
+    },
+    {
+     "label": "Houston Texans -6.5",
+     "price_str": "-103",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4984,
+     "fair_price": "+101",
+     "ev": -0.0177,
+     "confidence": 41
+    },
+    {
+     "label": "Philadelphia Eagles +6.5",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.5016,
+     "fair_price": "-101",
+     "ev": -0.0207,
+     "confidence": 51
+    },
+    {
+     "label": "Over 35.5",
+     "price_str": "-110",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.5049,
+     "fair_price": "-102",
+     "ev": -0.0362,
+     "confidence": 41
+    },
+    {
+     "label": "Under 35.5",
+     "price_str": "-104",
+     "book": "DraftKings",
+     "fair_prob": 0.4951,
+     "fair_price": "+102",
+     "ev": -0.0288,
+     "confidence": 38
+    }
+   ]
+  },
+  {
+   "event_id": "a6555e8b7252dfb32f1817fc8c59ad83",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "San Antonio Spurs @ New York Knicks",
+   "start": "2026-12-25T17:00:00Z",
+   "injuries": {
+    "New York Knicks": [
+     {
+      "player": "Miles McBride",
+      "position": "G",
+      "status": "Out",
+      "detail": "McBride (groin) won't play in Wednesday's game against the Jazz."
+     },
+     {
+      "player": "Landry Shamet",
+      "position": "G",
+      "status": "Out",
+      "detail": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
+     },
+     {
+      "player": "Mohamed Diawara",
+      "position": "F",
+      "status": "Out",
+      "detail": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
+     },
+     {
+      "player": "Jordan Clarkson",
+      "position": "G",
+      "status": "Out",
+      "detail": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
+     }
+    ],
+    "San Antonio Spurs": [
+     {
+      "player": "Jayden Quaintance",
+      "position": "F",
+      "status": "Out",
+      "detail": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+     },
+     {
+      "player": "De'Aaron Fox",
+      "position": "G",
+      "status": "Out",
+      "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Keldon Johnson",
+      "position": "F",
+      "status": "Out",
+      "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Maliq Brown",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
+     }
+    ]
+   },
+   "storylines": [
+    "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+    "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more"
+   ],
+   "markets": [
+    {
+     "label": "New York Knicks ML",
+     "price_str": "+183",
+     "book": "BetUS",
+     "fair_prob": 0.35,
+     "fair_price": "+186",
+     "ev": -0.0095,
+     "confidence": 49
+    },
+    {
+     "label": "San Antonio Spurs ML",
+     "price_str": "-200",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.65,
+     "fair_price": "-186",
+     "ev": -0.025,
+     "confidence": 51
+    },
+    {
+     "label": "New York Knicks +5.5",
+     "price_str": "-110",
+     "book": "BetMGM",
+     "fair_prob": 0.5041,
+     "fair_price": "-102",
+     "ev": -0.0377,
+     "confidence": 36
+    },
+    {
+     "label": "San Antonio Spurs -5.5",
+     "price_str": "-106",
+     "book": "BetRivers",
+     "fair_prob": 0.4959,
+     "fair_price": "+102",
+     "ev": -0.0362,
+     "confidence": 36
+    },
+    {
+     "label": "Over 213.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.501,
+     "fair_price": "-100",
+     "ev": -0.0309,
+     "confidence": 43
+    },
+    {
+     "label": "Under 213.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.499,
+     "fair_price": "+100",
+     "ev": -0.0346,
+     "confidence": 45
+    }
+   ]
+  },
+  {
+   "event_id": "2828c07018dfafbe96aba205809cc7ac",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Green Bay Packers @ Chicago Bears",
+   "start": "2026-12-25T18:00:00Z",
+   "injuries": {
+    "Chicago Bears": [
+     {
+      "player": "Buddy Johnson",
+      "position": "LB",
+      "status": "Out",
+      "detail": "Johnson (hamstring) has been ruled out for Friday's game against the Packers."
+     },
+     {
+      "player": "Clark Phillips III",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Phillips (knee) has been ruled out for Friday's game against Green Bay."
+     },
+     {
+      "player": "Coby Bryant",
+      "position": "S",
+      "status": "Injured Reserve",
+      "detail": "Bryant (knee) is questionable for Friday's game against the Packers."
+     },
+     {
+      "player": "Elijah Hicks",
+      "position": "S",
+      "status": "Out",
+      "detail": "Hicks (toe) has been ruled out for Friday's game against Green Bay."
+     },
+     {
+      "player": "Kyler Gordon",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Gordon (hamstring) has been ruled out for Friday's game against the Packers."
+     },
+     {
+      "player": "Zavier Scott",
+      "position": "RB",
+      "status": "Injured Reserve",
+      "detail": "The Bears designated Scott (wrist) for return from injured reserve Tuesday."
+     },
+     {
+      "player": "Dillon Thieneman",
+      "position": "S",
+      "status": "Questionable",
+      "detail": "Thieneman (concussion) is listed as questionable for Friday's game against the Packers."
+     }
+    ],
+    "Green Bay Packers": [
+     {
+      "player": "Collin Oliver",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": "Oliver (calf) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+     },
+     {
+      "player": "Kamal Hadden",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Hadden (hamstring) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+     },
+     {
+      "player": "Brandon Cisse",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Cisse (ankle) has been ruled out for Friday's game against the Bears, Wes Hodkiewicz of the Packers' official site reports."
+     },
+     {
+      "player": "Karl Brooks",
+      "position": "DT",
+      "status": "Injured Reserve",
+      "detail": "The Packers placed Brooks (knee) on injured reserve Saturday."
+     },
+     {
+      "player": "Tucker Kraft",
+      "position": "TE",
+      "status": "Injured Reserve",
+      "detail": "Head coach Matt LaFleur said Thursday that Kraft (knee) is expected to return to the field at some point during the Packers' offseason program and should be fully cleared ahead of training camp, Matt Schneidman of The Athletic reports."
+     },
+     {
+      "player": "Josh Whyle",
+      "position": "TE",
+      "status": "Injured Reserve",
+      "detail": "Packers head coach Matt LaFleur said Monday that he's not planning on Whyle (concussion) returning from injured reserve this season, Rob Demovsky of ESPN.com reports."
+     },
+     {
+      "player": "Warren Brinson",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "Brinson (groin) was activated from injured reserve Thursday."
+     }
+    ]
+   },
+   "storylines": [
+    "NFL Week 16 uniforms: Bears debut Rivalries, Vikings rock 'Winter Warrior' look",
+    "Packers-Bears rivalry has a different look for the second meeting of the season"
+   ],
+   "markets": [
+    {
+     "label": "Chicago Bears ML",
+     "price_str": "-167",
+     "book": "DraftKings",
+     "fair_prob": 0.6219,
+     "fair_price": "-164",
+     "ev": -0.0057,
+     "confidence": 58
+    },
+    {
+     "label": "Green Bay Packers ML",
+     "price_str": "+165",
+     "book": "Bovada",
+     "fair_prob": 0.3781,
+     "fair_price": "+164",
+     "ev": 0.002,
+     "confidence": 48
+    },
+    {
+     "label": "Chicago Bears -3.5",
+     "price_str": "+101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4871,
+     "fair_price": "+105",
+     "ev": -0.0208,
+     "confidence": 43
+    },
+    {
+     "label": "Green Bay Packers +3.5",
+     "price_str": "-112",
+     "book": "BetMGM",
+     "fair_prob": 0.5129,
+     "fair_price": "-105",
+     "ev": -0.0292,
+     "confidence": 45
+    },
+    {
+     "label": "Over 48",
+     "price_str": "-108",
+     "book": "BetMGM",
+     "fair_prob": 0.5062,
+     "fair_price": "-103",
+     "ev": -0.0251,
+     "confidence": 45
+    },
+    {
+     "label": "Under 48",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4938,
+     "fair_price": "+103",
+     "ev": -0.0221,
+     "confidence": 41
+    }
+   ]
+  },
+  {
+   "event_id": "d60e7fc0690e4dff121a086395e24de4",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Miami Heat @ Boston Celtics",
+   "start": "2026-12-25T19:30:00Z",
+   "injuries": {
+    "Boston Celtics": [
+     {
+      "player": "Amari Williams",
+      "position": "F",
+      "status": "Out",
+      "detail": "Williams (teeth) is out for Friday's game against the Heat, Bobby Krivitsky of Forbes.com reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Boston hosts Miami in Christmas day action"
+   ],
+   "markets": [
+    {
+     "label": "Boston Celtics ML",
+     "price_str": "-219",
+     "book": "LowVig.ag",
+     "fair_prob": 0.6686,
+     "fair_price": "-202",
+     "ev": -0.0262,
+     "confidence": 53
+    },
+    {
+     "label": "Miami Heat ML",
+     "price_str": "+200",
+     "book": "BetRivers",
+     "fair_prob": 0.3314,
+     "fair_price": "+202",
+     "ev": -0.0057,
+     "confidence": 52
+    },
+    {
+     "label": "Boston Celtics -6.5",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.5005,
+     "fair_price": "-100",
+     "ev": -0.0228,
+     "confidence": 45
+    },
+    {
+     "label": "Miami Heat +6.5",
+     "price_str": "-105",
+     "book": "FanDuel",
+     "fair_prob": 0.4995,
+     "fair_price": "+100",
+     "ev": -0.0248,
+     "confidence": 44
+    },
+    {
+     "label": "Over 226.5",
+     "price_str": "-110",
+     "book": "Bovada",
+     "fair_prob": 0.5087,
+     "fair_price": "-104",
+     "ev": -0.0288,
+     "confidence": 46
+    },
+    {
+     "label": "Under 226.5",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4913,
+     "fair_price": "+104",
+     "ev": -0.027,
+     "confidence": 42
+    }
+   ]
+  },
+  {
+   "event_id": "126f27c71e8130ef87de0d137e833d9b",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Buffalo Bills @ Denver Broncos",
+   "start": "2026-12-25T21:30:00Z",
+   "injuries": {
+    "Denver Broncos": [
+     {
+      "player": "Alex Singleton",
+      "position": "LB",
+      "status": "Out",
+      "detail": "Singleton had a clean-up procedure to address a high-ankle sprain and is expected to be out of action for the remainder of the regular season, Mike Klis of 9News reports."
+     },
+     {
+      "player": "Tyler Onyedim",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Malcolm Roach",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "D.J. Jones",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Mike McGlinchey",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": "McGlinchey sustained a high ankle sprain during the Broncos' 31-30 win over the Raiders on Sunday, Tom Pelissero of Netflix reports."
+     },
+     {
+      "player": "Jonathon Cooper",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": "questionable"
+     }
+    ],
+    "Buffalo Bills": [
+     {
+      "player": "Zane Durant",
+      "position": "DT",
+      "status": "Injured Reserve",
+      "detail": "The Bills designated Durant (neck) for return from injured reserve Tuesday."
+     },
+     {
+      "player": "Joshua Palmer",
+      "position": "WR",
+      "status": "Injured Reserve",
+      "detail": "Bills head coach Joe Brady said Tuesday that Palmer (hamstring) won't be designated for return from injured reserve in Week 15, Matt Parrino of The Syracuse Post-Standard reports."
+     },
+     {
+      "player": "Dee Alford",
+      "position": "CB",
+      "status": "Injured Reserve",
+      "detail": "The Bills placed Alford (forearm) on injured reserve Tuesday."
+     },
+     {
+      "player": "Greg Rousseau",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": "Rousseau (knee) was deemed limited in Tuesday's practice walkthrough and said he's optimistic about returning to action Friday against the Broncos, Sal Capaccio of WGR Sports Radio 550 Buffalo reports."
+     },
+     {
+      "player": "Keleki Latu",
+      "position": "TE",
+      "status": "Questionable",
+      "detail": "Latu (thumb) did not participate in Tuesday's walkthrough practice."
+     },
+     {
+      "player": "Greg Gaines",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Landon Jackson",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": "Jackson (concussion) has been ruled out for the rest of Saturday's game against Chicago."
+     }
+    ]
+   },
+   "storylines": [
+    "Sources: Broncos' Alex Singleton has ankle procedure, targets playoff return",
+    "Best bets and top prop plays for Bills-Broncos on Christmas Day"
+   ],
+   "markets": [
+    {
+     "label": "Buffalo Bills ML",
+     "price_str": "-168",
+     "book": "FanDuel",
+     "fair_prob": 0.6133,
+     "fair_price": "-159",
+     "ev": -0.0217,
+     "confidence": 47
+    },
+    {
+     "label": "Denver Broncos ML",
+     "price_str": "+153",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.3867,
+     "fair_price": "+159",
+     "ev": -0.0215,
+     "confidence": 34
+    },
+    {
+     "label": "Buffalo Bills -3",
+     "price_str": "-113",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5149,
+     "fair_price": "-106",
+     "ev": -0.0295,
+     "confidence": 40
+    },
+    {
+     "label": "Denver Broncos +3",
+     "price_str": "+102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4851,
+     "fair_price": "+106",
+     "ev": -0.02,
+     "confidence": 38
+    },
+    {
+     "label": "Over 52.5",
+     "price_str": "-108",
+     "book": "DraftKings",
+     "fair_prob": 0.505,
+     "fair_price": "-102",
+     "ev": -0.0274,
+     "confidence": 40
+    },
+    {
+     "label": "Under 52.5",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.495,
+     "fair_price": "+102",
+     "ev": -0.0197,
+     "confidence": 38
+    }
+   ]
+  },
+  {
+   "event_id": "dfd908bad3a3bfcae9e08bf128273b18",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Philadelphia 76ers @ Los Angeles Lakers",
+   "start": "2026-12-25T22:00:00Z",
+   "injuries": {
+    "Los Angeles Lakers": [
+     {
+      "player": "Luka Doncic",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury."
+     }
+    ],
+    "Philadelphia 76ers": [
+     {
+      "player": "Joel Embiid",
+      "position": "C",
+      "status": "Out",
+      "detail": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+     },
+     {
+      "player": "Ariel Hukporti",
+      "position": "C",
+      "status": "Out",
+      "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+     },
+     {
+      "player": "LeBron James",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "James (back) won't play in Wednesday's game against the Rockets."
+     }
+    ]
+   },
+   "storylines": [
+    "Sources: 76ers' Jaylen Brown partners with ANTA to power 741",
+    "Lakers host the 76ers for Christmas day matchup"
+   ],
+   "markets": [
+    {
+     "label": "Los Angeles Lakers ML",
+     "price_str": "-149",
+     "book": "DraftKings",
+     "fair_prob": 0.5907,
+     "fair_price": "-144",
+     "ev": -0.0128,
+     "confidence": 52
+    },
+    {
+     "label": "Philadelphia 76ers ML",
+     "price_str": "+143",
+     "book": "BetRivers",
+     "fair_prob": 0.4093,
+     "fair_price": "+144",
+     "ev": -0.0054,
+     "confidence": 43
+    },
+    {
+     "label": "Los Angeles Lakers -3.5",
+     "price_str": "-105",
+     "book": "FanDuel",
+     "fair_prob": 0.5009,
+     "fair_price": "-100",
+     "ev": -0.0221,
+     "confidence": 39
+    },
+    {
+     "label": "Philadelphia 76ers +3.5",
+     "price_str": "-107",
+     "book": "DraftKings",
+     "fair_prob": 0.4991,
+     "fair_price": "+100",
+     "ev": -0.0344,
+     "confidence": 34
+    },
+    {
+     "label": "Over 223.5",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.4972,
+     "fair_price": "+101",
+     "ev": -0.0293,
+     "confidence": 37
+    },
+    {
+     "label": "Under 223.5",
+     "price_str": "-110",
+     "book": "FanDuel",
+     "fair_prob": 0.5028,
+     "fair_price": "-101",
+     "ev": -0.04,
+     "confidence": 33
+    }
+   ]
+  },
+  {
+   "event_id": "2b7218aa25cf98318a40e6f2469a5c5d",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "start": "2026-12-26T01:00:00Z",
+   "injuries": {
+    "Minnesota Timberwolves": [
+     {
+      "player": "Anthony Edwards",
+      "position": "G",
+      "status": "Out",
+      "detail": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Joan Beringer",
+      "position": "F",
+      "status": "Out",
+      "detail": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+     },
+     {
+      "player": "Terrence Shannon Jr.",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Shannon (wrist) has been ruled out for Wednesday's game against Milwaukee, according to the Timberwolves' official injury report."
+     }
+    ],
+    "Oklahoma City Thunder": [
+     {
+      "player": "Jaylin Williams",
+      "position": "F",
+      "status": "Out",
+      "detail": "Williams (illness) is out for Wednesday's game against the Pelicans, per Rylan Stiles of SI.com."
+     },
+     {
+      "player": "Alex Caruso",
+      "position": "G",
+      "status": "Out",
+      "detail": "Caruso (ankle) is out for Wednesday's game against the Pelicans, per Clemente Almanza of USA Today."
+     },
+     {
+      "player": "Ajay Mitchell",
+      "position": "G",
+      "status": "Out",
+      "detail": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Jalen Williams",
+      "position": "G",
+      "status": "Out",
+      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+     },
+     {
+      "player": "Thomas Sorber",
+      "position": "C",
+      "status": "Out",
+      "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports."
+     },
+     {
+      "player": "Cason Wallace",
+      "position": "G",
+      "status": "Out",
+      "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season, Clemente Almanza of USA Today reports."
+     },
+     {
+      "player": "Chet Holmgren",
+      "position": "C",
+      "status": "Out",
+      "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Slam reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Timberwolves' Anthony Edwards starts on-court workouts, targeting January return",
+    "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles"
+   ],
+   "markets": [
+    {
+     "label": "Minnesota Timberwolves ML",
+     "price_str": "-212",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.6596,
+     "fair_price": "-194",
+     "ev": -0.0293,
+     "confidence": 52
+    },
+    {
+     "label": "Oklahoma City Thunder ML",
+     "price_str": "+188",
+     "book": "LowVig.ag",
+     "fair_prob": 0.3404,
+     "fair_price": "+194",
+     "ev": -0.0195,
+     "confidence": 39
+    },
+    {
+     "label": "Minnesota Timberwolves -5.5",
+     "price_str": "-110",
+     "book": "FanDuel",
+     "fair_prob": 0.5057,
+     "fair_price": "-102",
+     "ev": -0.0346,
+     "confidence": 42
+    },
+    {
+     "label": "Oklahoma City Thunder +5.5",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4943,
+     "fair_price": "+102",
+     "ev": -0.0163,
+     "confidence": 45
+    },
+    {
+     "label": "Over 225.5",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4947,
+     "fair_price": "+102",
+     "ev": -0.0204,
+     "confidence": 44
+    },
+    {
+     "label": "Under 225.5",
+     "price_str": "-107",
+     "book": "BetRivers",
+     "fair_prob": 0.5053,
+     "fair_price": "-102",
+     "ev": -0.0224,
+     "confidence": 47
+    }
+   ]
+  },
+  {
+   "event_id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Los Angeles Rams @ Seattle Seahawks",
+   "start": "2026-12-26T01:15:00Z",
+   "injuries": {
+    "Seattle Seahawks": [
+     {
+      "player": "Zach Charbonnet",
+      "position": "RB",
+      "status": "Out",
+      "detail": "Charbonnet (concussion) has been ruled out for Friday's game against the Rams, Bob Condotta of The Seattle Times reports."
+     },
+     {
+      "player": "Julian Neal",
+      "position": "CB",
+      "status": "Injured Reserve",
+      "detail": "The Seahawks designated Neal (hamstring) to return from injured reserve Monday, John Boyle of the team's official site reports."
+     },
+     {
+      "player": "George Holani",
+      "position": "RB",
+      "status": "Injured Reserve",
+      "detail": "Coach Mike Macdonald said Monday that the Seahawks will not designate Holani (knee) for return to practice from injured reserve ahead of their Week 16 matchup versus the Rams, Brady Henderson of ESPN.com reports."
+     },
+     {
+      "player": "Irv Charles",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Quenton Nelson",
+      "position": "G",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Josh Jobe",
+      "position": "CB",
+      "status": "Questionable",
+      "detail": "Jobe (knee) has been ruled out for the rest of Saturday's tilt against the Eagles, John Boyle of the Seahawks' official site reports."
+     }
+    ],
+    "Los Angeles Rams": [
+     {
+      "player": "Davante Adams",
+      "position": "WR",
+      "status": "Injured Reserve",
+      "detail": "Adams (hamstring) has been ruled out for Friday's game at Seattle, Sarah Barshop of ESPN.com reports."
+     },
+     {
+      "player": "Omar Speights",
+      "position": "LB",
+      "status": "Doubtful",
+      "detail": "doubtful"
+     },
+     {
+      "player": "Warren McClendon Jr.",
+      "position": "OT",
+      "status": "Injured Reserve",
+      "detail": "The Rams placed McClendon (triceps) on injured reserve Wednesday."
+     },
+     {
+      "player": "Puka Nacua",
+      "position": "WR",
+      "status": "Injured Reserve",
+      "detail": "Nacua (knee/toe) had his three-game suspension lifted Monday and remains on injured reserve, Aaron Wilson of KPRC 2 Houston reports."
+     },
+     {
+      "player": "Myles Garrett",
+      "position": "DE",
+      "status": "Questionable",
+      "detail": "Garrett (knee) was estimated as a nonparticipant on the Rams' injury report Tuesday, Stu Jackson of the Rams' official site reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Best bets and top prop plays for Rams-Seahawks on Christmas Day"
+   ],
+   "markets": [
+    {
+     "label": "Los Angeles Rams ML",
+     "price_str": "+176",
+     "book": "FanDuel",
+     "fair_prob": 0.3621,
+     "fair_price": "+176",
+     "ev": -0.0007,
+     "confidence": 48
+    },
+    {
+     "label": "Seattle Seahawks ML",
+     "price_str": "-190",
+     "book": "BetUS",
+     "fair_prob": 0.6379,
+     "fair_price": "-176",
+     "ev": -0.0263,
+     "confidence": 45
+    },
+    {
+     "label": "Los Angeles Rams +3.5",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4945,
+     "fair_price": "+102",
+     "ev": -0.016,
+     "confidence": 44
+    },
+    {
+     "label": "Seattle Seahawks -3.5",
+     "price_str": "-109",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5055,
+     "fair_price": "-102",
+     "ev": -0.0307,
+     "confidence": 42
+    },
+    {
+     "label": "Over 39",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4931,
+     "fair_price": "+103",
+     "ev": -0.0234,
+     "confidence": 37
+    },
+    {
+     "label": "Under 39",
+     "price_str": "-110",
+     "book": "BetMGM",
+     "fair_prob": 0.5069,
+     "fair_price": "-103",
+     "ev": -0.0323,
+     "confidence": 38
+    }
+   ]
+  },
+  {
+   "event_id": "85a2379bc49135f2759709e55af0c4c6",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Denver Nuggets @ Golden State Warriors",
+   "start": "2026-12-26T03:30:00Z",
+   "injuries": {
+    "Golden State Warriors": [
+     {
+      "player": "De'Anthony Melton",
+      "position": "G",
+      "status": "Out",
+      "detail": "Melton (left knee injury management) is out for Wednesday's game against the Clippers."
+     },
+     {
+      "player": "Moses Moody",
+      "position": "G",
+      "status": "Out",
+      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
+     },
+     {
+      "player": "Jimmy Butler III",
+      "position": "F",
+      "status": "Out",
+      "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+     },
+     {
+      "player": "Kristaps Porzingis",
+      "position": "C",
+      "status": "Out",
+      "detail": "Porzingis announced on his social media that he's stepping away from basketball."
+     }
+    ],
+    "Denver Nuggets": [
+     {
+      "player": "Trevon Brazile",
+      "position": "F",
+      "status": "Out",
+      "detail": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
+     }
+    ]
+   },
+   "storylines": [
+    "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+    "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more"
+   ],
+   "markets": [
+    {
+     "label": "Denver Nuggets ML",
+     "price_str": "-146",
+     "book": "DraftKings",
+     "fair_prob": 0.5843,
+     "fair_price": "-141",
+     "ev": -0.0154,
+     "confidence": 52
+    },
+    {
+     "label": "Golden State Warriors ML",
+     "price_str": "+140",
+     "book": "Bovada",
+     "fair_prob": 0.4157,
+     "fair_price": "+141",
+     "ev": -0.0024,
+     "confidence": 54
+    },
+    {
+     "label": "Denver Nuggets -3.5",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.4989,
+     "fair_price": "+100",
+     "ev": -0.0259,
+     "confidence": 49
+    },
+    {
+     "label": "Golden State Warriors +3.5",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5011,
+     "fair_price": "-100",
+     "ev": -0.0262,
+     "confidence": 45
+    },
+    {
+     "label": "Over 236.5",
+     "price_str": "-110",
+     "book": "BetMGM",
+     "fair_prob": 0.5074,
+     "fair_price": "-103",
+     "ev": -0.0313,
+     "confidence": 44
+    },
+    {
+     "label": "Under 236.5",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4926,
+     "fair_price": "+103",
+     "ev": -0.0244,
+     "confidence": 42
+    }
+   ]
+  }
+ ],
+ "responsible": {
+  "age": 21,
+  "helpline": "1-800-GAMBLER",
+  "text": "Picks are research, not guarantees. Even the best edges lose often. Bet only what you can afford to lose, only where sports betting is legal for you."
+ },
+ "brief": "No Top Play today. Nothing cleared our confidence bar, and passing is a winning decision too. Safest 2-Leg Parlay: +115, hits about 45% of the time. 3 games on the Skip list. Biggest mover: Houston Texans ML (-2.7 pts since open)."
+}

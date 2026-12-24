@@ -51,7 +51,10 @@
    ],
    "storylines": [
     "Dunk the Halls with the Spurs and Knicks on Christmas Day"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.008
   },
   {
    "id": "3f226ec5402c6ec4d84a59be80c2fa67:h2h:Philadelphia Eagles",
@@ -140,7 +143,9 @@
    "hit_prob": 0.4853,
    "ev": -0.0537,
    "units": 0.0,
-   "payout_per_10": 19.5
+   "payout_per_10": 19.5,
+   "result": "W",
+   "profit": 0.238
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -186,7 +191,9 @@
    "hit_prob": 0.3297,
    "ev": -0.0847,
    "units": 0.0,
-   "payout_per_10": 27.76
+   "payout_per_10": 27.76,
+   "result": "L",
+   "profit": -0.25
   }
  ],
  "skips": [

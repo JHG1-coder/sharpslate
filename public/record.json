@@ -1,26 +1,26 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "2-8-0",
-   "win_rate": 0.2,
-   "units": 1.45,
-   "roi": 0.4462,
-   "avg_clv": 0.0504,
+   "record": "2-9-0",
+   "win_rate": 0.182,
+   "units": 1.2,
+   "roi": 0.3429,
+   "avg_clv": 0.0466,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "11-14-0",
-   "win_rate": 0.44,
-   "units": 1.38,
-   "roi": 0.1899,
-   "avg_clv": 0.0399,
-   "beat_close_pct": 0.923
+   "record": "12-16-0",
+   "win_rate": 0.429,
+   "units": 1.12,
+   "roi": 0.1394,
+   "avg_clv": 0.0376,
+   "beat_close_pct": 0.929
   },
   "Parlays": {
-   "record": "9-3-0",
-   "win_rate": 0.75,
-   "units": 0.93,
-   "roi": 0.309,
+   "record": "10-4-0",
+   "win_rate": 0.714,
+   "units": 0.92,
+   "roi": 0.2614,
    "avg_clv": null,
    "beat_close_pct": null
   },
@@ -71,16 +71,27 @@
   },
   {
    "date": "2026-12-23",
+   "units": -0.26,
+   "cumulative": 1.11
+  },
+  {
+   "date": "2026-12-24",
    "units": 0.0,
-   "cumulative": 1.38
+   "cumulative": 1.11
   }
  ],
  "calibration": [
   {
    "bucket": "10-20%",
    "predicted": 0.15,
-   "actual": 0.286,
-   "n": 7
+   "actual": 0.25,
+   "n": 8
+  },
+  {
+   "bucket": "40-50%",
+   "predicted": 0.45,
+   "actual": 0.6,
+   "n": 5
   },
   {
    "bucket": "50-60%",
@@ -90,6 +101,33 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-23",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "+178",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-23",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-105",
+   "result": "W",
+   "profit": 0.238
+  },
+  {
+   "date": "2026-12-23",
+   "category": "Low Risk / High Reward",
+   "label": "Brooklyn Nets ML",
+   "game": "San Antonio Spurs @ Brooklyn Nets",
+   "price_str": "+430",
+   "result": "L",
+   "profit": -0.25
+  },
   {
    "date": "2026-12-21",
    "category": "Parlays",
@@ -316,5 +354,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-23T21:20:31Z"
+ "generated_at": "2026-12-24T21:19:06Z"
 }
