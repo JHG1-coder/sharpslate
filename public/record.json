@@ -1,26 +1,26 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "2-9-0",
-   "win_rate": 0.182,
-   "units": 1.2,
-   "roi": 0.3429,
-   "avg_clv": 0.0466,
+   "record": "2-10-0",
+   "win_rate": 0.167,
+   "units": 0.95,
+   "roi": 0.2533,
+   "avg_clv": 0.0456,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "12-16-0",
-   "win_rate": 0.429,
-   "units": 1.12,
-   "roi": 0.1394,
-   "avg_clv": 0.0376,
-   "beat_close_pct": 0.929
+   "record": "13-17-0",
+   "win_rate": 0.433,
+   "units": 1.15,
+   "roi": 0.1355,
+   "avg_clv": 0.0374,
+   "beat_close_pct": 0.933
   },
   "Parlays": {
-   "record": "10-4-0",
-   "win_rate": 0.714,
-   "units": 0.92,
-   "roi": 0.2614,
+   "record": "11-4-0",
+   "win_rate": 0.733,
+   "units": 1.2,
+   "roi": 0.3205,
    "avg_clv": null,
    "beat_close_pct": null
   },
@@ -71,13 +71,18 @@
   },
   {
    "date": "2026-12-23",
-   "units": -0.26,
-   "cumulative": 1.11
+   "units": -0.51,
+   "cumulative": 0.86
   },
   {
    "date": "2026-12-24",
+   "units": 0.29,
+   "cumulative": 1.15
+  },
+  {
+   "date": "2026-12-25",
    "units": 0.0,
-   "cumulative": 1.11
+   "cumulative": 1.15
   }
  ],
  "calibration": [
@@ -90,8 +95,8 @@
   {
    "bucket": "40-50%",
    "predicted": 0.45,
-   "actual": 0.6,
-   "n": 5
+   "actual": 0.667,
+   "n": 6
   },
   {
    "bucket": "50-60%",
@@ -101,6 +106,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-24",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "+115",
+   "result": "W",
+   "profit": 0.287
+  },
   {
    "date": "2026-12-23",
    "category": "Parlays",
@@ -118,6 +132,15 @@
    "price_str": "-105",
    "result": "W",
    "profit": 0.238
+  },
+  {
+   "date": "2026-12-23",
+   "category": "Low Risk / High Reward",
+   "label": "Philadelphia Eagles ML",
+   "game": "Houston Texans @ Philadelphia Eagles",
+   "price_str": "+310",
+   "result": "L",
+   "profit": -0.25
   },
   {
    "date": "2026-12-23",
@@ -354,5 +377,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-24T21:19:06Z"
+ "generated_at": "2026-12-25T21:18:50Z"
 }
