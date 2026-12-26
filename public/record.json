@@ -83,6 +83,11 @@
    "date": "2026-12-25",
    "units": 0.0,
    "cumulative": 1.15
+  },
+  {
+   "date": "2026-12-26",
+   "units": 0.0,
+   "cumulative": 1.15
   }
  ],
  "calibration": [
@@ -377,5 +382,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-25T21:18:50Z"
+ "generated_at": "2026-12-26T21:14:51Z"
 }
