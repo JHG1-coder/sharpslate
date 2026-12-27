@@ -1,0 +1,3876 @@
+{
+ "top_play": null,
+ "best_bets": [],
+ "longshots": [
+  {
+   "id": "169054107e05e46cd457492d878e90fe:h2h:Indiana Pacers",
+   "event_id": "169054107e05e46cd457492d878e90fe",
+   "sport_key": "basketball_nba",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Indiana Pacers @ Denver Nuggets",
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "start": "2026-12-28T01:10:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Indiana Pacers",
+   "label": "Indiana Pacers ML",
+   "point": null,
+   "price": 460,
+   "price_str": "+460",
+   "book": "BetRivers",
+   "book_key": "betrivers",
+   "prices": {
+    "FanDuel": 430,
+    "LowVig.ag": 390,
+    "BetUS": 395,
+    "BetOnline.ag": 383,
+    "DraftKings": 396,
+    "BetMGM": 425,
+    "Bovada": 370,
+    "BetRivers": 460,
+    "MyBookie.ag": 370
+   },
+   "fair_prob": 0.1922,
+   "fair_price": "+420",
+   "ev": 0.0764,
+   "books": 9,
+   "disagreement": 0.0104,
+   "movement": 0.0,
+   "confidence": 60,
+   "units": 0.5,
+   "why": [
+    "Best price +460 at BetRivers beats the fair line of +420",
+    "Sharp books agree"
+   ],
+   "injuries": [
+    "Denver Nuggets without Spencer Jones, Trevon Brazile, DeMar DeRozan",
+    "Indiana Pacers missing Aaron Nesmith, Pascal Siakam, Tyrese Haliburton",
+    "Questionable: Rui Hachimura (F), T.J. McConnell (G), Johnny Furphy (G)"
+   ],
+   "storylines": [
+    "Denver faces Indiana, aims for 4th straight win"
+   ]
+  },
+  {
+   "id": "6096ed1bf26268622d4bc6f3da0f0c7d:h2h:Charlotte Hornets",
+   "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+   "sport_key": "basketball_nba",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Charlotte Hornets @ Miami Heat",
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets",
+   "start": "2026-12-27T23:10:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Charlotte Hornets",
+   "label": "Charlotte Hornets ML",
+   "point": null,
+   "price": 360,
+   "price_str": "+360",
+   "book": "BetRivers",
+   "book_key": "betrivers",
+   "prices": {
+    "FanDuel": 320,
+    "BetOnline.ag": 316,
+    "LowVig.ag": 321,
+    "BetUS": 320,
+    "DraftKings": 321,
+    "BetRivers": 360,
+    "BetMGM": 333,
+    "Bovada": 305,
+    "MyBookie.ag": 311
+   },
+   "fair_prob": 0.2275,
+   "fair_price": "+339",
+   "ev": 0.0466,
+   "books": 9,
+   "disagreement": 0.008,
+   "movement": 0.0,
+   "confidence": 68,
+   "units": 0.25,
+   "why": [
+    "Best price +360 at BetRivers beats the fair line of +339",
+    "Sharp books agree"
+   ],
+   "injuries": [
+    "Charlotte Hornets missing Naz Reid, Moussa Diabate, Coby White"
+   ],
+   "storylines": [
+    "Hornets face the Heat, look for 4th straight victory",
+    "Dyson Daniels stars with 22 points, 14 rebounds in Hawks' loss"
+   ]
+  },
+  {
+   "id": "0bc6f06ce733090aebc162502efa0d7d:h2h:Brooklyn Nets",
+   "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+   "sport_key": "basketball_nba",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Brooklyn Nets @ New York Knicks",
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
+   "start": "2026-12-27T23:10:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Brooklyn Nets",
+   "label": "Brooklyn Nets ML",
+   "point": null,
+   "price": 375,
+   "price_str": "+375",
+   "book": "BetRivers",
+   "book_key": "betrivers",
+   "prices": {
+    "FanDuel": 360,
+    "BetUS": 338,
+    "BetOnline.ag": 337,
+    "LowVig.ag": 343,
+    "DraftKings": 333,
+    "BetRivers": 375,
+    "BetMGM": 340,
+    "Bovada": 320,
+    "MyBookie.ag": 310
+   },
+   "fair_prob": 0.2187,
+   "fair_price": "+357",
+   "ev": 0.0387,
+   "books": 9,
+   "disagreement": 0.0092,
+   "movement": 0.0,
+   "confidence": 64,
+   "units": 0.25,
+   "why": [
+    "Best price +375 at BetRivers beats the fair line of +357",
+    "Sharp books agree"
+   ],
+   "injuries": [
+    "New York Knicks without Mohamed Diawara, Landry Shamet, Miles McBride",
+    "Brooklyn Nets missing Nolan Traore"
+   ],
+   "storylines": [
+    "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+    "Brooklyn takes road win streak into matchup with New York"
+   ]
+  }
+ ],
+ "parlays": [
+  {
+   "name": "Safest 2-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "0bc6f06ce733090aebc162502efa0d7d:h2h:New York Knicks",
+     "label": "New York Knicks ML",
+     "game": "Brooklyn Nets @ New York Knicks",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-27T23:10:00Z",
+     "fair_prob": 0.7813,
+     "market": "Moneyline",
+     "price_str": "-391"
+    },
+    {
+     "id": "6096ed1bf26268622d4bc6f3da0f0c7d:h2h:Miami Heat",
+     "label": "Miami Heat ML",
+     "game": "Charlotte Hornets @ Miami Heat",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-27T23:10:00Z",
+     "fair_prob": 0.7725,
+     "market": "Moneyline",
+     "price_str": "-388"
+    }
+   ],
+   "book": "MyBookie.ag",
+   "price": -173,
+   "price_str": "-173",
+   "hit_prob": 0.6036,
+   "ev": -0.0467,
+   "units": 0.0,
+   "payout_per_10": 15.79
+  },
+  {
+   "name": "Safest 3-Leg Parlay",
+   "blurb": "The highest-probability legs from different games, priced at one book.",
+   "legs": [
+    {
+     "id": "169054107e05e46cd457492d878e90fe:h2h:Denver Nuggets",
+     "label": "Denver Nuggets ML",
+     "game": "Indiana Pacers @ Denver Nuggets",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-28T01:10:00Z",
+     "fair_prob": 0.8078,
+     "market": "Moneyline",
+     "price_str": "-526"
+    },
+    {
+     "id": "0bc6f06ce733090aebc162502efa0d7d:h2h:New York Knicks",
+     "label": "New York Knicks ML",
+     "game": "Brooklyn Nets @ New York Knicks",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-27T23:10:00Z",
+     "fair_prob": 0.7813,
+     "market": "Moneyline",
+     "price_str": "-391"
+    },
+    {
+     "id": "6096ed1bf26268622d4bc6f3da0f0c7d:h2h:Miami Heat",
+     "label": "Miami Heat ML",
+     "game": "Charlotte Hornets @ Miami Heat",
+     "league": "NBA",
+     "emoji": "\ud83c\udfc0",
+     "start": "2026-12-27T23:10:00Z",
+     "fair_prob": 0.7725,
+     "market": "Moneyline",
+     "price_str": "-388"
+    }
+   ],
+   "book": "MyBookie.ag",
+   "price": -114,
+   "price_str": "-114",
+   "hit_prob": 0.4876,
+   "ev": -0.0836,
+   "units": 0.0,
+   "payout_per_10": 18.8
+  }
+ ],
+ "skips": [
+  {
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "start": "2026-12-28T01:20:00Z",
+   "reasons": [
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  },
+  {
+   "game": "New York Giants @ Detroit Lions",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "start": "2026-12-29T01:15:00Z",
+   "reasons": [
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  },
+  {
+   "game": "Brooklyn Nets @ New York Knicks",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-27T23:10:00Z",
+   "reasons": [
+    "New York Knicks ML -391: lots of risk for little return"
+   ]
+  },
+  {
+   "game": "Charlotte Hornets @ Miami Heat",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-27T23:10:00Z",
+   "reasons": [
+    "Miami Heat ML -388: lots of risk for little return"
+   ]
+  },
+  {
+   "game": "Washington Wizards @ Cleveland Cavaliers",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-27T23:10:00Z",
+   "reasons": [
+    "Cleveland Cavaliers ML -375: lots of risk for little return"
+   ]
+  },
+  {
+   "game": "Milwaukee Bucks @ Orlando Magic",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-27T23:10:00Z",
+   "reasons": [
+    "Orlando Magic ML -300: lots of risk for little return"
+   ]
+  },
+  {
+   "game": "Indiana Pacers @ Denver Nuggets",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-28T01:10:00Z",
+   "reasons": [
+    "Denver Nuggets ML -493: lots of risk for little return",
+    "Several key players are questionable \u2014 wait for news"
+   ]
+  },
+  {
+   "game": "Philadelphia 76ers @ Los Angeles Clippers",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "start": "2026-12-28T02:10:00Z",
+   "reasons": [
+    "Philadelphia 76ers ML -350: lots of risk for little return"
+   ]
+  }
+ ],
+ "movers": [
+  {
+   "id": "fc7cce3ae7c73cc7151357829e11b6d5:h2h:Kansas City Chiefs",
+   "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "sport_key": "americanfootball_nfl",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "San Francisco 49ers @ Kansas City Chiefs",
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "start": "2026-12-27T21:25:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Kansas City Chiefs",
+   "label": "Kansas City Chiefs ML",
+   "point": null,
+   "price": 106,
+   "price_str": "+106",
+   "book": "FanDuel",
+   "book_key": "fanduel",
+   "prices": {
+    "DraftKings": 100,
+    "BetUS": 105,
+    "FanDuel": 106,
+    "BetOnline.ag": -104,
+    "LowVig.ag": -105,
+    "BetRivers": 102,
+    "MyBookie.ag": -102,
+    "BetMGM": 100,
+    "Bovada": 100
+   },
+   "fair_prob": 0.4794,
+   "fair_price": "+109",
+   "ev": -0.0125,
+   "books": 9,
+   "disagreement": 0.0079,
+   "movement": 0.065,
+   "confidence": 62,
+   "units": 0.0,
+   "why": [
+    "Market has moved toward this side (+6.5 pts of win probability since open)",
+    "Sharp books agree"
+   ],
+   "injuries": [
+    "San Francisco 49ers without Dominick Puni, Kurtis Rourke, Deebo Samuel Sr.",
+    "Kansas City Chiefs missing Garrett Nussmeier, Harrison Butker, Diego Pounds"
+   ],
+   "storylines": []
+  },
+  {
+   "id": "bb2c0783274699f4f7bed41279165089:totals:Over",
+   "event_id": "bb2c0783274699f4f7bed41279165089",
+   "sport_key": "icehockey_nhl",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Dallas Stars @ Montr\u00e9al Canadiens",
+   "home": "Montr\u00e9al Canadiens",
+   "away": "Dallas Stars",
+   "start": "2026-12-28T00:10:00Z",
+   "market": "Total",
+   "market_key": "totals",
+   "selection": "Over",
+   "label": "Over 5.5",
+   "point": 5.5,
+   "price": 112,
+   "price_str": "+112",
+   "book": "LowVig.ag",
+   "book_key": "lowvig",
+   "prices": {
+    "DraftKings": 110,
+    "MyBookie.ag": 107,
+    "LowVig.ag": 112,
+    "BetOnline.ag": 112,
+    "BetMGM": 110,
+    "FanDuel": 108,
+    "BetUS": 110,
+    "BetRivers": 110,
+    "Bovada": 107
+   },
+   "fair_prob": 0.4575,
+   "fair_price": "+119",
+   "ev": -0.03,
+   "books": 9,
+   "disagreement": 0.0027,
+   "movement": -0.0487,
+   "confidence": 36,
+   "units": 0.0,
+   "why": [
+    "Market has moved against this side (-4.9 pts of win probability since open)",
+    "Sharp books are lower on this side"
+   ],
+   "injuries": [],
+   "storylines": [
+    "Canadiens' Dylan Larkin, Juraj Slafkovsky out indefinitely",
+    "Canadiens take on the Stars after overtime win"
+   ]
+  },
+  {
+   "id": "355849e1e3a022cc75735a884a18499e:totals:Over",
+   "event_id": "355849e1e3a022cc75735a884a18499e",
+   "sport_key": "icehockey_nhl",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "New York Rangers @ St Louis Blues",
+   "home": "St Louis Blues",
+   "away": "New York Rangers",
+   "start": "2026-12-27T22:10:00Z",
+   "market": "Total",
+   "market_key": "totals",
+   "selection": "Over",
+   "label": "Over 6.5",
+   "point": 6.5,
+   "price": -104,
+   "price_str": "-104",
+   "book": "BetRivers",
+   "book_key": "betrivers",
+   "prices": {
+    "DraftKings": -108,
+    "MyBookie.ag": -110,
+    "FanDuel": -106,
+    "LowVig.ag": -110,
+    "BetOnline.ag": -110,
+    "BetMGM": -110,
+    "BetUS": -110,
+    "BetRivers": -104,
+    "Bovada": -108
+   },
+   "fair_prob": 0.4977,
+   "fair_price": "+101",
+   "ev": -0.0237,
+   "books": 9,
+   "disagreement": 0.0066,
+   "movement": 0.035,
+   "confidence": 59,
+   "units": 0.0,
+   "why": [
+    "Market has moved toward this side (+3.5 pts of win probability since open)",
+    "Sharp books agree"
+   ],
+   "injuries": [],
+   "storylines": []
+  },
+  {
+   "id": "b1c4ec04c3398a9efa25492000858384:h2h:Dallas Cowboys",
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "sport_key": "americanfootball_nfl",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "start": "2026-12-28T01:20:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Dallas Cowboys",
+   "label": "Dallas Cowboys ML",
+   "point": null,
+   "price": 158,
+   "price_str": "+158",
+   "book": "BetOnline.ag",
+   "book_key": "betonlineag",
+   "prices": {
+    "DraftKings": 146,
+    "FanDuel": 152,
+    "BetUS": 155,
+    "BetOnline.ag": 158,
+    "LowVig.ag": 158,
+    "BetRivers": 155,
+    "MyBookie.ag": 158,
+    "BetMGM": 155,
+    "Bovada": 155
+   },
+   "fair_prob": 0.3781,
+   "fair_price": "+164",
+   "ev": -0.0245,
+   "books": 9,
+   "disagreement": 0.0049,
+   "movement": 0.0268,
+   "confidence": 44,
+   "units": 0.0,
+   "why": [
+    "Market has moved toward this side (+2.7 pts of win probability since open)",
+    "Sharp books are lower on this side"
+   ],
+   "injuries": [
+    "Jacksonville Jaguars without Zach Durfee, LeQuint Allen Jr., Cole Van Lanen",
+    "Dallas Cowboys missing Camden Brown, DaRon Bland, Jake Ferguson",
+    "Questionable: Tyler Goodson (RB), Otito Ogbonnia (DT), Travis Hunter (WR)"
+   ],
+   "storylines": []
+  },
+  {
+   "id": "fd30e84081191d7299710432b3f7ca7b:totals:Over",
+   "event_id": "fd30e84081191d7299710432b3f7ca7b",
+   "sport_key": "icehockey_nhl",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Ottawa Senators @ New York Islanders",
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
+   "start": "2026-12-28T00:10:00Z",
+   "market": "Total",
+   "market_key": "totals",
+   "selection": "Over",
+   "label": "Over 5.5",
+   "point": 5.5,
+   "price": -113,
+   "price_str": "-113",
+   "book": "LowVig.ag",
+   "book_key": "lowvig",
+   "prices": {
+    "DraftKings": -118,
+    "MyBookie.ag": -114,
+    "LowVig.ag": -113,
+    "BetOnline.ag": -113,
+    "BetMGM": -120,
+    "FanDuel": -118,
+    "BetUS": -120,
+    "BetRivers": -122,
+    "Bovada": -117
+   },
+   "fair_prob": 0.5156,
+   "fair_price": "-106",
+   "ev": -0.0282,
+   "books": 9,
+   "disagreement": 0.0052,
+   "movement": -0.0212,
+   "confidence": 38,
+   "units": 0.0,
+   "why": [
+    "Market has moved against this side (-2.1 pts of win probability since open)",
+    "Sharp books are lower on this side"
+   ],
+   "injuries": [
+    "Questionable: Ilya Sorokin (G)"
+   ],
+   "storylines": [
+    "Ottawa visits New York after Batherson's 2-goal game"
+   ]
+  },
+  {
+   "id": "33001d208175dc426f1199592aa64173:h2h:Columbus Blue Jackets",
+   "event_id": "33001d208175dc426f1199592aa64173",
+   "sport_key": "icehockey_nhl",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Edmonton Oilers @ Columbus Blue Jackets",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "start": "2026-12-27T23:10:00Z",
+   "market": "Moneyline",
+   "market_key": "h2h",
+   "selection": "Columbus Blue Jackets",
+   "label": "Columbus Blue Jackets ML",
+   "point": null,
+   "price": 158,
+   "price_str": "+158",
+   "book": "Bovada",
+   "book_key": "bovada",
+   "prices": {
+    "DraftKings": 150,
+    "MyBookie.ag": 144,
+    "BetMGM": 150,
+    "FanDuel": 150,
+    "BetOnline.ag": 155,
+    "LowVig.ag": 155,
+    "BetRivers": 143,
+    "BetUS": 152,
+    "Bovada": 158
+   },
+   "fair_prob": 0.3832,
+   "fair_price": "+161",
+   "ev": -0.0113,
+   "books": 9,
+   "disagreement": 0.0051,
+   "movement": -0.0182,
+   "confidence": 41,
+   "units": 0.0,
+   "why": [
+    "Market has moved against this side (-1.8 pts of win probability since open)",
+    "Sharp books are lower on this side"
+   ],
+   "injuries": [
+    "Edmonton Oilers without Trent Frederic, Frederik Andersen, Zach Hyman",
+    "Columbus Blue Jackets missing Adam Fantilli, Dmitri Voronkov",
+    "Questionable: Shakir Mukhamadullin (D)"
+   ],
+   "storylines": [
+    "Edmonton brings 3-game win streak into matchup with Columbus",
+    "'Lucky to have him': Alex Tuch posts hat trick as Capitals outlast Blue Jackets"
+   ]
+  }
+ ],
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T21:15:55Z",
+ "demo": false,
+ "leagues": [
+  "NBA",
+  "NFL",
+  "NHL"
+ ],
+ "markets_scanned": 162,
+ "games": 27,
+ "slate": [
+  {
+   "event_id": "fc7cce3ae7c73cc7151357829e11b6d5",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "San Francisco 49ers @ Kansas City Chiefs",
+   "start": "2026-12-27T21:25:00Z",
+   "injuries": {
+    "Kansas City Chiefs": [
+     {
+      "player": "Garrett Nussmeier",
+      "position": "QB",
+      "status": "Out",
+      "detail": "Nussmeier (coach's decision) is inactive but will serve as the Chiefs' emergency third quarterback against the 49ers on Sunday."
+     },
+     {
+      "player": "Harrison Butker",
+      "position": "PK",
+      "status": "Out",
+      "detail": "Butker (coach's decision) is inactive for Sunday's game against the 49ers."
+     },
+     {
+      "player": "Diego Pounds",
+      "position": "OT",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Omarr Norman-Lott",
+      "position": "DT",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Marcus Harris",
+      "position": "DT",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Fred Johnson",
+      "position": "OT",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Felix Anudike-Uzomah",
+      "position": "DE",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Melvin Smith Jr.",
+      "position": "CB",
+      "status": "Injured Reserve",
+      "detail": "The Chiefs placed Smith (hand) on injured reserve Wednesday, Mike Garafolo of NFL Network reports."
+     }
+    ],
+    "San Francisco 49ers": [
+     {
+      "player": "Dominick Puni",
+      "position": "G",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Kurtis Rourke",
+      "position": "QB",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Deebo Samuel Sr.",
+      "position": "WR",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Khalid Kareem",
+      "position": "DE",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Deommodore Lenoir",
+      "position": "CB",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Mike Evans",
+      "position": "WR",
+      "status": "Out",
+      "detail": "inactive"
+     },
+     {
+      "player": "Isaac Guerendo",
+      "position": "RB",
+      "status": "Out",
+      "detail": "Guerendo (pectoral) has been ruled out for Sunday's clash against Kansas City."
+     },
+     {
+      "player": "De'Zhaun Stribling",
+      "position": "WR",
+      "status": "Injured Reserve",
+      "detail": "Head coach Kyle Shanahan said Stribling (ankle) won't practice Wednesday due to soreness, and the 49ers will push back a decision whether to open his 21-day practice window to next week, Cam Inman of The San Jose Mercury News reports."
+     }
+    ]
+   },
+   "storylines": [],
+   "markets": [
+    {
+     "label": "Kansas City Chiefs ML",
+     "price_str": "+106",
+     "book": "FanDuel",
+     "fair_prob": 0.4794,
+     "fair_price": "+109",
+     "ev": -0.0125,
+     "confidence": 62
+    },
+    {
+     "label": "San Francisco 49ers ML",
+     "price_str": "-114",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.5206,
+     "fair_price": "-109",
+     "ev": -0.0226,
+     "confidence": 40
+    },
+    {
+     "label": "Kansas City Chiefs +1.5",
+     "price_str": "-106",
+     "book": "BetRivers",
+     "fair_prob": 0.4988,
+     "fair_price": "+100",
+     "ev": -0.0306,
+     "confidence": 50
+    },
+    {
+     "label": "San Francisco 49ers -1.5",
+     "price_str": "-108",
+     "book": "DraftKings",
+     "fair_prob": 0.5012,
+     "fair_price": "-100",
+     "ev": -0.0348,
+     "confidence": 34
+    },
+    {
+     "label": "Over 47",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5013,
+     "fair_price": "-101",
+     "ev": -0.0302,
+     "confidence": 42
+    },
+    {
+     "label": "Under 47",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.4987,
+     "fair_price": "+101",
+     "ev": -0.0263,
+     "confidence": 47
+    }
+   ]
+  },
+  {
+   "event_id": "355849e1e3a022cc75735a884a18499e",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "New York Rangers @ St Louis Blues",
+   "start": "2026-12-27T22:10:00Z",
+   "injuries": {
+    "New York Rangers": [
+     {
+      "player": "Eeli Tolvanen",
+      "position": "RW",
+      "status": "Injured Reserve",
+      "detail": "Tolvanen (lower body) is expected to be sidelined for the next three and a half to four months, per Vince Z. Mercogliano of The Athletic."
+     },
+     {
+      "player": "Alberts Smits",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Smits (upper body) is expected to miss 2-3 months, Peter Baugh of The Athletic reported Saturday."
+     },
+     {
+      "player": "Aidan Thompson",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "ir-nr"
+     }
+    ]
+   },
+   "storylines": [],
+   "markets": [
+    {
+     "label": "New York Rangers ML",
+     "price_str": "+115",
+     "book": "BetMGM",
+     "fair_prob": 0.4532,
+     "fair_price": "+121",
+     "ev": -0.0257,
+     "confidence": 47
+    },
+    {
+     "label": "St Louis Blues ML",
+     "price_str": "-129",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5468,
+     "fair_price": "-121",
+     "ev": -0.0293,
+     "confidence": 50
+    },
+    {
+     "label": "New York Rangers +1.5",
+     "price_str": "-215",
+     "book": "BetUS",
+     "fair_prob": 0.662,
+     "fair_price": "-196",
+     "ev": -0.0301,
+     "confidence": 46
+    },
+    {
+     "label": "St Louis Blues -1.5",
+     "price_str": "+185",
+     "book": "DraftKings",
+     "fair_prob": 0.338,
+     "fair_price": "+196",
+     "ev": -0.0367,
+     "confidence": 48
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-104",
+     "book": "BetRivers",
+     "fair_prob": 0.4977,
+     "fair_price": "+101",
+     "ev": -0.0237,
+     "confidence": 59
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5023,
+     "fair_price": "-101",
+     "ev": -0.0239,
+     "confidence": 39
+    }
+   ]
+  },
+  {
+   "event_id": "0bc6f06ce733090aebc162502efa0d7d",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Brooklyn Nets @ New York Knicks",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "New York Knicks": [
+     {
+      "player": "Mohamed Diawara",
+      "position": "F",
+      "status": "Out",
+      "detail": "Diawara (calf) has been ruled out for Sunday's game against the Nets."
+     },
+     {
+      "player": "Landry Shamet",
+      "position": "G",
+      "status": "Out",
+      "detail": "Shamet (calf) is listed as questionable for Sunday's game against the Nets."
+     },
+     {
+      "player": "Miles McBride",
+      "position": "G",
+      "status": "Out",
+      "detail": "McBride (groin) has been ruled out for Sunday's game against Brooklyn."
+     }
+    ],
+    "Brooklyn Nets": [
+     {
+      "player": "Nolan Traore",
+      "position": "G",
+      "status": "Out",
+      "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+    "Brooklyn takes road win streak into matchup with New York"
+   ],
+   "markets": [
+    {
+     "label": "Brooklyn Nets ML",
+     "price_str": "+375",
+     "book": "BetRivers",
+     "fair_prob": 0.2187,
+     "fair_price": "+357",
+     "ev": 0.0387,
+     "confidence": 64
+    },
+    {
+     "label": "New York Knicks ML",
+     "price_str": "-391",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.7813,
+     "fair_price": "-357",
+     "ev": -0.0189,
+     "confidence": 59
+    },
+    {
+     "label": "Brooklyn Nets +10.5",
+     "price_str": "-104",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4976,
+     "fair_price": "+101",
+     "ev": -0.024,
+     "confidence": 48
+    },
+    {
+     "label": "New York Knicks -10.5",
+     "price_str": "-108",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5024,
+     "fair_price": "-101",
+     "ev": -0.0324,
+     "confidence": 49
+    },
+    {
+     "label": "Over 212.5",
+     "price_str": "-105",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4979,
+     "fair_price": "+101",
+     "ev": -0.0279,
+     "confidence": 44
+    },
+    {
+     "label": "Under 212.5",
+     "price_str": "-108",
+     "book": "BetRivers",
+     "fair_prob": 0.5021,
+     "fair_price": "-101",
+     "ev": -0.033,
+     "confidence": 46
+    }
+   ]
+  },
+  {
+   "event_id": "6096ed1bf26268622d4bc6f3da0f0c7d",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Charlotte Hornets @ Miami Heat",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "Charlotte Hornets": [
+     {
+      "player": "Naz Reid",
+      "position": "C",
+      "status": "Out",
+      "detail": "Reid (knee) has been ruled out for Sunday's game against the Heat."
+     },
+     {
+      "player": "Moussa Diabate",
+      "position": "F",
+      "status": "Out",
+      "detail": "Diabate (concussion-like symptoms) has been ruled out for Sunday's game against Miami."
+     },
+     {
+      "player": "Coby White",
+      "position": "G",
+      "status": "Out",
+      "detail": "White (groin) will be re-evaluated after Sunday's game at Miami, Owen Watterson of Buzz City Breakdown reports."
+     },
+     {
+      "player": "Kon Knueppel",
+      "position": "G",
+      "status": "Out",
+      "detail": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
+     }
+    ]
+   },
+   "storylines": [
+    "Hornets face the Heat, look for 4th straight victory",
+    "Dyson Daniels stars with 22 points, 14 rebounds in Hawks' loss"
+   ],
+   "markets": [
+    {
+     "label": "Charlotte Hornets ML",
+     "price_str": "+360",
+     "book": "BetRivers",
+     "fair_prob": 0.2275,
+     "fair_price": "+339",
+     "ev": 0.0466,
+     "confidence": 68
+    },
+    {
+     "label": "Miami Heat ML",
+     "price_str": "-388",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.7725,
+     "fair_price": "-339",
+     "ev": -0.0284,
+     "confidence": 55
+    },
+    {
+     "label": "Charlotte Hornets +10",
+     "price_str": "-105",
+     "book": "Bovada",
+     "fair_prob": 0.4982,
+     "fair_price": "+101",
+     "ev": -0.0273,
+     "confidence": 46
+    },
+    {
+     "label": "Miami Heat -10",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5018,
+     "fair_price": "-101",
+     "ev": -0.0248,
+     "confidence": 43
+    },
+    {
+     "label": "Over 216.5",
+     "price_str": "-105",
+     "book": "BetMGM",
+     "fair_prob": 0.4974,
+     "fair_price": "+101",
+     "ev": -0.0289,
+     "confidence": 48
+    },
+    {
+     "label": "Under 216.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5026,
+     "fair_price": "-101",
+     "ev": -0.0277,
+     "confidence": 45
+    }
+   ]
+  },
+  {
+   "event_id": "c5c7e995033853dc33d3f59eec77f0d5",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Washington Wizards @ Cleveland Cavaliers",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "Cleveland Cavaliers": [
+     {
+      "player": "Jaylon Tyson",
+      "position": "G",
+      "status": "Out",
+      "detail": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle."
+     },
+     {
+      "player": "Nae'Qwan Tomlin",
+      "position": "F",
+      "status": "Out",
+      "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+     }
+    ],
+    "Washington Wizards": [
+     {
+      "player": "Tristan Vukcevic",
+      "position": "F",
+      "status": "Out",
+      "detail": "Vukcevic (hip) has been ruled out for Sunday's game at Cleveland."
+     },
+     {
+      "player": "Kyshawn George",
+      "position": "F",
+      "status": "Out",
+      "detail": "George (groin) has been ruled out for Sunday's game at Cleveland."
+     },
+     {
+      "player": "Justin Champagnie",
+      "position": "F",
+      "status": "Out",
+      "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+     },
+     {
+      "player": "Jamir Watkins",
+      "position": "G",
+      "status": "Out",
+      "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+     },
+     {
+      "player": "Will Riley",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Riley (migraine) is listed as questionable for Sunday's game at Cleveland."
+     }
+    ]
+   },
+   "storylines": [
+    "Cleveland takes on Washington, seeks 4th straight victory"
+   ],
+   "markets": [
+    {
+     "label": "Cleveland Cavaliers ML",
+     "price_str": "-375",
+     "book": "FanDuel",
+     "fair_prob": 0.7678,
+     "fair_price": "-331",
+     "ev": -0.0275,
+     "confidence": 58
+    },
+    {
+     "label": "Washington Wizards ML",
+     "price_str": "+335",
+     "book": "BetRivers",
+     "fair_prob": 0.2322,
+     "fair_price": "+331",
+     "ev": 0.0101,
+     "confidence": 48
+    },
+    {
+     "label": "Cleveland Cavaliers -10",
+     "price_str": "-105",
+     "book": "BetUS",
+     "fair_prob": 0.5022,
+     "fair_price": "-101",
+     "ev": -0.0195,
+     "confidence": 46
+    },
+    {
+     "label": "Washington Wizards +10",
+     "price_str": "-104",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4978,
+     "fair_price": "+101",
+     "ev": -0.0236,
+     "confidence": 40
+    },
+    {
+     "label": "Over 228",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5,
+     "fair_price": "+100",
+     "ev": -0.0327,
+     "confidence": 43
+    },
+    {
+     "label": "Under 228",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5,
+     "fair_price": "+100",
+     "ev": -0.0327,
+     "confidence": 43
+    }
+   ]
+  },
+  {
+   "event_id": "5629844b64f516e3ac845e724ab277ff",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Milwaukee Bucks @ Orlando Magic",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "Orlando Magic": [
+     {
+      "player": "Jase Richardson",
+      "position": "G",
+      "status": "Out",
+      "detail": "Richardson (concussion) has been ruled out for Sunday's game against the Bucks."
+     },
+     {
+      "player": "Franz Wagner",
+      "position": "F",
+      "status": "Out",
+      "detail": "Wagner (ankle) is progressing well in his recovery and is expected to be back on the court some time next week, Philip Rossman-Reich of OrlandoMagicDaily.com reports."
+     },
+     {
+      "player": "Paolo Banchero",
+      "position": "F",
+      "status": "Out",
+      "detail": "Banchero (ankle) has been ruled out for Monday's game against the Kings."
+     },
+     {
+      "player": "Goga Bitadze",
+      "position": "C",
+      "status": "Out",
+      "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando Sentinel reports."
+     },
+     {
+      "player": "Noah Penda",
+      "position": "F",
+      "status": "Out",
+      "detail": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland."
+     },
+     {
+      "player": "Jonathan Isaac",
+      "position": "F",
+      "status": "Out",
+      "detail": "Isaac (knee) won't play Wednesday versus the Cavs."
+     },
+     {
+      "player": "Izaiyah Nelson",
+      "position": "F",
+      "status": "Out",
+      "detail": "Nelson recently underwent a second surgery on his left ankle and is without a timetable for a return, Jason Beede of the Orlando Sentinel reports."
+     },
+     {
+      "player": "Kevin Porter Jr.",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Porter (hip) is listed as questionable for Sunday's game against the Bucks."
+     }
+    ],
+    "Milwaukee Bucks": [
+     {
+      "player": "Kyle Kuzma",
+      "position": "F",
+      "status": "Out",
+      "detail": "Kuzma (abdomen) has been ruled out for Sunday's game against the Magic."
+     },
+     {
+      "player": "Ousmane Dieng",
+      "position": "F",
+      "status": "Out",
+      "detail": "Dieng (finger) won't play in Sunday's game against the Magic."
+     },
+     {
+      "player": "Jaime Jaquez Jr.",
+      "position": "F",
+      "status": "Out",
+      "detail": "Jaquez (ankle) has been ruled out for Sunday's game against the Magic."
+     },
+     {
+      "player": "Myles Turner",
+      "position": "C",
+      "status": "Out",
+      "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-111 win over Oklahoma City. An MRI confirmed the injury, and Turner will undergo treatment before being re-evaluated in six weeks."
+     }
+    ]
+   },
+   "storylines": [
+    "Milwaukee faces Orlando on 6-game road slide",
+    "Toronto Raptors vs. Orlando Magic: Game Highlights"
+   ],
+   "markets": [
+    {
+     "label": "Milwaukee Bucks ML",
+     "price_str": "+275",
+     "book": "BetRivers",
+     "fair_prob": 0.2655,
+     "fair_price": "+277",
+     "ev": -0.0044,
+     "confidence": 44
+    },
+    {
+     "label": "Orlando Magic ML",
+     "price_str": "-300",
+     "book": "BetMGM",
+     "fair_prob": 0.7345,
+     "fair_price": "-277",
+     "ev": -0.0206,
+     "confidence": 60
+    },
+    {
+     "label": "Milwaukee Bucks +8.5",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5019,
+     "fair_price": "-101",
+     "ev": -0.0245,
+     "confidence": 46
+    },
+    {
+     "label": "Orlando Magic -8.5",
+     "price_str": "-105",
+     "book": "Bovada",
+     "fair_prob": 0.4981,
+     "fair_price": "+101",
+     "ev": -0.0276,
+     "confidence": 48
+    },
+    {
+     "label": "Over 221.5",
+     "price_str": "-110",
+     "book": "BetUS",
+     "fair_prob": 0.5057,
+     "fair_price": "-102",
+     "ev": -0.0345,
+     "confidence": 37
+    },
+    {
+     "label": "Under 221.5",
+     "price_str": "-105",
+     "book": "FanDuel",
+     "fair_prob": 0.4943,
+     "fair_price": "+102",
+     "ev": -0.035,
+     "confidence": 36
+    }
+   ]
+  },
+  {
+   "event_id": "c9278850beae8cad061017701480f1cd",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Utah Jazz @ Sacramento Kings",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "Sacramento Kings": [
+     {
+      "player": "Leaky Black",
+      "position": "F",
+      "status": "Out",
+      "detail": "Black (ankle) won't play in Sunday's game against the Jazz."
+     },
+     {
+      "player": "Keegan Murray",
+      "position": "F",
+      "status": "Out",
+      "detail": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports."
+     },
+     {
+      "player": "Ben Simmons",
+      "position": "G",
+      "status": "Out",
+      "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+     }
+    ],
+    "Utah Jazz": [
+     {
+      "player": "Jusuf Nurkic",
+      "position": "C",
+      "status": "Out",
+      "detail": "Nurkic (foot) has been ruled out for Sunday's game against the Kings."
+     },
+     {
+      "player": "Josh Green",
+      "position": "G",
+      "status": "Out",
+      "detail": "Green (ankle) was cleared to return to practice Saturday."
+     },
+     {
+      "player": "Darryn Peterson",
+      "position": "G",
+      "status": "Out",
+      "detail": "Peterson (adductor) will be re-evaluated in one week."
+     }
+    ]
+   },
+   "storylines": [
+    "Kings face the Jazz on 3-game skid"
+   ],
+   "markets": [
+    {
+     "label": "Sacramento Kings ML",
+     "price_str": "+129",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4279,
+     "fair_price": "+134",
+     "ev": -0.0202,
+     "confidence": 47
+    },
+    {
+     "label": "Utah Jazz ML",
+     "price_str": "-144",
+     "book": "FanDuel",
+     "fair_prob": 0.5721,
+     "fair_price": "-134",
+     "ev": -0.0305,
+     "confidence": 52
+    },
+    {
+     "label": "Sacramento Kings +3",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5,
+     "fair_price": "+100",
+     "ev": -0.0283,
+     "confidence": 48
+    },
+    {
+     "label": "Utah Jazz -3",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5,
+     "fair_price": "+100",
+     "ev": -0.0283,
+     "confidence": 48
+    },
+    {
+     "label": "Over 234.5",
+     "price_str": "-110",
+     "book": "FanDuel",
+     "fair_prob": 0.5048,
+     "fair_price": "-102",
+     "ev": -0.0362,
+     "confidence": 46
+    },
+    {
+     "label": "Under 234.5",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4952,
+     "fair_price": "+102",
+     "ev": -0.0194,
+     "confidence": 48
+    }
+   ]
+  },
+  {
+   "event_id": "33001d208175dc426f1199592aa64173",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Edmonton Oilers @ Columbus Blue Jackets",
+   "start": "2026-12-27T23:10:00Z",
+   "injuries": {
+    "Columbus Blue Jackets": [
+     {
+      "player": "Adam Fantilli",
+      "position": "C",
+      "status": "Out",
+      "detail": "out"
+     },
+     {
+      "player": "Dmitri Voronkov",
+      "position": "LW",
+      "status": "Out",
+      "detail": "out"
+     }
+    ],
+    "Edmonton Oilers": [
+     {
+      "player": "Trent Frederic",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Frederic (undisclosed) was put on injured reserve Thursday."
+     },
+     {
+      "player": "Frederik Andersen",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
+     },
+     {
+      "player": "Zach Hyman",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Filip Hallander",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
+     },
+     {
+      "player": "Shakir Mukhamadullin",
+      "position": "D",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Edmonton brings 3-game win streak into matchup with Columbus",
+    "'Lucky to have him': Alex Tuch posts hat trick as Capitals outlast Blue Jackets"
+   ],
+   "markets": [
+    {
+     "label": "Columbus Blue Jackets ML",
+     "price_str": "+158",
+     "book": "Bovada",
+     "fair_prob": 0.3832,
+     "fair_price": "+161",
+     "ev": -0.0113,
+     "confidence": 41
+    },
+    {
+     "label": "Edmonton Oilers ML",
+     "price_str": "-175",
+     "book": "BetRivers",
+     "fair_prob": 0.6168,
+     "fair_price": "-161",
+     "ev": -0.0307,
+     "confidence": 57
+    },
+    {
+     "label": "Columbus Blue Jackets +1.5",
+     "price_str": "-165",
+     "book": "BetMGM",
+     "fair_prob": 0.6079,
+     "fair_price": "-155",
+     "ev": -0.0237,
+     "confidence": 51
+    },
+    {
+     "label": "Edmonton Oilers -1.5",
+     "price_str": "+149",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.3921,
+     "fair_price": "+155",
+     "ev": -0.0237,
+     "confidence": 46
+    },
+    {
+     "label": "Over 6",
+     "price_str": "-108",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.502,
+     "fair_price": "-101",
+     "ev": -0.0332,
+     "confidence": 39
+    },
+    {
+     "label": "Under 6",
+     "price_str": "-103",
+     "book": "Bovada",
+     "fair_prob": 0.498,
+     "fair_price": "+101",
+     "ev": -0.0185,
+     "confidence": 49
+    }
+   ]
+  },
+  {
+   "event_id": "f6dae664b09deb354075b57032fdf18c",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Atlanta Hawks @ San Antonio Spurs",
+   "start": "2026-12-28T00:10:00Z",
+   "injuries": {
+    "San Antonio Spurs": [
+     {
+      "player": "Jordan McLaughlin",
+      "position": "G",
+      "status": "Out",
+      "detail": "McLaughlin (illness) has been ruled out for Sunday's game against Atlanta."
+     },
+     {
+      "player": "Victor Wembanyama",
+      "position": "F",
+      "status": "Out",
+      "detail": "Wembanyama (ankle) has been ruled out for Sunday's game against the Hawks, Matt Guzman of SI.com reports."
+     },
+     {
+      "player": "Jayden Quaintance",
+      "position": "F",
+      "status": "Out",
+      "detail": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports."
+     },
+     {
+      "player": "De'Aaron Fox",
+      "position": "G",
+      "status": "Out",
+      "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Keldon Johnson",
+      "position": "F",
+      "status": "Out",
+      "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Stephon Castle",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Castle (biceps) is listed as questionable for Sunday's game against the Hawks."
+     },
+     {
+      "player": "Maliq Brown",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns."
+     }
+    ],
+    "Atlanta Hawks": [
+     {
+      "player": "Corey Kispert",
+      "position": "F",
+      "status": "Out",
+      "detail": "Kispert (personal) has been ruled out for Sunday's game against the Spurs."
+     },
+     {
+      "player": "Aaron Wiggins",
+      "position": "G",
+      "status": "Out",
+      "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Network reports."
+     },
+     {
+      "player": "Mouhamed Gueye",
+      "position": "F",
+      "status": "Out",
+      "detail": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
+     },
+     {
+      "player": "CJ McCollum",
+      "position": "G",
+      "status": "Out",
+      "detail": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 days."
+     },
+     {
+      "player": "Jalen Johnson",
+      "position": "F",
+      "status": "Out",
+      "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+     },
+     {
+      "player": "Asa Newell",
+      "position": "F",
+      "status": "Out",
+      "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, Brad Rowland of the Locked On Podcast Network reports."
+     },
+     {
+      "player": "Henri Veesaar",
+      "position": "C",
+      "status": "Out",
+      "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+     }
+    ]
+   },
+   "storylines": [
+    "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
+    "Wembanyama leads San Antonio against Atlanta after 41-point showing"
+   ],
+   "markets": [
+    {
+     "label": "Atlanta Hawks ML",
+     "price_str": "+155",
+     "book": "BetRivers",
+     "fair_prob": 0.3977,
+     "fair_price": "+151",
+     "ev": 0.0142,
+     "confidence": 52
+    },
+    {
+     "label": "San Antonio Spurs ML",
+     "price_str": "-155",
+     "book": "BetUS",
+     "fair_prob": 0.6023,
+     "fair_price": "-151",
+     "ev": -0.0092,
+     "confidence": 55
+    },
+    {
+     "label": "Atlanta Hawks +4",
+     "price_str": "-110",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.5092,
+     "fair_price": "-104",
+     "ev": -0.0279,
+     "confidence": 42
+    },
+    {
+     "label": "San Antonio Spurs -4",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4908,
+     "fair_price": "+104",
+     "ev": -0.0232,
+     "confidence": 39
+    },
+    {
+     "label": "Over 218.5",
+     "price_str": "-108",
+     "book": "FanDuel",
+     "fair_prob": 0.5004,
+     "fair_price": "-100",
+     "ev": -0.0362,
+     "confidence": 34
+    },
+    {
+     "label": "Under 218.5",
+     "price_str": "-105",
+     "book": "Bovada",
+     "fair_prob": 0.4996,
+     "fair_price": "+100",
+     "ev": -0.0246,
+     "confidence": 38
+    }
+   ]
+  },
+  {
+   "event_id": "c15b99332759d26013dbcfb249f371cb",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Portland Trail Blazers @ Detroit Pistons",
+   "start": "2026-12-28T00:10:00Z",
+   "injuries": {
+    "Detroit Pistons": [
+     {
+      "player": "Taurean Prince",
+      "position": "F",
+      "status": "Out",
+      "detail": "Prince (knee) has been ruled out for Sunday's game against the Trail Blazers."
+     },
+     {
+      "player": "John Collins",
+      "position": "F",
+      "status": "Out",
+      "detail": "Collins (ankle) has been ruled out for Sunday's game against the Trail Blazers."
+     },
+     {
+      "player": "Jalen Duren",
+      "position": "C",
+      "status": "Out",
+      "detail": "Duren (hamstring) has been ruled out for Sunday's game against Portland."
+     },
+     {
+      "player": "Cade Cunningham",
+      "position": "G",
+      "status": "Out",
+      "detail": "Cunningham (knee) has progressed to on-court basketball activity, and his status will be updated in two weeks."
+     },
+     {
+      "player": "Tolu Smith",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Smith is listed as questionable for Sunday's game against Portland due to a left knee sprain."
+     }
+    ],
+    "Portland Trail Blazers": [
+     {
+      "player": "Robert Williams III",
+      "position": "C",
+      "status": "Out",
+      "detail": "Williams (rest) has been ruled out for Sunday's game against Detroit."
+     },
+     {
+      "player": "Damian Lillard",
+      "position": "G",
+      "status": "Out",
+      "detail": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN."
+     },
+     {
+      "player": "Vit Krejci",
+      "position": "G",
+      "status": "Out",
+      "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com reports."
+     },
+     {
+      "player": "Shaedon Sharpe",
+      "position": "G",
+      "status": "Out",
+      "detail": "Sharpe suffered a torn meniscus in his knee and is expected to miss six months, per Shams Charania of ESPN."
+     }
+    ]
+   },
+   "storylines": [
+    "Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
+    "Portland faces Detroit on 3-game losing streak"
+   ],
+   "markets": [
+    {
+     "label": "Detroit Pistons ML",
+     "price_str": "-118",
+     "book": "FanDuel",
+     "fair_prob": 0.5258,
+     "fair_price": "-111",
+     "ev": -0.0287,
+     "confidence": 44
+    },
+    {
+     "label": "Portland Trail Blazers ML",
+     "price_str": "+107",
+     "book": "BetRivers",
+     "fair_prob": 0.4742,
+     "fair_price": "+111",
+     "ev": -0.0183,
+     "confidence": 50
+    },
+    {
+     "label": "Detroit Pistons -1.5",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.502,
+     "fair_price": "-101",
+     "ev": -0.0243,
+     "confidence": 46
+    },
+    {
+     "label": "Portland Trail Blazers +1.5",
+     "price_str": "-106",
+     "book": "LowVig.ag",
+     "fair_prob": 0.498,
+     "fair_price": "+101",
+     "ev": -0.0323,
+     "confidence": 47
+    },
+    {
+     "label": "Over 218.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.499,
+     "fair_price": "+100",
+     "ev": -0.0346,
+     "confidence": 45
+    },
+    {
+     "label": "Under 218.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.501,
+     "fair_price": "-100",
+     "ev": -0.0308,
+     "confidence": 43
+    }
+   ]
+  },
+  {
+   "event_id": "183d00f3b95fd677662f3e82848834a2",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Boston Bruins @ New Jersey Devils",
+   "start": "2026-12-28T00:10:00Z",
+   "injuries": {
+    "New Jersey Devils": [
+     {
+      "player": "Cody Glass",
+      "position": "C",
+      "status": "Out",
+      "detail": "Glass (upper body) won't play against Buffalo on Saturday and is unlikely to return against Boston on Sunday, per Amanda Stein of the Devils' official site."
+     },
+     {
+      "player": "Brett Pesce",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Pesce (throat) was moved from regular IR to long-term injured reserve Friday."
+     },
+     {
+      "player": "Johnathan Kovacevic",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Kovacevic (ankle) was moved to long-term injured reserve Friday."
+     }
+    ],
+    "Boston Bruins": [
+     {
+      "player": "Jeremy Swayman",
+      "position": "G",
+      "status": "Out",
+      "detail": "Swayman (illness) won't travel to New Jersey for Sunday's game, Joe Haggerty of Boston Sports Journal reports."
+     },
+     {
+      "player": "Will Borgen",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Borgen (undisclosed) was placed on injured reserve Saturday, per the NHL media site."
+     },
+     {
+      "player": "Hampus Lindholm",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Lindholm (upper body) was designated for injured reserve Thursday, per the NHL media site."
+     },
+     {
+      "player": "Nikita Zadorov",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Zadorov (forearm) was moved to injured reserve Saturday, per the NHL media site."
+     },
+     {
+      "player": "Elias Lindholm",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Lindholm (wrist) is expected to miss the next four months after undergoing successful surgery, per Joe Haggerty of Boston Sports Journal."
+     }
+    ]
+   },
+   "storylines": [
+    "Boston visits New Jersey after Zacha's 2-goal game"
+   ],
+   "markets": [
+    {
+     "label": "Boston Bruins ML",
+     "price_str": "+166",
+     "book": "LowVig.ag",
+     "fair_prob": 0.365,
+     "fair_price": "+174",
+     "ev": -0.029,
+     "confidence": 43
+    },
+    {
+     "label": "New Jersey Devils ML",
+     "price_str": "-190",
+     "book": "LowVig.ag",
+     "fair_prob": 0.635,
+     "fair_price": "-174",
+     "ev": -0.0309,
+     "confidence": 53
+    },
+    {
+     "label": "Boston Bruins +1.5",
+     "price_str": "-145",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5723,
+     "fair_price": "-134",
+     "ev": -0.033,
+     "confidence": 48
+    },
+    {
+     "label": "New Jersey Devils -1.5",
+     "price_str": "+130",
+     "book": "Bovada",
+     "fair_prob": 0.4277,
+     "fair_price": "+134",
+     "ev": -0.0163,
+     "confidence": 52
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-124",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5359,
+     "fair_price": "-115",
+     "ev": -0.0318,
+     "confidence": 49
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "+110",
+     "book": "BetMGM",
+     "fair_prob": 0.4641,
+     "fair_price": "+115",
+     "ev": -0.0255,
+     "confidence": 46
+    }
+   ]
+  },
+  {
+   "event_id": "bb2c0783274699f4f7bed41279165089",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Dallas Stars @ Montr\u00e9al Canadiens",
+   "start": "2026-12-28T00:10:00Z",
+   "injuries": {
+    "Dallas Stars": [
+     {
+      "player": "Casey DeSmith",
+      "position": "G",
+      "status": "Out",
+      "detail": "DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffin."
+     },
+     {
+      "player": "Jason Robertson",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Robertson (lower body) was placed on injured reserve Sunday."
+     },
+     {
+      "player": "Tyler Seguin",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Seguin (lower body) might be able to return in 10-14 days, per Stars radio analyst Bruce LeVine on Saturday."
+     },
+     {
+      "player": "Mikko Rantanen",
+      "position": "RW",
+      "status": "Injured Reserve",
+      "detail": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday."
+     },
+     {
+      "player": "Radek Faksa",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Faksa (lower body) will likely be out for at least two months, according to Robert Tiffin of NHL.com on Monday."
+     },
+     {
+      "player": "Matt Duchene",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Duchene (abdomen) is expected to start skating Wednesday, Robert Tiffin of NHL.com reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Canadiens' Dylan Larkin, Juraj Slafkovsky out indefinitely",
+    "Canadiens take on the Stars after overtime win"
+   ],
+   "markets": [
+    {
+     "label": "Dallas Stars ML",
+     "price_str": "-110",
+     "book": "BetUS",
+     "fair_prob": 0.5157,
+     "fair_price": "-106",
+     "ev": -0.0154,
+     "confidence": 55
+    },
+    {
+     "label": "Montr\u00e9al Canadiens ML",
+     "price_str": "+105",
+     "book": "Bovada",
+     "fair_prob": 0.4843,
+     "fair_price": "+106",
+     "ev": -0.0073,
+     "confidence": 51
+    },
+    {
+     "label": "Dallas Stars -1.5",
+     "price_str": "+236",
+     "book": "BetUS",
+     "fair_prob": 0.2971,
+     "fair_price": "+237",
+     "ev": -0.0018,
+     "confidence": 40
+    },
+    {
+     "label": "Montr\u00e9al Canadiens +1.5",
+     "price_str": "-250",
+     "book": "Bovada",
+     "fair_prob": 0.7029,
+     "fair_price": "-237",
+     "ev": -0.0159,
+     "confidence": 69
+    },
+    {
+     "label": "Over 5.5",
+     "price_str": "+112",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4575,
+     "fair_price": "+119",
+     "ev": -0.03,
+     "confidence": 36
+    },
+    {
+     "label": "Under 5.5",
+     "price_str": "-128",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5425,
+     "fair_price": "-119",
+     "ev": -0.0337,
+     "confidence": 58
+    }
+   ]
+  },
+  {
+   "event_id": "fd30e84081191d7299710432b3f7ca7b",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Ottawa Senators @ New York Islanders",
+   "start": "2026-12-28T00:10:00Z",
+   "injuries": {
+    "New York Islanders": [
+     {
+      "player": "Bo Horvat",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Horvat (lower body) was placed on injured reserve Monday."
+     },
+     {
+      "player": "Mitchell Chaffee",
+      "position": "RW",
+      "status": "Out",
+      "detail": "Chaffee (lower body) will miss 1-2 weeks, the Islanders announced Sunday."
+     },
+     {
+      "player": "Ryan Pulock",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Pulock (shoulder) was placed on injured reserve Saturday, retroactive to Nov. 19."
+     },
+     {
+      "player": "Anthony Duclair",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Duclair (lower body) was placed on injured reserve Sunday and will be sidelined for 4-6 weeks."
+     },
+     {
+      "player": "Kyle Palmieri",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Palmieri is expected to miss the next 6-8 months with a torn ACL and meniscus in his right knee, the team announced Friday."
+     },
+     {
+      "player": "Ilya Sorokin",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ],
+    "Ottawa Senators": [
+     {
+      "player": "William Eklund",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Eklund (ankle) will not be back until the New Year, TSN 1200 Ottawa reports Friday."
+     },
+     {
+      "player": "Warren Foegele",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     }
+    ]
+   },
+   "storylines": [
+    "Ottawa visits New York after Batherson's 2-goal game"
+   ],
+   "markets": [
+    {
+     "label": "New York Islanders ML",
+     "price_str": "+165",
+     "book": "Bovada",
+     "fair_prob": 0.3691,
+     "fair_price": "+171",
+     "ev": -0.0218,
+     "confidence": 43
+    },
+    {
+     "label": "Ottawa Senators ML",
+     "price_str": "-185",
+     "book": "LowVig.ag",
+     "fair_prob": 0.6309,
+     "fair_price": "-171",
+     "ev": -0.0281,
+     "confidence": 52
+    },
+    {
+     "label": "New York Islanders +1.5",
+     "price_str": "-163",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5981,
+     "fair_price": "-149",
+     "ev": -0.035,
+     "confidence": 52
+    },
+    {
+     "label": "Ottawa Senators -1.5",
+     "price_str": "+144",
+     "book": "BetUS",
+     "fair_prob": 0.4019,
+     "fair_price": "+149",
+     "ev": -0.0193,
+     "confidence": 41
+    },
+    {
+     "label": "Over 5.5",
+     "price_str": "-113",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5156,
+     "fair_price": "-106",
+     "ev": -0.0282,
+     "confidence": 38
+    },
+    {
+     "label": "Under 5.5",
+     "price_str": "+100",
+     "book": "BetMGM",
+     "fair_prob": 0.4844,
+     "fair_price": "+106",
+     "ev": -0.0311,
+     "confidence": 52
+    }
+   ]
+  },
+  {
+   "event_id": "169054107e05e46cd457492d878e90fe",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Indiana Pacers @ Denver Nuggets",
+   "start": "2026-12-28T01:10:00Z",
+   "injuries": {
+    "Denver Nuggets": [
+     {
+      "player": "Spencer Jones",
+      "position": "F",
+      "status": "Out",
+      "detail": "Jones (thumb) has been ruled out for Sunday's game against Indiana."
+     },
+     {
+      "player": "Trevon Brazile",
+      "position": "F",
+      "status": "Out",
+      "detail": "Brazile (thumb) is out for Sunday's game against the Pacers."
+     },
+     {
+      "player": "DeMar DeRozan",
+      "position": "G",
+      "status": "Out",
+      "detail": "DeRozan will be away from the Nuggets while both sides work through a potential separation, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Rui Hachimura",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Hachimura (illness) is listed as doubtful for Sunday's game against the Pacers."
+     }
+    ],
+    "Indiana Pacers": [
+     {
+      "player": "Aaron Nesmith",
+      "position": "G",
+      "status": "Out",
+      "detail": "Nesmith (ankle) has been ruled out for Sunday's game against the Nuggets."
+     },
+     {
+      "player": "Pascal Siakam",
+      "position": "F",
+      "status": "Out",
+      "detail": "Siakam (personal) has been ruled out for Sunday's game at Denver."
+     },
+     {
+      "player": "Tyrese Haliburton",
+      "position": "G",
+      "status": "Out",
+      "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
+     },
+     {
+      "player": "Quenton Jackson",
+      "position": "G",
+      "status": "Out",
+      "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+     },
+     {
+      "player": "Ben Sheppard",
+      "position": "G",
+      "status": "Out",
+      "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East of Forbes.com reports."
+     },
+     {
+      "player": "T.J. McConnell",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "McConnell (hamstring) is listed as questionable for Sunday's game against the Nuggets."
+     },
+     {
+      "player": "Johnny Furphy",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Furphy (knee) is listed as questionable for Sunday's game against the Nuggets."
+     }
+    ]
+   },
+   "storylines": [
+    "Denver faces Indiana, aims for 4th straight win"
+   ],
+   "markets": [
+    {
+     "label": "Denver Nuggets ML",
+     "price_str": "-493",
+     "book": "LowVig.ag",
+     "fair_prob": 0.8078,
+     "fair_price": "-420",
+     "ev": -0.0284,
+     "confidence": 49
+    },
+    {
+     "label": "Indiana Pacers ML",
+     "price_str": "+460",
+     "book": "BetRivers",
+     "fair_prob": 0.1922,
+     "fair_price": "+420",
+     "ev": 0.0764,
+     "confidence": 60
+    },
+    {
+     "label": "Denver Nuggets -11.5",
+     "price_str": "-112",
+     "book": "BetMGM",
+     "fair_prob": 0.5101,
+     "fair_price": "-104",
+     "ev": -0.0345,
+     "confidence": 33
+    },
+    {
+     "label": "Indiana Pacers +11.5",
+     "price_str": "-105",
+     "book": "FanDuel",
+     "fair_prob": 0.4899,
+     "fair_price": "+104",
+     "ev": -0.0435,
+     "confidence": 29
+    },
+    {
+     "label": "Over 231.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5024,
+     "fair_price": "-101",
+     "ev": -0.028,
+     "confidence": 38
+    },
+    {
+     "label": "Under 231.5",
+     "price_str": "-105",
+     "book": "FanDuel",
+     "fair_prob": 0.4976,
+     "fair_price": "+101",
+     "ev": -0.0286,
+     "confidence": 41
+    }
+   ]
+  },
+  {
+   "event_id": "903eac20c92f817eacf35a864df3740e",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Colorado Avalanche @ Anaheim Ducks",
+   "start": "2026-12-28T01:10:00Z",
+   "injuries": {
+    "Anaheim Ducks": [
+     {
+      "player": "Troy Terry",
+      "position": "RW",
+      "status": "Out",
+      "detail": "out"
+     },
+     {
+      "player": "Jeff Malott",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Tim Washe",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     }
+    ],
+    "Colorado Avalanche": [
+     {
+      "player": "Josh Manson",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Manson (ankle) is day-to-day, per Evan Rawal of the Denver Gazette on Saturday."
+     },
+     {
+      "player": "Mackenzie Blackwood",
+      "position": "G",
+      "status": "Out",
+      "detail": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports."
+     },
+     {
+      "player": "Trent Miner",
+      "position": "G",
+      "status": "Out",
+      "detail": "out"
+     },
+     {
+      "player": "Logan O'Connor",
+      "position": "RW",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [],
+   "markets": [
+    {
+     "label": "Anaheim Ducks ML",
+     "price_str": "+152",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.3867,
+     "fair_price": "+159",
+     "ev": -0.0256,
+     "confidence": 41
+    },
+    {
+     "label": "Colorado Avalanche ML",
+     "price_str": "-173",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.6133,
+     "fair_price": "-159",
+     "ev": -0.0321,
+     "confidence": 52
+    },
+    {
+     "label": "Anaheim Ducks +1.5",
+     "price_str": "-159",
+     "book": "BetRivers",
+     "fair_prob": 0.5967,
+     "fair_price": "-148",
+     "ev": -0.028,
+     "confidence": 57
+    },
+    {
+     "label": "Colorado Avalanche -1.5",
+     "price_str": "+145",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.4033,
+     "fair_price": "+148",
+     "ev": -0.0119,
+     "confidence": 41
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-128",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.5482,
+     "fair_price": "-121",
+     "ev": -0.0235,
+     "confidence": 49
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "+117",
+     "book": "BetRivers",
+     "fair_prob": 0.4518,
+     "fair_price": "+121",
+     "ev": -0.0196,
+     "confidence": 48
+    }
+   ]
+  },
+  {
+   "event_id": "b1c4ec04c3398a9efa25492000858384",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "Jacksonville Jaguars @ Dallas Cowboys",
+   "start": "2026-12-28T01:20:00Z",
+   "injuries": {
+    "Dallas Cowboys": [
+     {
+      "player": "Camden Brown",
+      "position": "WR",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "DaRon Bland",
+      "position": "CB",
+      "status": "Injured Reserve",
+      "detail": "Bland (ankle) will remain out for the Cowboys' final three games of the season after Dallas used its eighth and final designation for return from injured reserve on running back Tyler Goodson (knee) on Wednesday, Nick Harris of the Fort Worth Star-Telegram reports."
+     },
+     {
+      "player": "Jake Ferguson",
+      "position": "TE",
+      "status": "Injured Reserve",
+      "detail": "The Cowboys placed Ferguson (knee) on injured reserve Wednesday."
+     },
+     {
+      "player": "T.J. Bass",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "The Cowboys placed Bass (knee) on injured reserve Monday."
+     },
+     {
+      "player": "Tyler Goodson",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": "The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports."
+     },
+     {
+      "player": "Otito Ogbonnia",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     }
+    ],
+    "Jacksonville Jaguars": [
+     {
+      "player": "Zach Durfee",
+      "position": "DE",
+      "status": "Injured Reserve",
+      "detail": "Durfee (oblique) won't return from injured reserve for Sunday's Week 16 battle against the Cowboys."
+     },
+     {
+      "player": "LeQuint Allen Jr.",
+      "position": "RB",
+      "status": "Out",
+      "detail": "Allen (shoulder) is listed as out for Sunday's game against Dallas."
+     },
+     {
+      "player": "Cole Van Lanen",
+      "position": "OT",
+      "status": "Injured Reserve",
+      "detail": "The Jaguars placed Van Lanen (ankle) on injured reserve Tuesday."
+     },
+     {
+      "player": "Travis Hunter",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": "Hunter (thumb) is listed as questionable for Sunday's game in Dallas."
+     },
+     {
+      "player": "Daniel Faalele",
+      "position": "G",
+      "status": "Questionable",
+      "detail": "Faalele (ankle) has been ruled out for the remainder of Sunday's game against the Texans."
+     }
+    ]
+   },
+   "storylines": [],
+   "markets": [
+    {
+     "label": "Dallas Cowboys ML",
+     "price_str": "+158",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.3781,
+     "fair_price": "+164",
+     "ev": -0.0245,
+     "confidence": 44
+    },
+    {
+     "label": "Jacksonville Jaguars ML",
+     "price_str": "-174",
+     "book": "DraftKings",
+     "fair_prob": 0.6219,
+     "fair_price": "-164",
+     "ev": -0.0207,
+     "confidence": 43
+    },
+    {
+     "label": "Dallas Cowboys +3",
+     "price_str": "+101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4853,
+     "fair_price": "+106",
+     "ev": -0.0245,
+     "confidence": 31
+    },
+    {
+     "label": "Jacksonville Jaguars -3",
+     "price_str": "-112",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5147,
+     "fair_price": "-106",
+     "ev": -0.0258,
+     "confidence": 49
+    },
+    {
+     "label": "Over 56.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5024,
+     "fair_price": "-101",
+     "ev": -0.0281,
+     "confidence": 39
+    },
+    {
+     "label": "Under 56.5",
+     "price_str": "-105",
+     "book": "DraftKings",
+     "fair_prob": 0.4976,
+     "fair_price": "+101",
+     "ev": -0.0285,
+     "confidence": 44
+    }
+   ]
+  },
+  {
+   "event_id": "0c4be7559b2ad55500930c8d4fb66a9f",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Minnesota Timberwolves @ Golden State Warriors",
+   "start": "2026-12-28T01:40:00Z",
+   "injuries": {
+    "Golden State Warriors": [
+     {
+      "player": "De'Anthony Melton",
+      "position": "G",
+      "status": "Out",
+      "detail": "Melton (knee) has been ruled out for Sunday's game against the Timberwolves."
+     },
+     {
+      "player": "Moses Moody",
+      "position": "G",
+      "status": "Out",
+      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming weeks."
+     },
+     {
+      "player": "Jimmy Butler III",
+      "position": "F",
+      "status": "Out",
+      "detail": "Butler (knee) has been gradually increasing the intensity of his on-court workouts and could be cleared for certain periods of team practice within the next few weeks."
+     },
+     {
+      "player": "Kristaps Porzingis",
+      "position": "C",
+      "status": "Out",
+      "detail": "Porzingis announced on his social media that he's stepping away from basketball."
+     },
+     {
+      "player": "Stephen Curry",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Curry is probable for Sunday's game against the Timberwolves due to right elbow injury management."
+     }
+    ],
+    "Minnesota Timberwolves": [
+     {
+      "player": "Terrence Shannon Jr.",
+      "position": "G",
+      "status": "Out",
+      "detail": "Shannon (wrist) is listed as out for Sunday's game against the Warriors."
+     },
+     {
+      "player": "Bones Hyland",
+      "position": "G",
+      "status": "Out",
+      "detail": "Hyland (ankle) is listed as out for Sunday's game versus Golden State."
+     },
+     {
+      "player": "Donte DiVincenzo",
+      "position": "G",
+      "status": "Out",
+      "detail": "DiVincenzo (Achilles) has been ruled out for Sunday's game against the Warriors."
+     },
+     {
+      "player": "Jaylen Clark",
+      "position": "G",
+      "status": "Out",
+      "detail": "Clark (hamstring) has been ruled out for Sunday's game against the Warriors."
+     },
+     {
+      "player": "Joan Beringer",
+      "position": "F",
+      "status": "Out",
+      "detail": "Beringer (knee) has been ruled out for Sunday's game against the Warriors."
+     },
+     {
+      "player": "Anthony Edwards",
+      "position": "G",
+      "status": "Out",
+      "detail": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Jonathan Kuminga",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Kuminga (foot) is questionable for Sunday's game against Golden State."
+     }
+    ]
+   },
+   "storylines": [],
+   "markets": [
+    {
+     "label": "Golden State Warriors ML",
+     "price_str": "-103",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.4956,
+     "fair_price": "+102",
+     "ev": -0.0233,
+     "confidence": 47
+    },
+    {
+     "label": "Minnesota Timberwolves ML",
+     "price_str": "-108",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5044,
+     "fair_price": "-102",
+     "ev": -0.0285,
+     "confidence": 41
+    },
+    {
+     "label": "Golden State Warriors +1",
+     "price_str": "-110",
+     "book": "BetUS",
+     "fair_prob": 0.5074,
+     "fair_price": "-103",
+     "ev": -0.0314,
+     "confidence": 40
+    },
+    {
+     "label": "Minnesota Timberwolves -1",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4926,
+     "fair_price": "+103",
+     "ev": -0.0196,
+     "confidence": 40
+    },
+    {
+     "label": "Over 230.5",
+     "price_str": "-106",
+     "book": "DraftKings",
+     "fair_prob": 0.4987,
+     "fair_price": "+101",
+     "ev": -0.0308,
+     "confidence": 39
+    },
+    {
+     "label": "Under 230.5",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5013,
+     "fair_price": "-101",
+     "ev": -0.0302,
+     "confidence": 36
+    }
+   ]
+  },
+  {
+   "event_id": "905903cb978f25e3d19378be9f4d166a",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Philadelphia 76ers @ Los Angeles Clippers",
+   "start": "2026-12-28T02:10:00Z",
+   "injuries": {
+    "Philadelphia 76ers": [
+     {
+      "player": "LeBron James",
+      "position": "F",
+      "status": "Out",
+      "detail": "James (back) has been ruled out for Sunday's game against the Clippers."
+     },
+     {
+      "player": "Joel Embiid",
+      "position": "C",
+      "status": "Out",
+      "detail": "Embiid (ankle) is listed as questionable for Sunday's game versus the Clippers."
+     },
+     {
+      "player": "Ariel Hukporti",
+      "position": "C",
+      "status": "Out",
+      "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+     }
+    ]
+   },
+   "storylines": [
+    "Lopez and Los Angeles take on the 76ers in non-conference play",
+    "Grizzlies remain comfortable on road, cruise past Clippers 122-100"
+   ],
+   "markets": [
+    {
+     "label": "Los Angeles Clippers ML",
+     "price_str": "+321",
+     "book": "LowVig.ag",
+     "fair_prob": 0.2366,
+     "fair_price": "+323",
+     "ev": -0.004,
+     "confidence": 44
+    },
+    {
+     "label": "Philadelphia 76ers ML",
+     "price_str": "-350",
+     "book": "BetMGM",
+     "fair_prob": 0.7634,
+     "fair_price": "-323",
+     "ev": -0.0184,
+     "confidence": 63
+    },
+    {
+     "label": "Los Angeles Clippers +9.5",
+     "price_str": "-101",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4988,
+     "fair_price": "+100",
+     "ev": -0.0074,
+     "confidence": 52
+    },
+    {
+     "label": "Philadelphia 76ers -9.5",
+     "price_str": "-104",
+     "book": "BetRivers",
+     "fair_prob": 0.5012,
+     "fair_price": "-100",
+     "ev": -0.0168,
+     "confidence": 53
+    },
+    {
+     "label": "Over 219.5",
+     "price_str": "-105",
+     "book": "Bovada",
+     "fair_prob": 0.4942,
+     "fair_price": "+102",
+     "ev": -0.0351,
+     "confidence": 37
+    },
+    {
+     "label": "Under 219.5",
+     "price_str": "-112",
+     "book": "DraftKings",
+     "fair_prob": 0.5058,
+     "fair_price": "-102",
+     "ev": -0.0427,
+     "confidence": 35
+    }
+   ]
+  },
+  {
+   "event_id": "63b6ce78d173fb2b424ca34daf663502",
+   "league": "NBA",
+   "emoji": "\ud83c\udfc0",
+   "game": "Memphis Grizzlies @ Los Angeles Lakers",
+   "start": "2026-12-28T02:10:00Z",
+   "injuries": {
+    "Los Angeles Lakers": [
+     {
+      "player": "Cameron Carr",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Carr (hip) is listed as questionable for Sunday's game against the Grizzlies."
+     },
+     {
+      "player": "Luka Doncic",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Doncic (quadriceps) is listed as doubtful for Sunday's game against Memphis."
+     }
+    ],
+    "Memphis Grizzlies": [
+     {
+      "player": "Quinten Post",
+      "position": "C",
+      "status": "Out",
+      "detail": "Post (ankle) has been ruled out for Sunday's game against the Lakers."
+     },
+     {
+      "player": "Karim Lopez",
+      "position": "F",
+      "status": "Out",
+      "detail": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
+     },
+     {
+      "player": "Ty Jerome",
+      "position": "G",
+      "status": "Out",
+      "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+     },
+     {
+      "player": "GG Jackson",
+      "position": "F",
+      "status": "Out",
+      "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re-evaluated in approximately three months."
+     },
+     {
+      "player": "Richie Saunders",
+      "position": "G",
+      "status": "Out",
+      "detail": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
+     },
+     {
+      "player": "Scotty Pippen Jr.",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "Pippen (back) is listed as questionable for Sunday's game against the Lakers."
+     },
+     {
+      "player": "Kris Murray",
+      "position": "F",
+      "status": "Day-To-Day",
+      "detail": "Murray (back) is listed as questionable for Sunday's game against the Lakers."
+     },
+     {
+      "player": "Lawson Lovering",
+      "position": "C",
+      "status": "Day-To-Day",
+      "detail": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
+     }
+    ]
+   },
+   "storylines": [
+    "Los Angeles and Memphis face off in conference matchup",
+    "Grizzlies remain comfortable on road, cruise past Clippers 122-100"
+   ],
+   "markets": [
+    {
+     "label": "Los Angeles Lakers ML",
+     "price_str": "-130",
+     "book": "FanDuel",
+     "fair_prob": 0.549,
+     "fair_price": "-122",
+     "ev": -0.0287,
+     "confidence": 42
+    },
+    {
+     "label": "Memphis Grizzlies ML",
+     "price_str": "+117",
+     "book": "LowVig.ag",
+     "fair_prob": 0.451,
+     "fair_price": "+122",
+     "ev": -0.0213,
+     "confidence": 37
+    },
+    {
+     "label": "Los Angeles Lakers -2.5",
+     "price_str": "-104",
+     "book": "LowVig.ag",
+     "fair_prob": 0.496,
+     "fair_price": "+102",
+     "ev": -0.027,
+     "confidence": 35
+    },
+    {
+     "label": "Memphis Grizzlies +2.5",
+     "price_str": "-108",
+     "book": "LowVig.ag",
+     "fair_prob": 0.504,
+     "fair_price": "-102",
+     "ev": -0.0294,
+     "confidence": 38
+    },
+    {
+     "label": "Over 222.5",
+     "price_str": "-108",
+     "book": "FanDuel",
+     "fair_prob": 0.5015,
+     "fair_price": "-101",
+     "ev": -0.0342,
+     "confidence": 37
+    },
+    {
+     "label": "Under 222.5",
+     "price_str": "-105",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4985,
+     "fair_price": "+101",
+     "ev": -0.0267,
+     "confidence": 36
+    }
+   ]
+  },
+  {
+   "event_id": "25b713fba7117a73a8bc7aa6d4c2f4f4",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Vegas Golden Knights @ Minnesota Wild",
+   "start": "2026-12-28T19:10:00Z",
+   "injuries": {
+    "Minnesota Wild": [
+     {
+      "player": "Zach Bogosian",
+      "position": "D",
+      "status": "Out",
+      "detail": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports."
+     },
+     {
+      "player": "Yakov Trenin",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Trenin (lower body) is expected to undergo surgery and miss the next 10-12 weeks, Michael Russo of The Athletic reports Saturday."
+     },
+     {
+      "player": "Marcus Foligno",
+      "position": "LW",
+      "status": "Day-To-Day",
+      "detail": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic."
+     }
+    ],
+    "Vegas Golden Knights": [
+     {
+      "player": "Brett Howden",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Rasmus Andersson",
+      "position": "D",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     },
+     {
+      "player": "Victor Olofsson",
+      "position": "LW",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Wild take losing streak into home matchup against the Golden Knights",
+    "Celebrini scores lone shootout goal, Sharks beat Golden Knights 4-3 for 6th straight win"
+   ],
+   "markets": [
+    {
+     "label": "Minnesota Wild ML",
+     "price_str": "-141",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.5683,
+     "fair_price": "-132",
+     "ev": -0.0287,
+     "confidence": 47
+    },
+    {
+     "label": "Vegas Golden Knights ML",
+     "price_str": "+128",
+     "book": "BetRivers",
+     "fair_prob": 0.4317,
+     "fair_price": "+132",
+     "ev": -0.0157,
+     "confidence": 43
+    },
+    {
+     "label": "Minnesota Wild -1.5",
+     "price_str": "+178",
+     "book": "Bovada",
+     "fair_prob": 0.3546,
+     "fair_price": "+182",
+     "ev": -0.0142,
+     "confidence": 38
+    },
+    {
+     "label": "Vegas Golden Knights +1.5",
+     "price_str": "-204",
+     "book": "MyBookie.ag",
+     "fair_prob": 0.6454,
+     "fair_price": "-182",
+     "ev": -0.0382,
+     "confidence": 40
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-103",
+     "book": "BetRivers",
+     "fair_prob": 0.4894,
+     "fair_price": "+104",
+     "ev": -0.0355,
+     "confidence": 42
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-110",
+     "book": "BetUS",
+     "fair_prob": 0.5106,
+     "fair_price": "-104",
+     "ev": -0.0252,
+     "confidence": 43
+    }
+   ]
+  },
+  {
+   "event_id": "adacbf80f8e838205af348bb486af4ea",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Detroit Red Wings @ Buffalo Sabres",
+   "start": "2026-12-29T00:10:00Z",
+   "injuries": {
+    "Buffalo Sabres": [
+     {
+      "player": "Josh Norris",
+      "position": "C",
+      "status": "Out",
+      "detail": "out"
+     },
+     {
+      "player": "Jason Zucker",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Mattias Samuelsson",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Head coach Lindy Ruff said Friday that Samuelsson (lower body) is about a week to 10 days away from skating, Joe Yerdon of Bleacher Report reports."
+     },
+     {
+      "player": "Noah Ostlund",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Ostlund (lower body) remains 7-10 days from returning to the lineup, Joe Yerdon of Bleacher Report reports Friday."
+     },
+     {
+      "player": "Ukko-Pekka Luukkonen",
+      "position": "G",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     },
+     {
+      "player": "Jiri Kulich",
+      "position": "C",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ],
+    "Detroit Red Wings": [
+     {
+      "player": "Sam Montembeault",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Montembeault (lower body) was reassigned to AHL Grand Rapids on a conditioning assignment Thursday."
+     },
+     {
+      "player": "Mason Appleton",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Appleton (undisclosed) was placed on injured reserve Friday."
+     },
+     {
+      "player": "Viktor Arvidsson",
+      "position": "LW",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Buffalo looks to keep win streak alive, hosts Detroit"
+   ],
+   "markets": [
+    {
+     "label": "Buffalo Sabres ML",
+     "price_str": "-135",
+     "book": "DraftKings",
+     "fair_prob": 0.5595,
+     "fair_price": "-127",
+     "ev": -0.0261,
+     "confidence": 46
+    },
+    {
+     "label": "Detroit Red Wings ML",
+     "price_str": "+123",
+     "book": "BetRivers",
+     "fair_prob": 0.4405,
+     "fair_price": "+127",
+     "ev": -0.0176,
+     "confidence": 40
+    },
+    {
+     "label": "Buffalo Sabres -1.5",
+     "price_str": "+180",
+     "book": "DraftKings",
+     "fair_prob": 0.3437,
+     "fair_price": "+191",
+     "ev": -0.0377,
+     "confidence": 26
+    },
+    {
+     "label": "Detroit Red Wings +1.5",
+     "price_str": "-215",
+     "book": "BetRivers",
+     "fair_prob": 0.6563,
+     "fair_price": "-191",
+     "ev": -0.0384,
+     "confidence": 38
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "+104",
+     "book": "FanDuel",
+     "fair_prob": 0.4828,
+     "fair_price": "+107",
+     "ev": -0.015,
+     "confidence": 40
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-112",
+     "book": "BetRivers",
+     "fair_prob": 0.5172,
+     "fair_price": "-107",
+     "ev": -0.0211,
+     "confidence": 43
+    }
+   ]
+  },
+  {
+   "event_id": "9bd3d6ead60b2da1986273290a6a5975",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Tampa Bay Lightning @ Carolina Hurricanes",
+   "start": "2026-12-29T00:10:00Z",
+   "injuries": {
+    "Tampa Bay Lightning": [
+     {
+      "player": "Yanni Gourde",
+      "position": "C",
+      "status": "Out",
+      "detail": "Gourde (lower body) is week-to-week, per Eduardo A. Encina of the Tampa Bay Times on Saturday."
+     },
+     {
+      "player": "Emil Lilleberg",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Pontus Holmberg",
+      "position": "RW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Conor Geekie",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Geekie (shoulder) underwent surgery Monday and is expected to miss 4-5 months."
+     }
+    ]
+   },
+   "storylines": [
+    "Tampa Bay brings losing streak into game against Carolina"
+   ],
+   "markets": [
+    {
+     "label": "Carolina Hurricanes ML",
+     "price_str": "-190",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.6344,
+     "fair_price": "-174",
+     "ev": -0.0317,
+     "confidence": 54
+    },
+    {
+     "label": "Tampa Bay Lightning ML",
+     "price_str": "+166",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.3656,
+     "fair_price": "+174",
+     "ev": -0.0275,
+     "confidence": 41
+    },
+    {
+     "label": "Carolina Hurricanes -1.5",
+     "price_str": "+137",
+     "book": "Bovada",
+     "fair_prob": 0.4112,
+     "fair_price": "+143",
+     "ev": -0.0254,
+     "confidence": 39
+    },
+    {
+     "label": "Tampa Bay Lightning +1.5",
+     "price_str": "-155",
+     "book": "DraftKings",
+     "fair_prob": 0.5888,
+     "fair_price": "-143",
+     "ev": -0.0314,
+     "confidence": 44
+    },
+    {
+     "label": "Over 6",
+     "price_str": "-115",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.515,
+     "fair_price": "-106",
+     "ev": -0.0371,
+     "confidence": 44
+    },
+    {
+     "label": "Under 6",
+     "price_str": "-101",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.485,
+     "fair_price": "+106",
+     "ev": -0.0349,
+     "confidence": 40
+    }
+   ]
+  },
+  {
+   "event_id": "48793bcb274ba526dc7fcec8f236566c",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Edmonton Oilers @ Washington Capitals",
+   "start": "2026-12-29T00:10:00Z",
+   "injuries": {
+    "Washington Capitals": [
+     {
+      "player": "Boone Jenner",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Jakob Chychrun",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "Chychrun (upper body) was placed on injured reserve Monday."
+     },
+     {
+      "player": "Jordan Kyrou",
+      "position": "RW",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ],
+    "Edmonton Oilers": [
+     {
+      "player": "Trent Frederic",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Frederic (undisclosed) was put on injured reserve Thursday."
+     },
+     {
+      "player": "Frederik Andersen",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Andersen (knee) has begun working on the ice and taking shots from straight-on angles, Janson Duench of The Athletic reports Wednesday."
+     },
+     {
+      "player": "Zach Hyman",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Filip Hallander",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Hallander (knee) was placed on injured reserve Saturday, according to the NHL media site."
+     },
+     {
+      "player": "Shakir Mukhamadullin",
+      "position": "D",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Edmonton brings 3-game win streak into matchup with Columbus",
+    "'Lucky to have him': Alex Tuch posts hat trick as Capitals outlast Blue Jackets"
+   ],
+   "markets": [
+    {
+     "label": "Edmonton Oilers ML",
+     "price_str": "+135",
+     "book": "BetMGM",
+     "fair_prob": 0.4139,
+     "fair_price": "+142",
+     "ev": -0.0273,
+     "confidence": 42
+    },
+    {
+     "label": "Washington Capitals ML",
+     "price_str": "-151",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5861,
+     "fair_price": "-142",
+     "ev": -0.0257,
+     "confidence": 46
+    },
+    {
+     "label": "Edmonton Oilers +1.5",
+     "price_str": "-188",
+     "book": "FanDuel",
+     "fair_prob": 0.628,
+     "fair_price": "-169",
+     "ev": -0.038,
+     "confidence": 40
+    },
+    {
+     "label": "Washington Capitals -1.5",
+     "price_str": "+163",
+     "book": "Bovada",
+     "fair_prob": 0.372,
+     "fair_price": "+169",
+     "ev": -0.0216,
+     "confidence": 37
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "+109",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4639,
+     "fair_price": "+116",
+     "ev": -0.0305,
+     "confidence": 38
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-125",
+     "book": "DraftKings",
+     "fair_prob": 0.5361,
+     "fair_price": "-116",
+     "ev": -0.0349,
+     "confidence": 43
+    }
+   ]
+  },
+  {
+   "event_id": "ddda2bd7af9441513bebe7d0814792ea",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Nashville Predators @ Florida Panthers",
+   "start": "2026-12-29T00:10:00Z",
+   "injuries": {
+    "Nashville Predators": [
+     {
+      "player": "Mavrik Bourque",
+      "position": "C",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Predators bring road win streak into game against the Panthers"
+   ],
+   "markets": [
+    {
+     "label": "Florida Panthers ML",
+     "price_str": "-165",
+     "book": "BetOnline.ag",
+     "fair_prob": 0.6062,
+     "fair_price": "-154",
+     "ev": -0.0263,
+     "confidence": 48
+    },
+    {
+     "label": "Nashville Predators ML",
+     "price_str": "+148",
+     "book": "BetRivers",
+     "fair_prob": 0.3938,
+     "fair_price": "+154",
+     "ev": -0.0235,
+     "confidence": 44
+    },
+    {
+     "label": "Florida Panthers -1.5",
+     "price_str": "+148",
+     "book": "FanDuel",
+     "fair_prob": 0.3931,
+     "fair_price": "+154",
+     "ev": -0.0252,
+     "confidence": 35
+    },
+    {
+     "label": "Nashville Predators +1.5",
+     "price_str": "-165",
+     "book": "BetMGM",
+     "fair_prob": 0.6069,
+     "fair_price": "-154",
+     "ev": -0.0252,
+     "confidence": 44
+    },
+    {
+     "label": "Over 6",
+     "price_str": "-120",
+     "book": "BetMGM",
+     "fair_prob": 0.526,
+     "fair_price": "-111",
+     "ev": -0.0357,
+     "confidence": 42
+    },
+    {
+     "label": "Under 6",
+     "price_str": "+105",
+     "book": "Bovada",
+     "fair_prob": 0.474,
+     "fair_price": "+111",
+     "ev": -0.0283,
+     "confidence": 39
+    }
+   ]
+  },
+  {
+   "event_id": "ef02c612fcf65755e297bc367ff2f1d4",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "San Jose Sharks @ Winnipeg Jets",
+   "start": "2026-12-29T00:10:00Z",
+   "injuries": {
+    "Winnipeg Jets": [
+     {
+      "player": "Nico Daws",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Gabriel Vilardi",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Dylan DeMelo",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "DeMelo (lower body) returned to the ice for Thursday's morning skate, but head coach Scott Arniel said that the defenseman is still \"a ways away\" from returning to game action, Ken Wiebe of The Winnipeg Free Press reports."
+     }
+    ],
+    "San Jose Sharks": [
+     {
+      "player": "Yaroslav Askarov",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Askarov (hand) is week-to-week, per Max Miller of NHL.com on Saturday."
+     },
+     {
+      "player": "Igor Chernyshov",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Chernyshov (upper body), who has been ruled out for Monday's game against the Canucks, will travel with the team during the Sharks' upcoming three-game road trip, Max Miller of NHL.com reports."
+     },
+     {
+      "player": "Quentin Musty",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "Head coach Ryan Warsofsky said Sunday that Musty (upper body) isn't close to returning, Curtis Pashelka of The San Jose Mercury News reports."
+     },
+     {
+      "player": "Michael Misa",
+      "position": "C",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ]
+   },
+   "storylines": [
+    "Sharks bring win streak into matchup against the Jets",
+    "Celebrini scores lone shootout goal, Sharks beat Golden Knights 4-3 for 6th straight win"
+   ],
+   "markets": [
+    {
+     "label": "San Jose Sharks ML",
+     "price_str": "+128",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4294,
+     "fair_price": "+133",
+     "ev": -0.0211,
+     "confidence": 43
+    },
+    {
+     "label": "Winnipeg Jets ML",
+     "price_str": "-141",
+     "book": "BetRivers",
+     "fair_prob": 0.5706,
+     "fair_price": "-133",
+     "ev": -0.0246,
+     "confidence": 51
+    },
+    {
+     "label": "San Jose Sharks +1.5",
+     "price_str": "-198",
+     "book": "DraftKings",
+     "fair_prob": 0.6452,
+     "fair_price": "-182",
+     "ev": -0.0289,
+     "confidence": 45
+    },
+    {
+     "label": "Winnipeg Jets -1.5",
+     "price_str": "+172",
+     "book": "FanDuel",
+     "fair_prob": 0.3548,
+     "fair_price": "+182",
+     "ev": -0.035,
+     "confidence": 31
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-104",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4974,
+     "fair_price": "+101",
+     "ev": -0.0244,
+     "confidence": 44
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-108",
+     "book": "DraftKings",
+     "fair_prob": 0.5026,
+     "fair_price": "-101",
+     "ev": -0.032,
+     "confidence": 45
+    }
+   ]
+  },
+  {
+   "event_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+   "league": "NFL",
+   "emoji": "\ud83c\udfc8",
+   "game": "New York Giants @ Detroit Lions",
+   "start": "2026-12-29T01:15:00Z",
+   "injuries": {
+    "Detroit Lions": [
+     {
+      "player": "Penei Sewell",
+      "position": "OT",
+      "status": "Injured Reserve",
+      "detail": "Sewell's right knee injury is more significant than an MCL sprain and will require surgery at some point, but the left tackle is hoping to return this season before undergoing the procedure, Mike Garafolo and Ian Rapoport of NFL Network report."
+     },
+     {
+      "player": "Giovanni Manu",
+      "position": "OT",
+      "status": "Out",
+      "detail": "Manu (knee) has been ruled out for Monday's game against the Giants."
+     },
+     {
+      "player": "Thomas Harper",
+      "position": "S",
+      "status": "Injured Reserve",
+      "detail": "Harper (ankle) has been ruled out for Monday's game against the Giants."
+     },
+     {
+      "player": "Cade Mays",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Mays (ankle) isn't close to returning from injured reserve, Richard Silva of The Detroit News reports."
+     },
+     {
+      "player": "Blake Miller",
+      "position": "OT",
+      "status": "Out",
+      "detail": "Coach Dan Campbell said Monday that the Lions are evaluating whether Miller (knee) can return before missing four more games, which is why they haven't placed him on injured reserve yet, Colton Pouncy of The Athletic reports."
+     },
+     {
+      "player": "Joe Bachie",
+      "position": "LB",
+      "status": "Injured Reserve",
+      "detail": "The Lions placed Bachie (knee) on injured reserve Saturday."
+     },
+     {
+      "player": "Amon-Ra St. Brown",
+      "position": "WR",
+      "status": "Questionable",
+      "detail": "St. Brown (ribs) remains listed as questionable but believes he can play in Monday's game against the Giants, though the Lions aren't yet confident that the wideout will be available, Adam Schefter of ESPN reports."
+     },
+     {
+      "player": "Trevor Nowaske",
+      "position": "LB",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Isiah Pacheco",
+      "position": "RB",
+      "status": "Questionable",
+      "detail": "Pacheco (ankle) is listed as questionable for Monday's game against the Giants."
+     },
+     {
+      "player": "Devin Cochran",
+      "position": "OT",
+      "status": "Questionable",
+      "detail": "Cochran (knee) returned to practice Thursday as a limited participant after revealing that he required surgery last week to address a partially torn meniscus, Nolan Bianchi of The Detroit News reports."
+     },
+     {
+      "player": "Tyler Lacy",
+      "position": "DT",
+      "status": "Questionable",
+      "detail": "questionable"
+     },
+     {
+      "player": "Christian Izien",
+      "position": "S",
+      "status": "Questionable",
+      "detail": "Izien (quadriceps) is questionable to return to Sunday night's contest against the Vikings."
+     }
+    ],
+    "New York Giants": [
+     {
+      "player": "Jon Runyan",
+      "position": "G",
+      "status": "Out",
+      "detail": "Runyan (knee) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
+     },
+     {
+      "player": "Deonte Banks",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Banks (concussion) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
+     },
+     {
+      "player": "Paulson Adebo",
+      "position": "CB",
+      "status": "Out",
+      "detail": "Adebo (shoulder) has been ruled out for Monday's game against the Lions, Dan Salomone of the Giants' official site reports."
+     },
+     {
+      "player": "Darnell Mooney",
+      "position": "WR",
+      "status": "Out",
+      "detail": "Mooney (knee) has been ruled out for Monday night's game against the Lions,  Dan Salomone of the Giants' official site reports."
+     },
+     {
+      "player": "Jaxson Dart",
+      "position": "QB",
+      "status": "Injured Reserve",
+      "detail": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports."
+     }
+    ]
+   },
+   "storylines": [
+    "Sources: Lions LT Penei Sewell needs knee surgery, wants to return this season"
+   ],
+   "markets": [
+    {
+     "label": "Detroit Lions ML",
+     "price_str": "-265",
+     "book": "BetUS",
+     "fair_prob": 0.7088,
+     "fair_price": "-243",
+     "ev": -0.0237,
+     "confidence": 47
+    },
+    {
+     "label": "New York Giants ML",
+     "price_str": "+240",
+     "book": "FanDuel",
+     "fair_prob": 0.2912,
+     "fair_price": "+243",
+     "ev": -0.01,
+     "confidence": 40
+    },
+    {
+     "label": "Detroit Lions -6",
+     "price_str": "-108",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5031,
+     "fair_price": "-101",
+     "ev": -0.0311,
+     "confidence": 38
+    },
+    {
+     "label": "New York Giants +6",
+     "price_str": "-102",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4969,
+     "fair_price": "+101",
+     "ev": -0.0159,
+     "confidence": 40
+    },
+    {
+     "label": "Over 50",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5009,
+     "fair_price": "-100",
+     "ev": -0.0309,
+     "confidence": 34
+    },
+    {
+     "label": "Under 50",
+     "price_str": "-107",
+     "book": "LowVig.ag",
+     "fair_prob": 0.4991,
+     "fair_price": "+100",
+     "ev": -0.0345,
+     "confidence": 36
+    }
+   ]
+  },
+  {
+   "event_id": "2351c7f3eb58e0c620551c74f201849a",
+   "league": "NHL",
+   "emoji": "\ud83c\udfd2",
+   "game": "Los Angeles Kings @ Vancouver Canucks",
+   "start": "2026-12-29T02:40:00Z",
+   "injuries": {
+    "Vancouver Canucks": [
+     {
+      "player": "Cole Reinhardt",
+      "position": "LW",
+      "status": "Out",
+      "detail": "Reinhardt (abdomen) underwent a successful appendectomy Saturday and is expected to miss a couple weeks, Rick Dhaliwal of CHEK reports Sunday."
+     },
+     {
+      "player": "Elias Pettersson",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Pettersson (upper body) was placed on injured reserve Sunday."
+     },
+     {
+      "player": "Jake DeBrusk",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "DeBrusk (upper body) is week-to-week, according to Sportsnet on Saturday."
+     },
+     {
+      "player": "Zeev Buium",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "General manager Ryan Johnson said Monday that Buium (lower body) will be sidelined for an extended stretch and will likely be unavailable until after New Year's Day, Thomas Drance of The Athletic reports."
+     },
+     {
+      "player": "Filip Chytil",
+      "position": "C",
+      "status": "Injured Reserve",
+      "detail": "Chytil (upper body) will be out indefinitely, Jeff Paterson of CanucksArmy.com reports Thursday."
+     },
+     {
+      "player": "Guillaume Brisebois",
+      "position": "D",
+      "status": "Injured Reserve",
+      "detail": "ir"
+     },
+     {
+      "player": "Mackenzie MacEachern",
+      "position": "LW",
+      "status": "Injured Reserve",
+      "detail": "ir-nr"
+     },
+     {
+      "player": "Arshdeep Bains",
+      "position": "LW",
+      "status": "Day-To-Day",
+      "detail": "day-to-day"
+     }
+    ],
+    "Los Angeles Kings": [
+     {
+      "player": "Darcy Kuemper",
+      "position": "G",
+      "status": "Injured Reserve",
+      "detail": "Kuemper (undisclosed) was placed on injured reserve Friday."
+     }
+    ]
+   },
+   "storylines": [
+    "Kings visit the Canucks after Kempe's 2-goal game",
+    "Simon Nemec has a goal and an assist, Flames beat the Canucks 2-1"
+   ],
+   "markets": [
+    {
+     "label": "Los Angeles Kings ML",
+     "price_str": "-230",
+     "book": "DraftKings",
+     "fair_prob": 0.6766,
+     "fair_price": "-209",
+     "ev": -0.0293,
+     "confidence": 50
+    },
+    {
+     "label": "Vancouver Canucks ML",
+     "price_str": "+205",
+     "book": "BetRivers",
+     "fair_prob": 0.3234,
+     "fair_price": "+209",
+     "ev": -0.0135,
+     "confidence": 46
+    },
+    {
+     "label": "Los Angeles Kings -1.5",
+     "price_str": "+110",
+     "book": "DraftKings",
+     "fair_prob": 0.4643,
+     "fair_price": "+115",
+     "ev": -0.025,
+     "confidence": 40
+    },
+    {
+     "label": "Vancouver Canucks +1.5",
+     "price_str": "-122",
+     "book": "BetRivers",
+     "fair_prob": 0.5357,
+     "fair_price": "-115",
+     "ev": -0.0252,
+     "confidence": 42
+    },
+    {
+     "label": "Over 6.5",
+     "price_str": "-102",
+     "book": "DraftKings",
+     "fair_prob": 0.4894,
+     "fair_price": "+104",
+     "ev": -0.0309,
+     "confidence": 44
+    },
+    {
+     "label": "Under 6.5",
+     "price_str": "-110",
+     "book": "LowVig.ag",
+     "fair_prob": 0.5106,
+     "fair_price": "-104",
+     "ev": -0.0251,
+     "confidence": 43
+    }
+   ]
+  }
+ ],
+ "responsible": {
+  "age": 21,
+  "helpline": "1-800-GAMBLER",
+  "text": "Picks are research, not guarantees. Even the best edges lose often. Bet only what you can afford to lose, only where sports betting is legal for you."
+ },
+ "brief": "No Top Play today. Nothing cleared our confidence bar, and passing is a winning decision too. Low Risk / High Reward: Indiana Pacers ML at +460 on BetRivers (7.6% edge, small stake). Safest 2-Leg Parlay: -173, hits about 60% of the time. 8 games on the Skip list. Biggest mover: Kansas City Chiefs ML (+6.5 pts since open)."
+}
