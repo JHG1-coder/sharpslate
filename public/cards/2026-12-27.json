@@ -51,7 +51,10 @@
    ],
    "storylines": [
     "Denver faces Indiana, aims for 4th straight win"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0136
   },
   {
    "id": "6096ed1bf26268622d4bc6f3da0f0c7d:h2h:Charlotte Hornets",
@@ -101,7 +104,10 @@
    "storylines": [
     "Hornets face the Heat, look for 4th straight victory",
     "Dyson Daniels stars with 22 points, 14 rebounds in Hawks' loss"
-   ]
+   ],
+   "result": "W",
+   "profit": 0.9,
+   "clv": 0.0101
   },
   {
    "id": "0bc6f06ce733090aebc162502efa0d7d:h2h:Brooklyn Nets",
@@ -152,7 +158,10 @@
    "storylines": [
     "Victor Wembanyama to sit out Hawks matchup after Christmas Day ankle sprain",
     "Brooklyn takes road win streak into matchup with New York"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0082
   }
  ],
  "parlays": [
@@ -189,7 +198,9 @@
    "hit_prob": 0.6036,
    "ev": -0.0467,
    "units": 0.0,
-   "payout_per_10": 15.79
+   "payout_per_10": 15.79,
+   "result": "L",
+   "profit": -0.25
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -235,7 +246,9 @@
    "hit_prob": 0.4876,
    "ev": -0.0836,
    "units": 0.0,
-   "payout_per_10": 18.8
+   "payout_per_10": 18.8,
+   "result": "L",
+   "profit": -0.25
   }
  ],
  "skips": [

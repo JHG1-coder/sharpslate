@@ -1,26 +1,26 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "2-10-0",
-   "win_rate": 0.167,
-   "units": 0.95,
-   "roi": 0.2533,
-   "avg_clv": 0.0456,
+   "record": "3-12-0",
+   "win_rate": 0.2,
+   "units": 1.1,
+   "roi": 0.2316,
+   "avg_clv": 0.0386,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "13-17-0",
-   "win_rate": 0.433,
-   "units": 1.15,
-   "roi": 0.1355,
-   "avg_clv": 0.0374,
-   "beat_close_pct": 0.933
+   "record": "14-21-0",
+   "win_rate": 0.4,
+   "units": 0.8,
+   "roi": 0.0802,
+   "avg_clv": 0.033,
+   "beat_close_pct": 0.944
   },
   "Parlays": {
-   "record": "11-4-0",
-   "win_rate": 0.733,
-   "units": 1.2,
-   "roi": 0.3205,
+   "record": "11-6-0",
+   "win_rate": 0.647,
+   "units": 0.7,
+   "roi": 0.1652,
    "avg_clv": null,
    "beat_close_pct": null
   },
@@ -91,22 +91,33 @@
   },
   {
    "date": "2026-12-27",
+   "units": -0.35,
+   "cumulative": 0.8
+  },
+  {
+   "date": "2026-12-28",
    "units": 0.0,
-   "cumulative": 1.15
+   "cumulative": 0.8
   }
  ],
  "calibration": [
   {
    "bucket": "10-20%",
    "predicted": 0.15,
-   "actual": 0.25,
-   "n": 8
+   "actual": 0.222,
+   "n": 9
+  },
+  {
+   "bucket": "20-30%",
+   "predicted": 0.25,
+   "actual": 0.167,
+   "n": 6
   },
   {
    "bucket": "40-50%",
    "predicted": 0.45,
-   "actual": 0.667,
-   "n": 6
+   "actual": 0.571,
+   "n": 7
   },
   {
    "bucket": "50-60%",
@@ -116,6 +127,51 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-27",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "-114",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-27",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-173",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-27",
+   "category": "Low Risk / High Reward",
+   "label": "Brooklyn Nets ML",
+   "game": "Brooklyn Nets @ New York Knicks",
+   "price_str": "+375",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-27",
+   "category": "Low Risk / High Reward",
+   "label": "Charlotte Hornets ML",
+   "game": "Charlotte Hornets @ Miami Heat",
+   "price_str": "+360",
+   "result": "W",
+   "profit": 0.9
+  },
+  {
+   "date": "2026-12-27",
+   "category": "Low Risk / High Reward",
+   "label": "Indiana Pacers ML",
+   "game": "Indiana Pacers @ Denver Nuggets",
+   "price_str": "+460",
+   "result": "L",
+   "profit": -0.5
+  },
   {
    "date": "2026-12-24",
    "category": "Parlays",
@@ -387,5 +443,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-27T21:15:55Z"
+ "generated_at": "2026-12-28T21:22:34Z"
 }
