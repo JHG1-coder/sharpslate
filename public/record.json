@@ -1,20 +1,20 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "3-12-0",
-   "win_rate": 0.2,
-   "units": 1.1,
-   "roi": 0.2316,
-   "avg_clv": 0.0386,
+   "record": "3-13-0",
+   "win_rate": 0.188,
+   "units": 0.85,
+   "roi": 0.17,
+   "avg_clv": 0.0369,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "14-21-0",
-   "win_rate": 0.4,
-   "units": 0.8,
-   "roi": 0.0802,
-   "avg_clv": 0.033,
-   "beat_close_pct": 0.944
+   "record": "14-22-0",
+   "win_rate": 0.389,
+   "units": 0.55,
+   "roi": 0.0539,
+   "avg_clv": 0.0318,
+   "beat_close_pct": 0.947
   },
   "Parlays": {
    "record": "11-6-0",
@@ -101,8 +101,13 @@
   },
   {
    "date": "2026-12-29",
+   "units": -0.25,
+   "cumulative": 0.55
+  },
+  {
+   "date": "2026-12-30",
    "units": 0.0,
-   "cumulative": 0.8
+   "cumulative": 0.55
   }
  ],
  "calibration": [
@@ -115,8 +120,8 @@
   {
    "bucket": "20-30%",
    "predicted": 0.25,
-   "actual": 0.167,
-   "n": 6
+   "actual": 0.143,
+   "n": 7
   },
   {
    "bucket": "40-50%",
@@ -132,6 +137,15 @@
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-29",
+   "category": "Low Risk / High Reward",
+   "label": "Los Angeles Clippers ML",
+   "game": "Los Angeles Clippers @ Indiana Pacers",
+   "price_str": "+320",
+   "result": "L",
+   "profit": -0.25
+  },
   {
    "date": "2026-12-27",
    "category": "Parlays",
@@ -448,5 +462,5 @@
    "profit": -0.25
   }
  ],
- "generated_at": "2026-12-29T21:24:19Z"
+ "generated_at": "2026-12-30T23:44:13Z"
 }
