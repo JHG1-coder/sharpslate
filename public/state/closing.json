@@ -1,100 +1,4 @@
 {
- "f1af9705dbd2bbe4f1555f080ad06ba2:h2h:Los Angeles Rams": {
-  "fair_prob": 0.3521,
-  "start": "2026-12-26T01:15:00Z"
- },
- "f1af9705dbd2bbe4f1555f080ad06ba2:h2h:Seattle Seahawks": {
-  "fair_prob": 0.6479,
-  "start": "2026-12-26T01:15:00Z"
- },
- "f1af9705dbd2bbe4f1555f080ad06ba2:spreads:Los Angeles Rams": {
-  "fair_prob": 0.4992,
-  "start": "2026-12-26T01:15:00Z"
- },
- "f1af9705dbd2bbe4f1555f080ad06ba2:spreads:Seattle Seahawks": {
-  "fair_prob": 0.5008,
-  "start": "2026-12-26T01:15:00Z"
- },
- "f1af9705dbd2bbe4f1555f080ad06ba2:totals:Over": {
-  "fair_prob": 0.5014,
-  "start": "2026-12-26T01:15:00Z"
- },
- "f1af9705dbd2bbe4f1555f080ad06ba2:totals:Under": {
-  "fair_prob": 0.4986,
-  "start": "2026-12-26T01:15:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:h2h:Minnesota Timberwolves": {
-  "fair_prob": 0.6187,
-  "start": "2026-12-26T01:00:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:h2h:Oklahoma City Thunder": {
-  "fair_prob": 0.3813,
-  "start": "2026-12-26T01:00:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:spreads:Minnesota Timberwolves": {
-  "fair_prob": 0.4974,
-  "start": "2026-12-26T01:00:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:spreads:Oklahoma City Thunder": {
-  "fair_prob": 0.5026,
-  "start": "2026-12-26T01:00:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:totals:Over": {
-  "fair_prob": 0.4919,
-  "start": "2026-12-26T01:00:00Z"
- },
- "2b7218aa25cf98318a40e6f2469a5c5d:totals:Under": {
-  "fair_prob": 0.5081,
-  "start": "2026-12-26T01:00:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:h2h:Denver Nuggets": {
-  "fair_prob": 0.6239,
-  "start": "2026-12-26T03:30:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:h2h:Golden State Warriors": {
-  "fair_prob": 0.3761,
-  "start": "2026-12-26T03:30:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:spreads:Denver Nuggets": {
-  "fair_prob": 0.4976,
-  "start": "2026-12-26T03:30:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:spreads:Golden State Warriors": {
-  "fair_prob": 0.5024,
-  "start": "2026-12-26T03:30:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:totals:Over": {
-  "fair_prob": 0.5076,
-  "start": "2026-12-26T03:30:00Z"
- },
- "85a2379bc49135f2759709e55af0c4c6:totals:Under": {
-  "fair_prob": 0.4924,
-  "start": "2026-12-26T03:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:h2h:Cincinnati Bengals": {
-  "fair_prob": 0.7981,
-  "start": "2026-12-26T21:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:h2h:Indianapolis Colts": {
-  "fair_prob": 0.2019,
-  "start": "2026-12-26T21:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:spreads:Cincinnati Bengals": {
-  "fair_prob": 0.4999,
-  "start": "2026-12-26T21:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:spreads:Indianapolis Colts": {
-  "fair_prob": 0.5001,
-  "start": "2026-12-26T21:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:totals:Over": {
-  "fair_prob": 0.5021,
-  "start": "2026-12-26T21:30:00Z"
- },
- "ca8982dccb6c3ae01525800317287f02:totals:Under": {
-  "fair_prob": 0.4979,
-  "start": "2026-12-26T21:30:00Z"
- },
  "cf5cefa5556bcd0156bd394171ef6c8e:h2h:Minnesota Vikings": {
   "fair_prob": 0.7386,
   "start": "2026-12-27T01:00:00Z"
@@ -118,30 +22,6 @@
  "cf5cefa5556bcd0156bd394171ef6c8e:totals:Under": {
   "fair_prob": 0.5094,
   "start": "2026-12-27T01:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:h2h:Florida Panthers": {
-  "fair_prob": 0.5033,
-  "start": "2026-12-26T23:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:h2h:Tampa Bay Lightning": {
-  "fair_prob": 0.4967,
-  "start": "2026-12-26T23:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:spreads:Florida Panthers": {
-  "fair_prob": 0.3005,
-  "start": "2026-12-26T23:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:spreads:Tampa Bay Lightning": {
-  "fair_prob": 0.6995,
-  "start": "2026-12-26T23:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:totals:Over": {
-  "fair_prob": 0.5023,
-  "start": "2026-12-26T23:00:00Z"
- },
- "a8e5bf71e712f21d9f3973c9c69023aa:totals:Under": {
-  "fair_prob": 0.4977,
-  "start": "2026-12-26T23:00:00Z"
  },
  "93c0f4b947b1a354841affcf8e99b8ae:h2h:Boston Bruins": {
   "fair_prob": 0.5463,
@@ -598,54 +478,6 @@
  "b1c4ec04c3398a9efa25492000858384:totals:Under": {
   "fair_prob": 0.4976,
   "start": "2026-12-28T01:20:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:h2h:Indiana Pacers": {
-  "fair_prob": 0.5495,
-  "start": "2026-12-26T22:10:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:h2h:Utah Jazz": {
-  "fair_prob": 0.4505,
-  "start": "2026-12-26T22:10:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:spreads:Indiana Pacers": {
-  "fair_prob": 0.4922,
-  "start": "2026-12-26T22:10:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:spreads:Utah Jazz": {
-  "fair_prob": 0.5078,
-  "start": "2026-12-26T22:10:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:totals:Over": {
-  "fair_prob": 0.5019,
-  "start": "2026-12-26T22:10:00Z"
- },
- "6d44f442ccd625d5aa74066003030039:totals:Under": {
-  "fair_prob": 0.4981,
-  "start": "2026-12-26T22:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:h2h:Brooklyn Nets": {
-  "fair_prob": 0.5419,
-  "start": "2026-12-26T23:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:h2h:New Orleans Pelicans": {
-  "fair_prob": 0.4581,
-  "start": "2026-12-26T23:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:spreads:Brooklyn Nets": {
-  "fair_prob": 0.4982,
-  "start": "2026-12-26T23:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:spreads:New Orleans Pelicans": {
-  "fair_prob": 0.5018,
-  "start": "2026-12-26T23:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:totals:Over": {
-  "fair_prob": 0.4937,
-  "start": "2026-12-26T23:10:00Z"
- },
- "d9c0710852c86a326f1fc450fb4c25cd:totals:Under": {
-  "fair_prob": 0.5063,
-  "start": "2026-12-26T23:10:00Z"
  },
  "a6fc2e76df6f3a0287aa5dd686ed7adf:h2h:Orlando Magic": {
   "fair_prob": 0.5996,
@@ -2064,27 +1896,27 @@
   "start": "2026-12-31T03:10:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:h2h:Baltimore Ravens": {
-  "fair_prob": 0.1746,
+  "fair_prob": 0.1761,
   "start": "2027-01-01T01:16:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:h2h:Cincinnati Bengals": {
-  "fair_prob": 0.8254,
+  "fair_prob": 0.8239,
   "start": "2027-01-01T01:16:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:spreads:Baltimore Ravens": {
-  "fair_prob": 0.4933,
+  "fair_prob": 0.502,
   "start": "2027-01-01T01:16:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:spreads:Cincinnati Bengals": {
-  "fair_prob": 0.5067,
+  "fair_prob": 0.498,
   "start": "2027-01-01T01:16:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:totals:Over": {
-  "fair_prob": 0.5031,
+  "fair_prob": 0.5011,
   "start": "2027-01-01T01:16:00Z"
  },
  "be268ce293cf4fad1c0c867a3ca4c257:totals:Under": {
-  "fair_prob": 0.4969,
+  "fair_prob": 0.4989,
   "start": "2027-01-01T01:16:00Z"
  },
  "9a72878e17a23550f37b45ef493181a6:h2h:Detroit Pistons": {
@@ -2352,75 +2184,291 @@
   "start": "2026-12-31T20:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:h2h:Colorado Avalanche": {
-  "fair_prob": 0.5459,
+  "fair_prob": 0.5471,
   "start": "2026-12-31T23:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:h2h:Utah Mammoth": {
-  "fair_prob": 0.4541,
+  "fair_prob": 0.4529,
   "start": "2026-12-31T23:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:spreads:Colorado Avalanche": {
-  "fair_prob": 0.3293,
+  "fair_prob": 0.3327,
   "start": "2026-12-31T23:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:spreads:Utah Mammoth": {
-  "fair_prob": 0.6707,
+  "fair_prob": 0.6673,
   "start": "2026-12-31T23:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:totals:Over": {
-  "fair_prob": 0.4638,
+  "fair_prob": 0.5141,
   "start": "2026-12-31T23:10:00Z"
  },
  "91d9b5450820012394d4b3a0bd87590e:totals:Under": {
-  "fair_prob": 0.5362,
+  "fair_prob": 0.4859,
   "start": "2026-12-31T23:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:h2h:Calgary Flames": {
-  "fair_prob": 0.4497,
+  "fair_prob": 0.4431,
   "start": "2027-01-01T01:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:h2h:Winnipeg Jets": {
-  "fair_prob": 0.5503,
+  "fair_prob": 0.5569,
   "start": "2027-01-01T01:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:spreads:Calgary Flames": {
-  "fair_prob": 0.6627,
+  "fair_prob": 0.6619,
   "start": "2027-01-01T01:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:spreads:Winnipeg Jets": {
-  "fair_prob": 0.3373,
+  "fair_prob": 0.3381,
   "start": "2027-01-01T01:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:totals:Over": {
-  "fair_prob": 0.5222,
+  "fair_prob": 0.5185,
   "start": "2027-01-01T01:10:00Z"
  },
  "beeb3b029b1b138857f81fde05503439:totals:Under": {
-  "fair_prob": 0.4778,
+  "fair_prob": 0.4815,
   "start": "2027-01-01T01:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:h2h:Dallas Stars": {
-  "fair_prob": 0.5908,
+  "fair_prob": 0.5535,
   "start": "2027-01-01T02:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:h2h:New York Rangers": {
-  "fair_prob": 0.4092,
+  "fair_prob": 0.4465,
   "start": "2027-01-01T02:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:spreads:Dallas Stars": {
-  "fair_prob": 0.3642,
+  "fair_prob": 0.3367,
   "start": "2027-01-01T02:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:spreads:New York Rangers": {
-  "fair_prob": 0.6358,
+  "fair_prob": 0.6633,
   "start": "2027-01-01T02:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:totals:Over": {
-  "fair_prob": 0.512,
+  "fair_prob": 0.5115,
   "start": "2027-01-01T02:10:00Z"
  },
  "a2c4b2d6dca9176a28784f7708b9082d:totals:Under": {
-  "fair_prob": 0.488,
+  "fair_prob": 0.4885,
   "start": "2027-01-01T02:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:h2h:Brooklyn Nets": {
+  "fair_prob": 0.6402,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:h2h:Sacramento Kings": {
+  "fair_prob": 0.3598,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:spreads:Brooklyn Nets": {
+  "fair_prob": 0.507,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:spreads:Sacramento Kings": {
+  "fair_prob": 0.493,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:totals:Over": {
+  "fair_prob": 0.4953,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "b7ccf8b2dade04b0ca055b43a1591b9b:totals:Under": {
+  "fair_prob": 0.5047,
+  "start": "2026-12-31T23:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:h2h:Los Angeles Lakers": {
+  "fair_prob": 0.8139,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:h2h:New Orleans Pelicans": {
+  "fair_prob": 0.1861,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:spreads:Los Angeles Lakers": {
+  "fair_prob": 0.5071,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:spreads:New Orleans Pelicans": {
+  "fair_prob": 0.4929,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:totals:Over": {
+  "fair_prob": 0.4991,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "676fea61db81a60da331758e3f6c434b:totals:Under": {
+  "fair_prob": 0.5009,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:h2h:Miami Heat": {
+  "fair_prob": 0.4551,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:h2h:Oklahoma City Thunder": {
+  "fair_prob": 0.5449,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:spreads:Miami Heat": {
+  "fair_prob": 0.5079,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:spreads:Oklahoma City Thunder": {
+  "fair_prob": 0.4921,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:totals:Over": {
+  "fair_prob": 0.5009,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "8d621fd7ab8d2863f8d1423ea8953741:totals:Under": {
+  "fair_prob": 0.4991,
+  "start": "2027-01-01T01:10:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:h2h:New York Knicks": {
+  "fair_prob": 0.464,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:h2h:Phoenix Suns": {
+  "fair_prob": 0.536,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:spreads:New York Knicks": {
+  "fair_prob": 0.4941,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:spreads:Phoenix Suns": {
+  "fair_prob": 0.5059,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:totals:Over": {
+  "fair_prob": 0.4973,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "3d321437ea99e86cb237f71333fad8fc:totals:Under": {
+  "fair_prob": 0.5027,
+  "start": "2027-01-01T02:11:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:h2h:Florida Panthers": {
+  "fair_prob": 0.5366,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:h2h:Nashville Predators": {
+  "fair_prob": 0.4634,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:spreads:Florida Panthers": {
+  "fair_prob": 0.3317,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:spreads:Nashville Predators": {
+  "fair_prob": 0.6683,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:totals:Over": {
+  "fair_prob": 0.5088,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "f40f7bd395573df6789eb2a286f9ea4f:totals:Under": {
+  "fair_prob": 0.4912,
+  "start": "2027-01-01T19:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:h2h:Boston Bruins": {
+  "fair_prob": 0.5811,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:h2h:Chicago Blackhawks": {
+  "fair_prob": 0.4189,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:spreads:Boston Bruins": {
+  "fair_prob": 0.3691,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:spreads:Chicago Blackhawks": {
+  "fair_prob": 0.6309,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:totals:Over": {
+  "fair_prob": 0.4761,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "b602c18b40d6e46d9e9b4f1dff9b4d03:totals:Under": {
+  "fair_prob": 0.5239,
+  "start": "2027-01-01T20:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:h2h:Anaheim Ducks": {
+  "fair_prob": 0.426,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:h2h:New Jersey Devils": {
+  "fair_prob": 0.574,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:spreads:Anaheim Ducks": {
+  "fair_prob": 0.6288,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:spreads:New Jersey Devils": {
+  "fair_prob": 0.3712,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:totals:Over": {
+  "fair_prob": 0.5361,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "5ee4c90ae3b0e36645afdfc5b4e6ce29:totals:Under": {
+  "fair_prob": 0.4639,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:h2h:Philadelphia Flyers": {
+  "fair_prob": 0.5033,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:h2h:San Jose Sharks": {
+  "fair_prob": 0.4967,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:spreads:Philadelphia Flyers": {
+  "fair_prob": 0.6922,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:spreads:San Jose Sharks": {
+  "fair_prob": 0.3078,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:totals:Over": {
+  "fair_prob": 0.5221,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "641e60c8f48f57a221fc315cb5330534:totals:Under": {
+  "fair_prob": 0.4779,
+  "start": "2027-01-01T21:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:h2h:Minnesota Wild": {
+  "fair_prob": 0.6375,
+  "start": "2027-01-01T23:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:h2h:Pittsburgh Penguins": {
+  "fair_prob": 0.3625,
+  "start": "2027-01-01T23:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:spreads:Minnesota Wild": {
+  "fair_prob": 0.4344,
+  "start": "2027-01-01T23:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:spreads:Pittsburgh Penguins": {
+  "fair_prob": 0.5656,
+  "start": "2027-01-01T23:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:totals:Over": {
+  "fair_prob": 0.4995,
+  "start": "2027-01-01T23:10:00Z"
+ },
+ "ea45dd769f60f2e0e0770554f0f1d3fe:totals:Under": {
+  "fair_prob": 0.5005,
+  "start": "2027-01-01T23:10:00Z"
  }
 }

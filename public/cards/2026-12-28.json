@@ -36,7 +36,9 @@
    "hit_prob": 0.4184,
    "ev": -0.0479,
    "units": 0.0,
-   "payout_per_10": 22.76
+   "payout_per_10": 22.76,
+   "result": "L",
+   "profit": -0.25
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -82,7 +84,9 @@
    "hit_prob": 0.2796,
    "ev": -0.0938,
    "units": 0.0,
-   "payout_per_10": 32.41
+   "payout_per_10": 32.41,
+   "result": "W",
+   "profit": 0.56
   }
  ],
  "skips": [

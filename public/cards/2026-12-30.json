@@ -48,7 +48,10 @@
     "Utah Jazz missing Jusuf Nurkic, Josh Green, Darryn Peterson",
     "Questionable: Jaxson Hayes (C), Tyler Nickel (F)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0108
   },
   {
    "id": "9391e1cfef8d16e9f36568a37301f825:h2h:Golden State Warriors",
@@ -100,7 +103,10 @@
    "storylines": [
     "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
     "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
-   ]
+   ],
+   "result": "W",
+   "profit": 0.412,
+   "clv": 0.0079
   }
  ],
  "longshots": [
@@ -204,7 +210,10 @@
    ],
    "storylines": [
     "Pistons center Jalen Duren to return Wednesday vs. Pelicans"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.01
   },
   {
    "id": "3a1916abebfd93832e2e4509c09135a8:h2h:Utah Jazz",
@@ -253,7 +262,10 @@
     "Utah Jazz missing Jusuf Nurkic, Josh Green, Darryn Peterson",
     "Questionable: Jaxson Hayes (C), Tyler Nickel (F)"
    ],
-   "storylines": []
+   "storylines": [],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0108
   },
   {
    "id": "79a6bc9f88e9fe5c3bd2da5b741ff0b6:h2h:Chicago Bulls",
@@ -303,7 +315,10 @@
    ],
    "storylines": [
     "Boston takes road win streak into matchup with Chicago"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0052
   }
  ],
  "parlays": [
