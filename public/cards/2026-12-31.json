@@ -98,7 +98,10 @@
    "storylines": [
     "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
     "Bengals RG Dalton Risner hospitalized after emergency surgery for knee infection"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.25,
+   "clv": 0.0094
   }
  ],
  "parlays": [
@@ -135,7 +138,9 @@
    "hit_prob": 0.5275,
    "ev": -0.057,
    "units": 0.0,
-   "payout_per_10": 17.88
+   "payout_per_10": 17.88,
+   "result": "W",
+   "profit": 0.197
   },
   {
    "name": "Safest 3-Leg Parlay",

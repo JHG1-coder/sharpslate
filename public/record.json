@@ -1,26 +1,26 @@
 {
  "summary": {
   "Low Risk / High Reward": {
-   "record": "3-16-0",
-   "win_rate": 0.158,
-   "units": -0.15,
-   "roi": -0.025,
-   "avg_clv": 0.0324,
+   "record": "3-18-0",
+   "win_rate": 0.143,
+   "units": -0.9,
+   "roi": -0.1333,
+   "avg_clv": 0.0306,
    "beat_close_pct": 1.0
   },
   "All Picks": {
-   "record": "17-28-0",
-   "win_rate": 0.378,
-   "units": -0.14,
-   "roi": -0.0108,
-   "avg_clv": 0.027,
-   "beat_close_pct": 0.958
+   "record": "20-30-0",
+   "win_rate": 0.4,
+   "units": -0.25,
+   "roi": -0.0172,
+   "avg_clv": 0.026,
+   "beat_close_pct": 0.962
   },
   "Parlays": {
-   "record": "13-8-0",
-   "win_rate": 0.619,
-   "units": 1.1,
-   "roi": 0.209,
+   "record": "16-8-0",
+   "win_rate": 0.667,
+   "units": 1.74,
+   "roi": 0.2897,
    "avg_clv": null,
    "beat_close_pct": null
   },
@@ -106,21 +106,26 @@
   },
   {
    "date": "2026-12-30",
-   "units": -1.09,
-   "cumulative": -0.14
+   "units": -1.14,
+   "cumulative": -0.2
   },
   {
    "date": "2026-12-31",
+   "units": -0.05,
+   "cumulative": -0.25
+  },
+  {
+   "date": "2027-01-01",
    "units": 0.0,
-   "cumulative": -0.14
+   "cumulative": -0.25
   }
  ],
  "calibration": [
   {
    "bucket": "10-20%",
    "predicted": 0.15,
-   "actual": 0.2,
-   "n": 10
+   "actual": 0.167,
+   "n": 12
   },
   {
    "bucket": "20-30%",
@@ -137,17 +142,53 @@
   {
    "bucket": "40-50%",
    "predicted": 0.45,
-   "actual": 0.444,
-   "n": 9
+   "actual": 0.5,
+   "n": 10
   },
   {
    "bucket": "50-60%",
    "predicted": 0.55,
-   "actual": 0.714,
-   "n": 7
+   "actual": 0.778,
+   "n": 9
   }
  ],
  "recent": [
+  {
+   "date": "2026-12-31",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-127",
+   "result": "W",
+   "profit": 0.197
+  },
+  {
+   "date": "2026-12-31",
+   "category": "Low Risk / High Reward",
+   "label": "Baltimore Ravens ML",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "price_str": "+500",
+   "result": "L",
+   "profit": -0.25
+  },
+  {
+   "date": "2026-12-30",
+   "category": "Parlays",
+   "label": "Safest 3-Leg Parlay",
+   "game": "3 legs",
+   "price_str": "+104",
+   "result": "W",
+   "profit": 0.26
+  },
+  {
+   "date": "2026-12-30",
+   "category": "Parlays",
+   "label": "Safest 2-Leg Parlay",
+   "game": "2 legs",
+   "price_str": "-136",
+   "result": "W",
+   "profit": 0.184
+  },
   {
    "date": "2026-12-30",
    "category": "Low Risk / High Reward",
@@ -174,6 +215,15 @@
    "price_str": "+375",
    "result": "L",
    "profit": -0.25
+  },
+  {
+   "date": "2026-12-30",
+   "category": "Low Risk / High Reward",
+   "label": "Baltimore Ravens ML",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "price_str": "+530",
+   "result": "L",
+   "profit": -0.5
   },
   {
    "date": "2026-12-30",
@@ -462,52 +512,7 @@
    "price_str": "-148",
    "result": "W",
    "profit": 0.169
-  },
-  {
-   "date": "2026-12-18",
-   "category": "Low Risk / High Reward",
-   "label": "Utah Jazz ML",
-   "game": "Utah Jazz @ Boston Celtics",
-   "price_str": "+500",
-   "result": "L",
-   "profit": -0.25
-  },
-  {
-   "date": "2026-12-18",
-   "category": "Low Risk / High Reward",
-   "label": "Chicago Bulls ML",
-   "game": "Chicago Bulls @ San Antonio Spurs",
-   "price_str": "+500",
-   "result": "W",
-   "profit": 1.25
-  },
-  {
-   "date": "2026-12-18",
-   "category": "Low Risk / High Reward",
-   "label": "Philadelphia Eagles ML",
-   "game": "Seattle Seahawks @ Philadelphia Eagles",
-   "price_str": "+570",
-   "result": "L",
-   "profit": -0.5
-  },
-  {
-   "date": "2026-12-17",
-   "category": "Parlays",
-   "label": "Safest 3-Leg Parlay",
-   "game": "3 legs",
-   "price_str": "+109",
-   "result": "L",
-   "profit": -0.25
-  },
-  {
-   "date": "2026-12-17",
-   "category": "Parlays",
-   "label": "Safest 2-Leg Parlay",
-   "game": "2 legs",
-   "price_str": "-124",
-   "result": "W",
-   "profit": 0.202
   }
  ],
- "generated_at": "2026-12-31T21:21:04Z"
+ "generated_at": "2027-01-01T21:19:49Z"
 }

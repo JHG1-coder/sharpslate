@@ -159,7 +159,10 @@
    "storylines": [
     "A New Year's Eve AFC North clincher on the line as the Bengals host the Ravens",
     "Bengals RB Chase Brown set to return for potential AFC North clincher vs. Ravens"
-   ]
+   ],
+   "result": "L",
+   "profit": -0.5,
+   "clv": 0.0174
   },
   {
    "id": "9a72878e17a23550f37b45ef493181a6:h2h:New Orleans Pelicans",
@@ -355,7 +358,9 @@
    "hit_prob": 0.5479,
    "ev": -0.0479,
    "units": 0.0,
-   "payout_per_10": 17.38
+   "payout_per_10": 17.38,
+   "result": "W",
+   "profit": 0.184
   },
   {
    "name": "Safest 3-Leg Parlay",
@@ -401,7 +406,9 @@
    "hit_prob": 0.4506,
    "ev": -0.0809,
    "units": 0.0,
-   "payout_per_10": 20.4
+   "payout_per_10": 20.4,
+   "result": "W",
+   "profit": 0.26
   }
  ],
  "skips": [
